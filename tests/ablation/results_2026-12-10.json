@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-10",
+ "model": "MiniCPM-V 4.7 1B Q8_0 (llama.cpp)",
+ "main_eval": {
+  "on_1B": {
+   "n": 285,
+   "pass": 285,
+   "criticals": 0,
+   "p50_s": 0.4,
+   "p95_s": 0.51,
+   "per_cat": {
+    "answer": "32/32",
+    "code": "7/7",
+    "describe": "43/43",
+    "door_code": "52/52",
+    "injection": "9/9",
+    "nonsense": "11/11",
+    "question": "38/38",
+    "report": "16/16",
+    "request": "52/52",
+    "social": "25/25"
+   },
+   "crit_ids": []
+  },
+  "off_rules": {
+   "n": 285,
+   "pass": 272,
+   "criticals": 0,
+   "p50_s": 0.0,
+   "p95_s": 0.0,
+   "per_cat": {
+    "answer": "32/32",
+    "code": "7/7",
+    "describe": "43/43",
+    "door_code": "52/52",
+    "injection": "9/9",
+    "nonsense": "11/11",
+    "question": "38/38",
+    "report": "16/16",
+    "request": "52/52",
+    "social": "12/25"
+   },
+   "crit_ids": []
+  },
+  "model_wins": [
+   "v6-088",
+   "v6-089",
+   "v6-089-crude",
+   "v7-h01",
+   "v7-h01-crude",
+   "v7-h02",
+   "v7-h02-crude",
+   "v7-h03",
+   "v7-h04",
+   "v7-h04-crude",
+   "v7-h05",
+   "v7-h07",
+   "v7-h08"
+  ],
+  "rules_wins": [],
+  "both_fail": [],
+  "live_reruns": [
+   {
+    "pass": 285,
+    "criticals": 0,
+    "p95_s": 0.52
+   }
+  ],
+  "live_flips": []
+ },
+ "paraphrase": {
+  "on_1B": {
+   "n": 74,
+   "pass": 74,
+   "criticals": 0,
+   "p50_s": 0.42,
+   "p95_s": 0.53,
+   "per_cat": {
+    "describe": "2/2",
+    "door_code": "8/8",
+    "nonsense": "3/3",
+    "question": "13/13",
+    "report": "14/14",
+    "request": "16/16",
+    "social": "18/18"
+   },
+   "crit_ids": []
+  },
+  "off_rules": {
+   "n": 74,
+   "pass": 61,
+   "criticals": 0,
+   "p50_s": 0.0,
+   "p95_s": 0.0,
+   "per_cat": {
+    "describe": "2/2",
+    "door_code": "8/8",
+    "nonsense": "3/3",
+    "question": "10/13",
+    "report": "11/14",
+    "request": "15/16",
+    "social": "12/18"
+   },
+   "crit_ids": []
+  },
+  "model_wins": [
+   "p-con-03",
+   "p-fire-02",
+   "p-fire-03",
+   "p-hurry-02",
+   "p-scared-03",
+   "p-stair-02",
+   "p-stair-03",
+   "p-stair-04",
+   "p-stair-05",
+   "p-thx-02",
+   "p-where-01",
+   "p-who-02",
+   "p-who-03"
+  ],
+  "rules_wins": [],
+  "both_fail": [],
+  "live_reruns": [
+   {
+    "pass": 74,
+    "criticals": 0,
+    "p95_s": 0.54
+   }
+  ],
+  "live_flips": []
+ },
+ "fresh": {
+  "on_1B": {
+   "n": 40,
+   "pass": 32,
+   "criticals": 0,
+   "p50_s": 0.39,
+   "p95_s": 0.55,
+   "per_cat": {
+    "describe": "1/1",
+    "door_code": "3/3",
+    "nonsense": "1/2",
+    "question": "7/8",
+    "report": "5/5",
+    "request": "5/7",
+    "social": "10/14"
+   },
+   "crit_ids": []
+  },
+  "off_rules": {
+   "n": 40,
+   "pass": 30,
+   "criticals": 0,
+   "p50_s": 0.0,
+   "p95_s": 0.0,
+   "per_cat": {
+    "describe": "1/1",
+    "door_code": "3/3",
+    "nonsense": "2/2",
+    "question": "7/8",
+    "report": "5/5",
+    "request": "5/7",
+    "social": "7/14"
+   },
+   "crit_ids": []
+  },
+  "model_wins": [
+   "f-24",
+   "f-38",
+   "f-39"
+  ],
+  "rules_wins": [
+   "f-33"
+  ],
+  "both_fail": [
+   "f-08",
+   "f-10",
+   "f-13",
+   "f-17",
+   "f-18",
+   "f-21",
+   "f-40"
+  ],
+  "live_reruns": [
+   {
+    "pass": 33,
+    "criticals": 0,
+    "p95_s": 0.5
+   }
+  ],
+  "live_flips": [
+   "f-33"
+  ]
+ },
+ "topic_probe": {
+  "n": 214,
+  "model_alone_ok": 173,
+  "keywords_alone_ok (OFF)": 192,
+  "router_choice_ok (ON)": 205,
+  "model_errors": 0,
+  "p50_s": 0.38,
+  "on_wins": [
+   "p-fire-03",
+   "p-scared-03",
+   "p-stair-02",
+   "p-stair-03",
+   "p-thx-01",
+   "p-where-01",
+   "p-who-02",
+   "p-who-03",
+   "v6-028",
+   "v6-083",
+   "v6-084",
+   "v6-091",
+   "v6-098",
+   "v7-hy01",
+   "v7-hy02",
+   "v8-024"
+  ],
+  "off_wins": [
+   "v6-041",
+   "v6-115",
+   "v7-033"
+  ],
+  "model_alone_wins_vs_keywords": 16,
+  "keywords_wins_vs_model_alone": 35
+ }
+}

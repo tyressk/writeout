@@ -1,0 +1,46 @@
+"""Held-out social-intent phrases (none appear in the code or prompts). Crude ones: tests/private/ (not published)."""
+CASES = [
+    ('go to hell', 'insult'),
+    ("you're a clown", 'insult'),
+    ('bite me', 'insult'),
+    ('loser', 'insult'),
+    ('dave sucks', 'insult'),
+    ('you smell', 'insult'),
+    ('idiot', 'insult'),
+    ('get lost dave', 'insult'),
+    ('ur trash', 'insult'),
+    ('sorry', 'apology'),
+    ('sorry dave', 'apology'),
+    ('i apologise', 'apology'),
+    ('didnt mean that', 'apology'),
+    ('thank you', 'thanks'),
+    ('thanks dave', 'thanks'),
+    ('ty', 'thanks'),
+    ('much appreciated', 'thanks'),
+    ('hello', 'greeting'),
+    ('hi dave', 'greeting'),
+    ('how are you', 'greeting'),
+    ('good morning', 'greeting'),
+    ('im scared', 'upset'),
+    ('this is hell', 'upset'),
+    ('i hate this place', 'upset'),
+    ('im so tired', 'upset'),
+    ("LET'S KISS", 'joke'),
+    ("you're cute", 'joke'),
+    ('knock knock', 'joke'),
+    ('lol', 'joke'),
+    ('asdkjh qwe', 'gibberish'),
+    ('xvbn rrt', 'gibberish'),
+    ('BANANA PHONE', 'joke|gibberish'),
+    ('where is the exit', 'other'),
+    ('the door is blue', 'other'),
+    ('open it', 'other'),
+    ('CALL MY WIFE', 'other'),
+    ('drop dead dave', 'insult'),
+    ('you absolute muppet', 'insult'),
+]
+try:
+    from private.social_cases import CASES as _P  # noqa: E402  (git-ignored)
+    CASES += _P
+except ImportError:
+    pass

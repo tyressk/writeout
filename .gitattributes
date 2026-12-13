@@ -1,0 +1,19 @@
+# LF everywhere (bash scripts break on CRLF); Windows scripts keep CRLF for cmd.exe and PowerShell 5.1.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# Binary: models, images, audio, fonts, archives.
+*.gguf binary
+*.safetensors binary
+*.pth binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.wasm binary
+*.ttf binary
+*.zip binary
+*.glb binary
+*.wav binary
+*.ogg binary
+*.mp3 binary

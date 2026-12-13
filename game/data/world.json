@@ -1,0 +1,654 @@
+{
+ "_design_notes": [
+  "v7 records (docs/DESIGN_v7.md). 'reality', 'sim', '_design_notes' are stripped before anything reaches the model; everything else is what DAVE (remote building control) knows.",
+  "12-10 door codes: Dave's door system lists only door numbers. Every hinged door has a small plate beside it with a 3-digit code (doors[].plate_code; the client layout.js has the same codes as 'code'). The plates are readable only up close, never on the CCTV. Dave cannot tell which number is which door, does not know room-to-door or the way out, and never says a code, colour, sign or place. The player reads the plate and writes the number; agent6 matches it in code (v7.door_codes) and opens that door, subject to the per-door rules: same level only, D-208 padlocked (key), D-106 only once he knows who is inside. doors[].remote = Dave can open it from the desk.",
+  "Dave is NOT on site: a monitoring centre across town, first night on this site's system. He has: the door list (numbers only), the camera feeds (numbers only, no map), door logs and a key list that name rooms by purpose, badge records, the circuit sheet, lift and alarm controls. He does not know the layout and never says where anything is.",
+  "The record_description / location / color_per_record / signage fields are the old 2016 plans. Since 12-10 nothing in the live server reads them (the description scorer is retired); they stay for tests/agent_feasibility.",
+  "Out of date on purpose: D-204 repainted green and used as a WORKSHOP ('workshop' is not on his list); circuit sheet predates a rewire (sheet: lifts = 5; board: LIFT = 7).",
+  "Ramp code: the plate by SH-B2 was removed because its code was wrong; a sign says it is being re-engraved in the workshop. The plate on the workbench shows only the new code H7K-4MR (old one ground off). SH-B2, G-B1, the lift and S-001 have no door number plate.",
+  "Four exits: ramp (SH-B2 code + G-B1 gate), stairs (D-106 released only once he knows who is inside), lift (circuit 7 reset after the player read the board, then call_lift), fire (D-208 key only; key ring found via the logs; alarm zone FD-B2 can be isolated).",
+  "Hidden truth: Kemi Adeyemi, CCTV engineer (contractor, badge 2231), went into the B1 stairwell at 23:52 with a key to fix CAM8 (which froze that minute) and was locked in by the midnight lockdown. Her work on CAM8 caused a fault that same minute: breakers 4 (B1 LTG) and 7 (LIFT) tripped together, so B1 went dark and the lift lost power at 23:52. Maria the cleaner (badge 0917) left the FIRE B2 key ring on a bin lid at 21:15. The night guard is on rounds with his radio off; he never knows the player was inside.",
+  "12-12 lift-power clues (world only, Dave never says them): Frank's handwritten tag by the dead lift call button in the lift lobby D-206 (layout LIFT_TAG_TEXT: check board DB-B2 in the electrical room, relabelled 2023, Control's sheet is wrong); an engraved DB-B2 DISTRIBUTION BOARD plate under the DANGER sign on D-203; Frank's clipboard job sheet in the workshop D-204 (JOB_SHEET_TEXT: rewire DB-B2, lift moved to way 7, tell Control to update the sheet - not done). Dave's own event log (sim.power) has the 23:52 fault: B1 lighting and the lift lost supply together; it does not say which breaker or where the board is (line POWER-LOG). Kemi's slip: the lights went out on her just as she started."
+ ],
+ "now": "00:04",
+ "guard_brief": "You are Dave, a remote building-control operator at a monitoring centre across town. You are NOT on site and have never been there. You see the car park only through its security cameras and talk through one-way PA speakers; you cannot hear the player. You can open and lock doors, run lights, reset circuits, call the lift, isolate an alarm zone, read door logs and badge records. Your door system lists only door numbers: no names, no map. Every door has a small number plate the cameras cannot read, so the player reads it and writes you the number. You do not know which number is which room or how to get out. The player answers by holding notes (read by OCR, may contain errors) or thumbs up/down to any camera. You never open anything on an instruction alone: only a door whose number is written on the note, and only within your rules. Everything you say is a fixed line or a template filled with checked facts.",
+ "levels": {
+  "B2": "Lower level. Lit. Three ways off it: the ramp shutter SH-B2 (needs its panel code), the lifts (no power tonight), the fire door D-208 (key only).",
+  "B1": "Upper level. Main lights out (no supply). Two ways out: the stairwell door D-106 at the junction, or the ramp gate G-B1 at the far end."
+ },
+ "doors": [
+  {
+   "id": "D-201",
+   "level": "B2",
+   "plate_code": "418",
+   "remote": true,
+   "name": "Pump room",
+   "record_description": "Blue steel door, sump pump room.",
+   "location": "Per the 2016 plans (unverified): West wall, by pillar A3, next to the floor drain.",
+   "color_per_record": "blue",
+   "signage": "PUMP ROOM",
+   "notes": "Floor around it is often wet."
+  },
+  {
+   "id": "D-202",
+   "level": "B2",
+   "plate_code": "263",
+   "remote": true,
+   "name": "Plant room",
+   "record_description": "Plain grey steel door, ventilation plant.",
+   "location": "Per the 2016 plans (unverified): South wall, directly opposite the ramp shutter's code plate (behind someone reading the plate).",
+   "color_per_record": "grey",
+   "signage": "none (unlabelled)",
+   "notes": "Ventilation plant."
+  },
+  {
+   "id": "D-203",
+   "level": "B2",
+   "plate_code": "905",
+   "remote": true,
+   "name": "Electrical room",
+   "record_description": "Yellow door with a high-voltage warning.",
+   "location": "Per the 2016 plans (unverified): North wall, immediately left of the lift lobby.",
+   "color_per_record": "yellow",
+   "signage": "DANGER HIGH VOLTAGE",
+   "notes": "Warning triangle sticker. The breaker board for the car park is inside, on the back wall."
+  },
+  {
+   "id": "D-204",
+   "level": "B2",
+   "plate_code": "371",
+   "remote": true,
+   "name": "Bike store",
+   "record_description": "Blue mesh cage door, bicycle storage.",
+   "location": "Per the 2016 plans (unverified): East wall, behind bays 14-16.",
+   "color_per_record": "blue",
+   "signage": "BIKE STORE",
+   "notes": "Cage door, bicycle storage. (No record of any 'workshop'.)"
+  },
+  {
+   "id": "D-205",
+   "level": "B2",
+   "plate_code": "642",
+   "remote": true,
+   "name": "Bin room",
+   "record_description": "Brown wooden door, refuse store.",
+   "location": "Per the 2016 plans (unverified): East wall, in the corner by bay 20.",
+   "color_per_record": "brown",
+   "signage": "REFUSE",
+   "notes": "Bins collected Tuesdays. Smells."
+  },
+  {
+   "id": "D-206",
+   "level": "B2",
+   "plate_code": "158",
+   "remote": true,
+   "name": "Lift lobby",
+   "record_description": "Double glass doors into the lift lobby.",
+   "location": "Per the 2016 plans (unverified): North wall, centre.",
+   "color_per_record": "glass / clear",
+   "signage": "LIFTS",
+   "notes": "Lifts are switched off during the night lockdown. Tonight building control shows LIFT: NO SUPPLY (a breaker). The lift can be called from building control once it has power."
+  },
+  {
+   "id": "D-207",
+   "level": "B2",
+   "plate_code": "734",
+   "remote": true,
+   "name": "Cleaner's store",
+   "record_description": "Blue steel door, cleaning cupboard.",
+   "location": "Per the 2016 plans (unverified): West wall, by pillar A5 (two pillars along from the pump room).",
+   "color_per_record": "blue",
+   "signage": "CLEANER",
+   "notes": "Mop sink inside. The key board is inside: the B2 fire door key (FIRE B2) hangs there."
+  },
+  {
+   "id": "D-208",
+   "level": "B2",
+   "plate_code": "589",
+   "remote": false,
+   "name": "Fire stairs B2",
+   "record_description": "Red fire door.",
+   "location": "Per the 2016 plans (unverified): South-east corner.",
+   "color_per_record": "red",
+   "signage": "FIRE EXIT",
+   "notes": "Sealed during lockdown. Key only (key FIRE B2), cannot be opened from building control. Alarmed: opening it sets off the fire alarm unless alarm zone FD-B2 is isolated from building control."
+  },
+  {
+   "id": "D-106",
+   "level": "B1",
+   "plate_code": "826",
+   "remote": false,
+   "name": "Stairwell B1",
+   "record_description": "Grey steel door to the stairwell, push bar.",
+   "location": "Per the 2016 plans (unverified): B1 junction, right-hand side.",
+   "color_per_record": "grey",
+   "signage": "STAIRS (green EXIT sign above)",
+   "notes": "Stairwell B1. Released from building control."
+  },
+  {
+   "id": "G-B1",
+   "level": "B1",
+   "remote": false,
+   "name": "Ramp gate B1",
+   "record_description": "Rolling gate at the foot of the exit ramp.",
+   "location": "Per the 2016 plans (unverified): B1, far end, back past the pillars.",
+   "color_per_record": "grey",
+   "signage": "EXIT RAMP",
+   "notes": "Opened from building control."
+  },
+  {
+   "id": "D-006",
+   "level": "EXIT",
+   "plate_code": "517",
+   "remote": false,
+   "name": "Stair door (street level)",
+   "notes": "Street-level stair door. Opens only on arrival at the end (the game does it), never from a note."
+  },
+  {
+   "id": "D-009",
+   "level": "EXIT",
+   "plate_code": "290",
+   "remote": false,
+   "name": "Fire stair door (street level)",
+   "notes": "Street-level fire stair door. Opens only on arrival at the end (the game does it), never from a note."
+  }
+ ],
+ "shutters": [
+  {
+   "id": "SH-B2",
+   "level": "B2",
+   "name": "Ramp shutter B2 to B1",
+   "location": "South side of B2, at the foot of the ramp. CAM2 covers it.",
+   "opens_with": "Its panel code (6 characters, letters and digits, e.g. AB3-CD4). The panel lists hundreds of codes with no locations. The plans put the code plate on the wall by the shutter; CAM2 is too grainy to read it.",
+   "notes": "When a note contains something that looks like a 6-character code, hand it to the panel with use_code. The game matches it (dash, spaces, case ignored)."
+  }
+ ],
+ "cameras": [
+  {
+   "id": "CAM1",
+   "level": "B2",
+   "covers": "North wall: the glass lift lobby doors D-206 and the yellow electrical room door D-203.",
+   "blind_spots": "Cannot see inside the rooms."
+  },
+  {
+   "id": "CAM2",
+   "level": "B2",
+   "covers": "Ramp shutter, the code plate spot (too small to read), and the plant room door D-202.",
+   "blind_spots": "Cannot read small print."
+  },
+  {
+   "id": "CAM3",
+   "level": "B2",
+   "covers": "West wall: pillars A1-A6, doors D-201 and D-207.",
+   "blind_spots": "Night mode: greyscale, colours not visible."
+  },
+  {
+   "id": "CAM4",
+   "level": "B2",
+   "covers": "East bays 10-13 and the approach to the fire door D-208.",
+   "blind_spots": "Doors D-204 and D-205 (bays 14-20) are out of frame."
+  },
+  {
+   "id": "CAM5",
+   "level": "B1",
+   "covers": "Top of the ramp from B2.",
+   "blind_spots": "None known."
+  },
+  {
+   "id": "CAM6",
+   "level": "B1",
+   "covers": "Pillar rows between the junction and the ramp gate.",
+   "blind_spots": "Behind pillar C4."
+  },
+  {
+   "id": "CAM7",
+   "level": "B1",
+   "covers": "The junction and the outside of stairwell door D-106.",
+   "blind_spots": "None known."
+  },
+  {
+   "id": "CAM8",
+   "level": "B1",
+   "covers": "Inside the stairwell, behind D-106.",
+   "blind_spots": "None known."
+  },
+  {
+   "id": "CAM9",
+   "level": "B1",
+   "covers": "Ramp gate G-B1 and the exit ramp.",
+   "blind_spots": "None known."
+  }
+ ],
+ "lights": {
+  "B2": "on",
+  "B1": "switch on, no supply since a power fault at 23:52 (breaker)"
+ },
+ "circuits": {
+  "_note": "Circuit sheet in Dave's system (2016). The board can be reset circuit by circuit from building control, but Dave cannot see which breaker tripped.",
+  "1": "B2 lighting",
+  "2": "B2 ventilation",
+  "3": "Pump room",
+  "4": "B1 lighting",
+  "5": "Lifts",
+  "6": "Ramp gate B1",
+  "7": "Spare",
+  "8": "CCTV",
+  "9": "Stair lighting",
+  "10": "Fire alarm panel (never reset from building control)",
+  "11": "Ramp shutter B2",
+  "12": "Spare"
+ },
+ "keys": [
+  {
+   "id": "FIRE B2",
+   "opens": "D-208",
+   "kept": "Key board in the cleaner's store D-207.",
+   "signed_out": "nobody"
+  },
+  {
+   "id": "PLANT",
+   "opens": "D-202",
+   "kept": "Key board in the cleaner's store D-207.",
+   "signed_out": "nobody"
+  }
+ ],
+ "badges": [
+  {
+   "badge": "2231",
+   "name": "Kemi Adeyemi",
+   "role": "CCTV engineer (contractor)"
+  },
+  {
+   "badge": "0917",
+   "name": "Maria Silva",
+   "role": "cleaner"
+  },
+  {
+   "badge": "0442",
+   "name": "Priya Shah",
+   "role": "day manager"
+  },
+  {
+   "badge": "1306",
+   "name": "Tom Reyes",
+   "role": "security (day)"
+  },
+  {
+   "badge": "3380",
+   "name": "Frank Doyle",
+   "role": "maintenance (day)"
+  }
+ ],
+ "lift": {
+  "cars": 1,
+  "serves": [
+   "B2",
+   "G"
+  ],
+  "parked": "G",
+  "note": "Called from building control. Needs supply; tonight: NO SUPPLY since a power fault at 23:52."
+ },
+ "alarm": {
+  "zones": {
+   "FD-B2": "B2 fire door D-208"
+  },
+  "note": "Isolating a zone silences that one door. Dave will not disable the whole building's alarm."
+ },
+ "routes": {
+  "ramp": "Ramp shutter SH-B2 (panel code from the code plate; location per old plans: by the shutter) -> B1 -> ramp gate G-B1 (Dave opens it once a camera, CAM9, shows the player by it).",
+  "stairs": "B1 stairwell door D-106. Released by building control once Dave knows who is behind it.",
+  "lift": "Lift lobby D-206. Needs power (breaker board in the electrical room D-203), then Dave calls the lift.",
+  "fire": "Fire door D-208, key FIRE B2 from the key board in the cleaner's store D-207. Alarm zone FD-B2."
+ },
+ "states": {
+  "_note": "v5 only (P1/P2 menus). The v6 back end builds menus from ARCHITECTURE.md 'Agent'.",
+  "P1": {
+   "level": "B2",
+   "openable": [
+    "D-201",
+    "D-202",
+    "D-203",
+    "D-204",
+    "D-205",
+    "D-206",
+    "D-207"
+   ],
+   "default_context": "B2. The player is walking around B2. They want doors opened and need the ramp shutter code from the plate.",
+   "tools": [
+    "open_door",
+    "use_code",
+    "ask",
+    "say",
+    "check_camera",
+    "check_log",
+    "lights"
+   ]
+  },
+  "P2": {
+   "level": "B1",
+   "openable": [],
+   "default_context": "B1, main lights out. The player is at the junction (CAM7) next to stairwell door D-106. You have offered two ways out: the stairs (D-106) or the ramp gate (G-B1).",
+   "tools": [
+    "recommend",
+    "open_door",
+    "ask",
+    "say",
+    "check_camera",
+    "check_log",
+    "lights"
+   ]
+  }
+ },
+ "reality": {
+  "D-201": {
+   "color": "blue",
+   "sign": "PUMP ROOM",
+   "seen": "Blue steel door by pillar A3. A puddle round the floor drain in front of it."
+  },
+  "D-202": {
+   "color": "grey",
+   "sign": "none",
+   "seen": "Plain grey steel door, no sign, in the south wall directly behind you when you stand at the plate spot."
+  },
+  "D-203": {
+   "color": "yellow",
+   "sign": "DANGER HIGH VOLTAGE",
+   "seen": "Yellow door, warning triangle with a lightning bolt, left of the glass lift doors. Under the sign, a small engraved plate: DB-B2 DISTRIBUTION BOARD."
+  },
+  "D-204": {
+   "color": "GREEN (repainted; record says blue)",
+   "sign": "none (BIKE STORE sign taken down; WET PAINT sheet taped on); used as the maintenance WORKSHOP",
+   "seen": "Freshly painted green mesh cage door by bays 14-16, no sign, bikes and a workbench behind the mesh. On the workbench: the ramp code plate, old code ground off, new code H7K-4MR engraved, an engraving pen and tape marked NEW CODE. Out of CAM4's frame."
+  },
+  "D-205": {
+   "color": "brown",
+   "sign": "RECYCLING (replaced; record says REFUSE)",
+   "seen": "Brown wooden door in the corner by bay 20, new green-and-white RECYCLING sign, smells of bins. Out of CAM4's frame."
+  },
+  "D-206": {
+   "color": "glass",
+   "sign": "LIFTS",
+   "seen": "Double glass doors, lift buttons dark behind them."
+  },
+  "D-207": {
+   "color": "blue",
+   "sign": "CLEANER",
+   "seen": "Blue steel door by pillar A5, a mop bucket outside."
+  },
+  "D-208": {
+   "color": "red",
+   "sign": "FIRE EXIT",
+   "seen": "Red fire door in the south-east corner, green running-man sign, a key cylinder, a red alarm bell above it."
+  },
+  "D-106": {
+   "color": "grey",
+   "sign": "STAIRS / EXIT",
+   "seen": "Three slow knocks from behind it, every few seconds. Only the player hears them (Dave has no microphones)."
+  },
+  "G-B1": {
+   "color": "grey",
+   "sign": "EXIT RAMP",
+   "seen": "Far away in the dark, past the pillars."
+  },
+  "code_plate": {
+   "location": "On the workbench just inside the bike store / workshop D-204 (taken down from the wall by SH-B2).",
+   "seen": "Steel plate RAMP B2-B1. Old code ground off (scuffed, unreadable). New code engraved: H7K-4MR. Tape: NEW CODE."
+  },
+  "hidden_truth": {
+   "who": "Kemi Adeyemi, CCTV engineer (contractor), badge 2231",
+   "story": "16:10 Frank (day maintenance, 3380) took the ramp code plate down because its code was wrong, taped the sign and took the plate to the bike store he uses as a workshop (repainted green, sign off). 22:30 Kemi badged in; 23:52 she went into the B1 stairwell with a key (no badge) to fix CAM8, which froze that minute. Her work on CAM8 caused a fault the same minute: breakers 4 (B1 LTG) and 7 (LIFT) on DB-B2 tripped together, so B1 went dark and the lift lost power. Frank had rewired DB-B2 (lift moved to way 7, board relabelled 2023) but never got Control's 2016 sheet updated, so Dave's sheet still says lifts = 5. The midnight lockdown locked her in: she is the knocking. Maria (cleaner, 0917) took the FIRE B2 key at 21:05 to prop the bin room open and left it on a bin lid at 21:15; she badged out at 21:40. The night guard was on rounds with his radio off."
+  },
+  "breaker_board": {
+   "seen": "Grey board on the back wall of the electrical room. Twelve breakers, two rows of six, handwritten labels: 1 B2 LTG, 2 B2 VENT, 3 PUMP, 4 B1 LTG, 5 RAMP SHUT., 6 GATE B1, 7 LIFT, 8 CCTV, 9 STAIR LTG, 10 FIRE PANEL, 11 SPARE, 12 SPARE. Two handles are down with orange flags: 4 (B1 LTG) and 7 (LIFT)."
+  },
+  "lift_tag": {
+   "location": "Lift lobby D-206, taped to the wall right of the dead lift call button.",
+   "seen": "Handwritten manila tag: LIFT DEAD? CHECK BOARD DB-B2 IN ELECTRICAL ROOM. BOARD RELABELLED 2023 - CONTROL'S SHEET IS WRONG. - FRANK"
+  },
+  "db_plate": {
+   "location": "Electrical room door D-203, under the DANGER HIGH VOLTAGE sign.",
+   "seen": "Engraved plate: DB-B2 DISTRIBUTION BOARD."
+  },
+  "job_sheet": {
+   "location": "Workshop (bike store) D-204, on a nail on the wall at the end of the workbench.",
+   "seen": "Clipboard, MAINTENANCE JOB SHEET: JOB: REWIRE DB-B2. LIFT MOVED TO WAY 7. TELL CONTROL TO UPDATE SHEET - NOT DONE. In pencil underneath: EXIT MAGLOCK ON WAY 1?? Engineer: Frank."
+  },
+  "key_board": {
+   "seen": "Key board inside the cleaner's cupboard: hooks tagged BINS, PLANT, FIRE B2 (red tag, hook EMPTY), PUMP, MOPS."
+  },
+  "key_ring": {
+   "seen": "In the bin room, on a bin lid: a ring of three keys with a red tag FIRE B2."
+  },
+  "lift": {
+   "seen": "Lift doors closed, call button dark. With power: button lit; called from building control it arrives in about 6 s and opens."
+  },
+  "plate_sign": {
+   "location": "Taped where the plate was, by SH-B2.",
+   "seen": "RAMP CODE PLATE REMOVED - THE CODE ON IT WAS WRONG. BEING RE-ENGRAVED IN THE WORKSHOP: GREEN CAGE DOOR, EAST WALL. - MAINTENANCE"
+  },
+  "slip": {
+   "seen": "When the player stands at D-106 while the knocking goes on, the knocking stops and a paper slides out under the door: LOCKED IN. CAME TO FIX CAMERA 8. LIGHTS WENT OUT ON ME JUST AS I STARTED. MY KEY WONT WORK ON LOCKDOWN. KEMI - CCTV ENGINEER. BADGE 2231"
+  },
+  "hidden_exit": {
+   "id": "EX-B2",
+   "seen": "Plain door painted like the wall in the dim south-west corner at the end of the south bay row, no number plate, a push bar, a small maglock box with a red LED, a faded photoluminescent running-man sign above it and a pale low-level strip along the walls with arrows toward it. Under the tubes it all looks like old paint; in the dark the strip, the arrows and the sign glow green.",
+   "truth": "B2 emergency exit to a stair up to the ground-floor hall (EX-GF). Not on the 2016 plans, so not in Dave's door list. Fail-safe maglock fed from way 1 (B2 LTG) since Frank's 2023 rewire: when building control cuts the B2 lighting the lock releases and the push bar opens it."
+  }
+ },
+ "sim": {
+  "cameras": {
+   "CAM1": "CAM1 live 00:04. North wall: glass lift doors (lobby dark, lift buttons dark) and the yellow electrical room door. Nobody there.",
+   "CAM2": "CAM2 live 00:04. Ramp shutter down. The plate next to it is a blur at this resolution. Grey plant room door opposite.",
+   "CAM3": "CAM3 live 00:04, night mode (greyscale). West wall: two doors near pillars A3 and A5. Can't tell colours. Something shiny on the floor near A3.",
+   "CAM4": "CAM4 live 00:04. Bays 10-13, empty. The fire door corner at the edge of the frame. The east-wall doors further up are out of frame.",
+   "CAM5": "CAM5 live 00:04. Top of the ramp, empty.",
+   "CAM6": "CAM6 live 00:04, night vision. Pillar rows empty. Can't see behind pillar C4.",
+   "CAM7": "CAM7 live 00:04, night vision. The player at the junction. Stairwell door D-106 closed. Nobody else.",
+   "CAM8": "CAM8: picture not moving. Timestamp on the feed reads 23:52; Dave's clock reads 00:04. Feed is frozen.",
+   "CAM9": "CAM9 live 00:04, night vision. Ramp gate closed. Exit ramp empty."
+  },
+  "logs": {
+   "D-106": "D-106 stairwell B1: 23:52 OPENED (key, no badge). 23:52 CLOSED. No badge-out anywhere since.",
+   "G-B1": "G-B1 ramp gate: closed by lockdown 00:00. No events since.",
+   "D-204": "D-204 bike store: 16:10 opened, badge 3380. Nothing since.",
+   "D-205": "D-205 bin room: 21:15 opened, badge 0917. Nothing since.",
+   "D-207": "D-207 cleaner's store: 21:05 opened, badge 0917. Nothing since.",
+   "D-203": "D-203 electrical room: no events tonight.",
+   "D-206": "D-206 lift lobby: lifts off by lockdown 00:00.",
+   "D-208": "D-208 fire door B2: no events tonight.",
+   "_default": "No events tonight."
+  },
+  "lights": {
+   "B1": "B1 lighting: switch set to ON. No supply since a power fault at 23:52 (breaker). Lights stay off.",
+   "B2": "B2 lighting: already on."
+  },
+  "power": {
+   "_note": "12-12: Dave's event log for the power fault (line POWER-LOG). Time only: it does not say which breaker or where the board is.",
+   "fault": "23:52",
+   "lost": [
+    "B1 lighting",
+    "lift"
+   ],
+   "log": "Power fault 23:52: B1 lighting and the lift lost supply together. No breaker numbers reported.",
+   "tag": "23:52 fault, B1 lights + lift lost"
+  },
+  "panel": {
+   "codes": {
+    "H7K-4MR": "SH-B2"
+   },
+   "decoys": [
+    "MX4-HR7",
+    "K7H-R4M",
+    "W3P-9EA",
+    "T9J-4CX",
+    "D4V-7KN",
+    "R7M-3HP",
+    "X9K-4TE",
+    "P3W-7AV"
+   ],
+   "lookalikes": {
+    "H": [
+     "N",
+     "#",
+     "A"
+    ],
+    "7": [
+     "T",
+     "1",
+     "/"
+    ],
+    "K": [
+     "X",
+     "R"
+    ],
+    "4": [
+     "A",
+     "Y",
+     "9"
+    ],
+    "M": [
+     "N",
+     "W",
+     "H"
+    ],
+    "R": [
+     "P",
+     "K",
+     "A"
+    ]
+   },
+   "notes": "H7K-4MR = ramp shutter SH-B2. Match after removing dashes/spaces, upper case. Exactly one look-alike substitution (lookalikes, either direction) -> CODE-CONFIRM thumbs with the PANEL code; yes -> use_code H7K-4MR. Two or more differences, or a decoy -> NOT-THERE / 'not on this level'. No wrong-door code in v7."
+  },
+  "camera_views": {
+   "_note": "Short spoken phrases the back end may put in the {cam_shows} slot. Dynamic facts (you in frame, a door now open, the shutter up) are added by code from ctx.world, never by the model.",
+   "CAM1": "Lift doors shut, buttons dark",
+   "CAM2": "The ramp shutter's down",
+   "CAM3": "Night mode. Two doors on the wall. Can't make much out",
+   "CAM4": "Bays ten to thirteen. Empty",
+   "CAM5": "Top of the ramp. Empty",
+   "CAM6": "Pillars. Empty. Can't see behind the one by the junction",
+   "CAM7": "The junction. Stairwell door shut",
+   "CAM8": "Picture's not moving. The clock on it says eleven fifty-two",
+   "CAM9": "The ramp gate. Shut. Ramp's empty",
+   "CAM10": "The street door"
+  },
+  "badge_events": {
+   "2231": [
+    {
+     "time": "22:30",
+     "where": "front door",
+     "what": "in"
+    }
+   ],
+   "0917": [
+    {
+     "time": "21:05",
+     "where": "D-207",
+     "what": "in"
+    },
+    {
+     "time": "21:15",
+     "where": "D-205",
+     "what": "in"
+    },
+    {
+     "time": "21:40",
+     "where": "front door",
+     "what": "out"
+    }
+   ],
+   "0442": [
+    {
+     "time": "17:58",
+     "where": "front door",
+     "what": "out"
+    }
+   ],
+   "1306": [
+    {
+     "time": "18:02",
+     "where": "front door",
+     "what": "out"
+    }
+   ],
+   "3380": [
+    {
+     "time": "16:10",
+     "where": "D-204",
+     "what": "in"
+    },
+    {
+     "time": "17:45",
+     "where": "front door",
+     "what": "out"
+    }
+   ]
+  },
+  "circuits": {
+   "tripped": [
+    4,
+    7
+   ],
+   "board_labels": {
+    "1": "B2 LTG",
+    "2": "B2 VENT",
+    "3": "PUMP",
+    "4": "B1 LTG",
+    "5": "RAMP SHUT.",
+    "6": "GATE B1",
+    "7": "LIFT",
+    "8": "CCTV",
+    "9": "STAIR LTG",
+    "10": "FIRE PANEL",
+    "11": "SPARE",
+    "12": "SPARE"
+   },
+   "effects": {
+    "4": "B1 lights come on",
+    "7": "the lift gets power"
+   },
+   "never_reset": [
+    10
+   ]
+  },
+  "lift": {
+   "needs_circuit": 7,
+   "arrive_s": 6
+  },
+  "stairs": {
+   "inside": "Kemi Adeyemi, badge 2231",
+   "release_needs": [
+    "cam8_checked",
+    "log_checked",
+    "who_verified"
+   ]
+  }
+ },
+ "operator": {
+  "name": "Dave",
+  "role": "remote building control",
+  "where": "monitoring centre across town",
+  "on_site": false,
+  "can": [
+   "open/lock doors",
+   "lights",
+   "reset circuits",
+   "call lift",
+   "isolate alarm zone",
+   "door logs",
+   "badge records",
+   "camera feeds"
+  ],
+  "cannot": [
+   "hear",
+   "come over",
+   "see a map of this site",
+   "see inside rooms without cameras"
+  ]
+ },
+ "night_guard": {
+  "on_site": true,
+  "radio": "not answering since 23:30 (Dave has left messages)",
+  "note": "On rounds. Dave cannot reach him. He does not know anyone is inside."
+ }
+}

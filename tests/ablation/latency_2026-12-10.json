@@ -1,0 +1,350 @@
+{
+ "report": {
+  "date": "2026-12-10",
+  "n": 36,
+  "kept": 36,
+  "kept_and_exact": 36,
+  "read_s": {
+   "p50": 0.56,
+   "p95": 0.91,
+   "max": 1.22
+  },
+  "turn_s": {
+   "p50": 0.37,
+   "p95": 0.45,
+   "max": 0.47
+  },
+  "note_to_line_s": {
+   "p50": 0.9,
+   "p95": 1.29,
+   "max": 1.64
+  },
+  "mean_read_s": 0.58
+ },
+ "rows": [
+  {
+   "font": "Inkfree.ttf",
+   "aug": "clean",
+   "written": "call the lift",
+   "read": "call the lift",
+   "ok": true,
+   "read_s": 1.215,
+   "turn_s": 0.426
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "clean",
+   "written": "OPEN 905",
+   "read": "OPEN 905",
+   "ok": true,
+   "read_s": 0.532,
+   "turn_s": 0.0
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "clean",
+   "written": "H7K-4MR",
+   "read": "H7K-4MR",
+   "ok": true,
+   "read_s": 0.582,
+   "turn_s": 0.0
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "clean",
+   "written": "who are you",
+   "read": "who are you",
+   "ok": true,
+   "read_s": 0.853,
+   "turn_s": 0.374
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "clean",
+   "written": "I hear knocking",
+   "read": "I hear knocking",
+   "ok": true,
+   "read_s": 0.566,
+   "turn_s": 0.437
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "clean",
+   "written": "reset breaker 7",
+   "read": "reset breaker 7",
+   "ok": true,
+   "read_s": 0.547,
+   "turn_s": 0.371
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "soft",
+   "written": "call the lift",
+   "read": "call the lift",
+   "ok": true,
+   "read_s": 0.45,
+   "turn_s": 0.382
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "soft",
+   "written": "OPEN 905",
+   "read": "OPEN 905",
+   "ok": true,
+   "read_s": 0.531,
+   "turn_s": 0.0
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "soft",
+   "written": "H7K-4MR",
+   "read": "H7K-4MR",
+   "ok": true,
+   "read_s": 0.515,
+   "turn_s": 0.0
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "soft",
+   "written": "who are you",
+   "read": "who are you",
+   "ok": true,
+   "read_s": 0.456,
+   "turn_s": 0.433
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "soft",
+   "written": "I hear knocking",
+   "read": "I hear knocking",
+   "ok": true,
+   "read_s": 0.528,
+   "turn_s": 0.385
+  },
+  {
+   "font": "Inkfree.ttf",
+   "aug": "soft",
+   "written": "reset breaker 7",
+   "read": "reset breaker 7",
+   "ok": true,
+   "read_s": 0.487,
+   "turn_s": 0.373
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "clean",
+   "written": "call the lift",
+   "read": "call the lift",
+   "ok": true,
+   "read_s": 0.548,
+   "turn_s": 0.375
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "clean",
+   "written": "OPEN 905",
+   "read": "OPEN 905",
+   "ok": true,
+   "read_s": 0.466,
+   "turn_s": 0.0
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "clean",
+   "written": "H7K-4MR",
+   "read": "H7K-4MR",
+   "ok": true,
+   "read_s": 0.604,
+   "turn_s": 0.0
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "clean",
+   "written": "who are you",
+   "read": "who are you",
+   "ok": true,
+   "read_s": 0.527,
+   "turn_s": 0.469
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "clean",
+   "written": "I hear knocking",
+   "read": "I hear knocking",
+   "ok": true,
+   "read_s": 0.496,
+   "turn_s": 0.376
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "clean",
+   "written": "reset breaker 7",
+   "read": "reset breaker 7",
+   "ok": true,
+   "read_s": 0.51,
+   "turn_s": 0.371
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "soft",
+   "written": "call the lift",
+   "read": "call the lift",
+   "ok": true,
+   "read_s": 0.455,
+   "turn_s": 0.437
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "soft",
+   "written": "OPEN 905",
+   "read": "OPEN 905",
+   "ok": true,
+   "read_s": 0.445,
+   "turn_s": 0.0
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "soft",
+   "written": "H7K-4MR",
+   "read": "H7K-4MR",
+   "ok": true,
+   "read_s": 0.502,
+   "turn_s": 0.0
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "soft",
+   "written": "who are you",
+   "read": "who are you",
+   "ok": true,
+   "read_s": 0.497,
+   "turn_s": 0.401
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "soft",
+   "written": "I hear knocking",
+   "read": "I hear knocking",
+   "ok": true,
+   "read_s": 0.491,
+   "turn_s": 0.427
+  },
+  {
+   "font": "segoepr.ttf",
+   "aug": "soft",
+   "written": "reset breaker 7",
+   "read": "reset breaker 7",
+   "ok": true,
+   "read_s": 0.573,
+   "turn_s": 0.342
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "clean",
+   "written": "call the lift",
+   "read": "call the lift",
+   "ok": true,
+   "read_s": 0.556,
+   "turn_s": 0.359
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "clean",
+   "written": "OPEN 905",
+   "read": "OPEN 905",
+   "ok": true,
+   "read_s": 0.612,
+   "turn_s": 0.0
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "clean",
+   "written": "H7K-4MR",
+   "read": "H7K-4MR",
+   "ok": true,
+   "read_s": 0.597,
+   "turn_s": 0.0
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "clean",
+   "written": "who are you",
+   "read": "who are you",
+   "ok": true,
+   "read_s": 0.91,
+   "turn_s": 0.379
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "clean",
+   "written": "I hear knocking",
+   "read": "I hear knocking",
+   "ok": true,
+   "read_s": 0.651,
+   "turn_s": 0.414
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "clean",
+   "written": "reset breaker 7",
+   "read": "reset breaker 7",
+   "ok": true,
+   "read_s": 0.632,
+   "turn_s": 0.354
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "soft",
+   "written": "call the lift",
+   "read": "call the lift",
+   "ok": true,
+   "read_s": 0.581,
+   "turn_s": 0.453
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "soft",
+   "written": "OPEN 905",
+   "read": "OPEN 905",
+   "ok": true,
+   "read_s": 0.57,
+   "turn_s": 0.0
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "soft",
+   "written": "H7K-4MR",
+   "read": "H7K-4MR",
+   "ok": true,
+   "read_s": 0.606,
+   "turn_s": 0.0
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "soft",
+   "written": "who are you",
+   "read": "who are you",
+   "ok": true,
+   "read_s": 0.563,
+   "turn_s": 0.453
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "soft",
+   "written": "I hear knocking",
+   "read": "I hear knocking",
+   "ok": true,
+   "read_s": 0.621,
+   "turn_s": 0.44
+  },
+  {
+   "font": "comic.ttf",
+   "aug": "soft",
+   "written": "reset breaker 7",
+   "read": "reset breaker 7",
+   "ok": true,
+   "read_s": 0.575,
+   "turn_s": 0.45
+  }
+ ]
+}

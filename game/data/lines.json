@@ -1,0 +1,5537 @@
+{
+ "_meta": {
+  "version": "v7",
+  "source": "docs/LINES_v5.md (2026-12-08) + the v5 ending change (door opens at once, Dave runs out). Hand-edit THIS file to fix a line; tools/build_lines.py is the retired v4 builder: do not run it.",
+  "fields": "id, speaker (GUARD|DAVE), text (the subtitle), emotion (steady|nervous|panicked, for the later voice batch), delivery (extra note), beat (OPEN|P1|P2|EXIT|ANY), camera (the camera that speaks it; absent = the linked / last-seen / nearest live camera), beep (faint positional PA beep from that camera), waits (note|thumbs|either: the line asks the player for something; arms the nudge timers), tier (V1|V2|S|X; X/S lines exist but the story does not use them), kind/states (the measured agent bank's fields, used by the backend menu code), measured (the ID is in the measured eval bank tests/agent_feasibility/lines.json; NEED-CODE and ASK-ROUTE texts changed in v5)",
+  "voice": "No voice yet. If game/audio/guard/<id>.wav exists it is played (positional) instead of the beep; nothing depends on it.",
+  "removed": "END-PA, END-WAIT, END-01, old END-02, SFX-BREATH (old ending: key shutter, the guard runs down and hauls it up).",
+  "v6": "v6 (docs/DESIGN_v6.md, ARCHITECTURE.md 'Lines and templates'): fixed lines stay in `lines`; lines the v6 story must not play carry v6:false. New `templates`: {id: {text: [variant, ...], slots: [names], waits?, camera?, tag?, use}}. A template is played only when EVERY slot is filled by code from checked data (tool results, ctx, the note text after re-check); never by the model. Variant = uses[id] % len(text). Render: replace {name} with the slot value. `slots` documents each slot's source and format; `phrases` holds the fixed fragments code composes slots from.",
+  "v7": "v7 (docs/DESIGN_v7.md): the voice is DAVE, remote building control (speaker DAVE, beep from a camera). GUARD = the on-site night guard, ending only, in person (no beep). KEMI = the CCTV engineer in the B1 stairwell. Lines/templates with v7:false (or v6:false) are never played. The note text is never shown on screen (tags.console_only); it is on the Tab console and the end card only.",
+  "speakers": {
+   "DAVE": "remote operator; subtitle label DAVE; PA beep from the speaking camera",
+   "GUARD": "night guard, in person at the street door; label GUARD; positional from his model; no beep",
+   "KEMI": "CCTV engineer; label KEMI; positional from her; no beep"
+  }
+ },
+ "lines": {
+  "O-01": {
+   "id": "O-01",
+   "speaker": "DAVE",
+   "text": "Hello? ...Hello? Is someone down there?",
+   "emotion": "nervous",
+   "delivery": "called across the garage",
+   "beat": "OPEN",
+   "camera": "CAM2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-01b": {
+   "id": "O-01b",
+   "speaker": "DAVE",
+   "text": "Hello? If you can hear me, step in front of a camera. One with a red light.",
+   "emotion": "nervous",
+   "delivery": "called",
+   "beat": "OPEN",
+   "camera": "CAM2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-01c": {
+   "id": "O-01c",
+   "speaker": "DAVE",
+   "text": "No... this way. Follow my voice. The camera with the red light.",
+   "emotion": "nervous",
+   "delivery": "called",
+   "beat": "OPEN",
+   "camera": "CAM2",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ],
+   "v6": false
+  },
+  "O-02": {
+   "id": "O-02",
+   "speaker": "DAVE",
+   "text": "There you are. Don't shout. I can see you, but I can't hear you.",
+   "emotion": "nervous",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-03": {
+   "id": "O-03",
+   "speaker": "DAVE",
+   "text": "Can you hear me? Give me a thumbs up and hold it still.",
+   "emotion": "nervous",
+   "beat": "OPEN",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-03b": {
+   "id": "O-03b",
+   "speaker": "DAVE",
+   "text": "Show me a thumb or a wave. Hold it still. The picture's slow.",
+   "emotion": "nervous",
+   "beat": "OPEN",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-THUMBDOWN": {
+   "id": "O-THUMBDOWN",
+   "speaker": "DAVE",
+   "text": "...Thumbs down. But you heard me. I'll take it.",
+   "emotion": "steady",
+   "delivery": "wry",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-04": {
+   "id": "O-04",
+   "speaker": "DAVE",
+   "text": "Okay. Good. Hi.",
+   "emotion": "steady",
+   "delivery": "relieved",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-05": {
+   "id": "O-05",
+   "speaker": "DAVE",
+   "text": "I'm Dave, remote building control. I'm across town, watching you on CCTV. The midnight lockdown shut you in.",
+   "emotion": "steady",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-06": {
+   "id": "O-06",
+   "speaker": "DAVE",
+   "text": "Write down anything you need to tell me. Hold it up to a camera with a red light.",
+   "emotion": "steady",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-08": {
+   "id": "O-08",
+   "speaker": "DAVE",
+   "text": "Let's try it. What's your name? Write it down.",
+   "emotion": "steady",
+   "beat": "OPEN",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-09": {
+   "id": "O-09",
+   "speaker": "DAVE",
+   "text": "Got it. That's how this works. You write, I read.",
+   "emotion": "steady",
+   "delivery": "a little pleased",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "O-09b": {
+   "id": "O-09b",
+   "speaker": "DAVE",
+   "text": "Not what I asked. But I can read it. That's how we do this.",
+   "emotion": "steady",
+   "delivery": "wry",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ],
+   "v6": false
+  },
+  "READ-WAIT": {
+   "id": "READ-WAIT",
+   "speaker": "DAVE",
+   "text": "Hang on.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "READ-BAD": {
+   "id": "READ-BAD",
+   "speaker": "DAVE",
+   "text": "Sorry, I can't read that. Old camera. Can you write it bigger?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "READ-BAD2": {
+   "id": "READ-BAD2",
+   "speaker": "DAVE",
+   "text": "Still can't read it. Get closer and hold it still.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "READ-ZOOM": {
+   "id": "READ-ZOOM",
+   "speaker": "DAVE",
+   "text": "Hang on. Let me zoom in. ...Okay. Try again.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "READ-NONE": {
+   "id": "READ-NONE",
+   "speaker": "DAVE",
+   "text": "I can't see any writing on that. Try again?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "note": "plays as READ-BAD until voiced"
+  },
+  "FRAME-CLOSER": {
+   "id": "FRAME-CLOSER",
+   "speaker": "DAVE",
+   "text": "Hold it closer. Fill the picture with it.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-SIDEWAYS": {
+   "id": "GEST-SIDEWAYS",
+   "speaker": "DAVE",
+   "text": "So-so? I need a yes or a no.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-UNCLEAR": {
+   "id": "GEST-UNCLEAR",
+   "speaker": "DAVE",
+   "text": "I couldn't make that out. Yes or no?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-WORDS": {
+   "id": "GEST-WORDS",
+   "speaker": "DAVE",
+   "text": "I need words for this one. Write it down.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-NOQ": {
+   "id": "GEST-NOQ",
+   "speaker": "DAVE",
+   "text": "Thumbs up. ...I didn't ask anything. But thanks.",
+   "emotion": "steady",
+   "delivery": "amused",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "v6": false
+  },
+  "LOST-YOU": {
+   "id": "LOST-YOU",
+   "speaker": "DAVE",
+   "text": "I've lost you. Get in front of a camera and face it.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "LINK-LAG": {
+   "id": "LINK-LAG",
+   "speaker": "DAVE",
+   "text": "The picture froze. Show me again?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "NUDGE-01": {
+   "id": "NUDGE-01",
+   "speaker": "DAVE",
+   "text": "You still there?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "NUDGE-WRITE": {
+   "id": "NUDGE-WRITE",
+   "speaker": "DAVE",
+   "text": "Take your time. Big letters.",
+   "emotion": "steady",
+   "delivery": "gentle",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "ASK-REWRITE": {
+   "id": "ASK-REWRITE",
+   "speaker": "DAVE",
+   "text": "I can't make sense of that. Can you write it again in simple words?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "OFF-TOPIC": {
+   "id": "OFF-TOPIC",
+   "speaker": "DAVE",
+   "text": "I don't think that helps us right now.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "INSULT": {
+   "speaker": "DAVE",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "id": "INSULT",
+   "text": "Wow. I'm the one trying to get you out, you know.",
+   "emotion": "hurt"
+  },
+  "INSULT2": {
+   "speaker": "DAVE",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "id": "INSULT2",
+   "text": "Charming. See how many doors that opens.",
+   "emotion": "annoyed"
+  },
+  "NO-ALL-DOORS": {
+   "id": "NO-ALL-DOORS",
+   "speaker": "DAVE",
+   "text": "I'm not opening every door. One number at a time.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "CANT-DO": {
+   "id": "CANT-DO",
+   "speaker": "DAVE",
+   "text": "I can't do that from here. I control doors, lights, power, the lift and the alarms. What do you need?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "NOT-ON-LIST": {
+   "id": "NOT-ON-LIST",
+   "speaker": "DAVE",
+   "text": "That number isn't on my door list. Check the plate again?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ]
+  },
+  "OPEN-REFUSED": {
+   "id": "OPEN-REFUSED",
+   "speaker": "DAVE",
+   "text": "The panel won't let me. Not from here.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V2",
+   "kind": "auto",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "FIRE-SEALED": {
+   "id": "FIRE-SEALED",
+   "speaker": "DAVE",
+   "text": "That fire door's chained and padlocked. I can't open it from here. You need the padlock key.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "measured": true
+  },
+  "LIFTS-OFF": {
+   "id": "LIFTS-OFF",
+   "speaker": "DAVE",
+   "text": "Lifts are off at night. I can't call them.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "v6": false
+  },
+  "NO-PHONE": {
+   "id": "NO-PHONE",
+   "speaker": "DAVE",
+   "text": "These are speakers, not a phone. I can't put a call through. I'm all you've got.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "CALL-POLICE": {
+   "id": "CALL-POLICE",
+   "speaker": "DAVE",
+   "text": "I've called it in, but it's not urgent for them. It'll be hours. I'm quicker.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "WHO-AM-I": {
+   "id": "WHO-AM-I",
+   "speaker": "DAVE",
+   "text": "Dave, remote building control. I'm off site. I've got cameras and controls, nothing else.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "NO-HEAR": {
+   "id": "NO-HEAR",
+   "speaker": "DAVE",
+   "text": "I still can't hear you. No microphones. Write it down.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "DESK-STAY": {
+   "id": "DESK-STAY",
+   "speaker": "DAVE",
+   "text": "I can't come to you. I'm across town. Write me a door number and I'll open it.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "TIME-NOW": {
+   "id": "TIME-NOW",
+   "speaker": "DAVE",
+   "text": "It's just gone midnight. Day shift starts at six. We're not waiting that long.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "STAY-CALM": {
+   "id": "STAY-CALM",
+   "speaker": "DAVE",
+   "text": "Breathe. I'm right here. We'll get you out.",
+   "emotion": "steady",
+   "delivery": "gentle",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "SFX-HM": {
+   "id": "SFX-HM",
+   "speaker": "DAVE",
+   "text": "Hm.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "SFX-OKAY": {
+   "id": "SFX-OKAY",
+   "speaker": "DAVE",
+   "text": "Okay...",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "P1-01": {
+   "id": "P1-01",
+   "speaker": "DAVE",
+   "text": "The ramp shutter needs its code. There should be a code plate by it. My camera can't read it. Can you?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "camera": "CAM2",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ]
+  },
+  "RECORDS-WARN": {
+   "id": "RECORDS-WARN",
+   "speaker": "DAVE",
+   "text": "My door list is from the old plans. If what you see doesn't match what I say, go with your eyes.",
+   "emotion": "steady",
+   "beat": "P1",
+   "camera": "CAM2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "P1-02": {
+   "id": "P1-02",
+   "speaker": "DAVE",
+   "text": "The plate, right of the shutter. Write down what's on it.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ]
+  },
+  "PLATE-WHERE": {
+   "id": "PLATE-WHERE",
+   "speaker": "DAVE",
+   "text": "Wrong code? That explains a lot. There's no workshop on my list, though. Find it and write me its door number.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ]
+  },
+  "P1-HINT-DOOR": {
+   "id": "P1-HINT-DOOR",
+   "speaker": "DAVE",
+   "text": "Whatever door you're looking at, describe it. Colour, sign, anything.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "v6": false,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "P1-SLOWWAY": {
+   "id": "P1-SLOWWAY",
+   "speaker": "DAVE",
+   "text": "Let's do it the slow way. I'll name them. Give me a sign when I get it.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "names the bike store first",
+   "v6": false
+  },
+  "P1-GUESS": {
+   "id": "P1-GUESS",
+   "speaker": "DAVE",
+   "text": "Right. I'm guessing now. Plates go in a store. The bike store, east wall. I've opened it.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "zero-input failsafe",
+   "v6": false
+  },
+  "P1-04": {
+   "id": "P1-04",
+   "speaker": "DAVE",
+   "text": "Got it? Bring it back to the shutter. I want to watch it go up. Write the code, big as you can.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "v6": false
+  },
+  "CODE-AT-SHUTTER": {
+   "id": "CODE-AT-SHUTTER",
+   "speaker": "DAVE",
+   "text": "Stand by the shutter where I can see you. I want to watch it go up.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "code note away from CAM2"
+  },
+  "CODE-TRY": {
+   "id": "CODE-TRY",
+   "speaker": "DAVE",
+   "text": "A code. Let me put it in.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "measured": true
+  },
+  "P1-OPEN": {
+   "id": "P1-OPEN",
+   "speaker": "DAVE",
+   "text": "There. I can see it going up.",
+   "emotion": "steady",
+   "delivery": "relieved",
+   "beat": "P1",
+   "camera": "CAM2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ]
+  },
+  "P1-WRONGDOOR": {
+   "id": "P1-WRONGDOOR",
+   "speaker": "DAVE",
+   "text": "That's the plant room. Behind you. Wrong door. That plate had two codes on it, didn't it? Which one's current?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "camera": "CAM2",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "v7": false
+  },
+  "READ-CONFLICT": {
+   "id": "READ-CONFLICT",
+   "speaker": "DAVE",
+   "text": "You wrote two codes. Which one? Write just that one.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ]
+  },
+  "NEED-CODE": {
+   "id": "NEED-CODE",
+   "speaker": "DAVE",
+   "text": "I can't open the shutter without its code. There should be a plate by it.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "measured": true
+  },
+  "NOT-THERE": {
+   "id": "NOT-THERE",
+   "speaker": "DAVE",
+   "text": "The panel doesn't know that one. Check the plate again? It's six characters.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ]
+  },
+  "CONFIRM-KR4X": {
+   "id": "CONFIRM-KR4X",
+   "speaker": "DAVE",
+   "text": "K, R, four, X? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "code spelled out (enumerated)",
+   "v7": false
+  },
+  "CONFIRM-KX4R": {
+   "id": "CONFIRM-KX4R",
+   "speaker": "DAVE",
+   "text": "K, X, four, R? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "code spelled out (enumerated)",
+   "v7": false
+  },
+  "P1-TRYALL": {
+   "id": "P1-TRYALL",
+   "speaker": "DAVE",
+   "text": "Okay. Slow way. The panel lists two codes for this floor. I'll try both.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "v6": false
+  },
+  "P1-GO": {
+   "id": "P1-GO",
+   "speaker": "DAVE",
+   "text": "That's the ramp up. Go on. I'll find you on a camera up there.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "camera": "CAM2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ]
+  },
+  "ASK-COLOR": {
+   "id": "ASK-COLOR",
+   "speaker": "DAVE",
+   "text": "What colour is it? Write the colour.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-SIGN": {
+   "id": "ASK-SIGN",
+   "speaker": "DAVE",
+   "text": "Is there a sign on it? Write what it says.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-NEAR": {
+   "id": "ASK-NEAR",
+   "speaker": "DAVE",
+   "text": "What's next to it? A pillar number, a bay number. Anything.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-WHICH": {
+   "id": "ASK-WHICH",
+   "speaker": "DAVE",
+   "text": "There's more than one like that down there. Which one?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-201": {
+   "id": "ASK-CONFIRM-D-201",
+   "speaker": "DAVE",
+   "text": "The pump room? On my plans that's a blue door, PUMP ROOM. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-201",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-202": {
+   "id": "ASK-CONFIRM-D-202",
+   "speaker": "DAVE",
+   "text": "The plant room? On my plans that's a grey door, no sign. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-202",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-203": {
+   "id": "ASK-CONFIRM-D-203",
+   "speaker": "DAVE",
+   "text": "The electrical room? On my plans that's a yellow door, high voltage. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-203",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-204": {
+   "id": "ASK-CONFIRM-D-204",
+   "speaker": "DAVE",
+   "text": "The bike store? On my plans that's a cage door. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-204",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-205": {
+   "id": "ASK-CONFIRM-D-205",
+   "speaker": "DAVE",
+   "text": "The bin room? On my plans that's a brown door. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-205",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-206": {
+   "id": "ASK-CONFIRM-D-206",
+   "speaker": "DAVE",
+   "text": "The lift lobby? On my plans that's glass doors. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-206",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-207": {
+   "id": "ASK-CONFIRM-D-207",
+   "speaker": "DAVE",
+   "text": "The cleaner's cupboard? On my plans that's a blue door. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-207",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-CONFIRM-D-208": {
+   "id": "ASK-CONFIRM-D-208",
+   "speaker": "DAVE",
+   "text": "The fire door? On my plans that's red. That it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "note": "door=D-208",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "RECORDS-OLD": {
+   "id": "RECORDS-OLD",
+   "speaker": "DAVE",
+   "text": "My list says different. It's old. I'll go with your eyes.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "measured": true,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-DONE": {
+   "id": "OPEN-DONE",
+   "speaker": "DAVE",
+   "text": "There. That one's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "measured": true
+  },
+  "CAM-GRAINY": {
+   "id": "CAM-GRAINY",
+   "speaker": "DAVE",
+   "text": "This camera's in night mode. It's all grey, so I can't tell colours.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "measured": true
+  },
+  "VERIFY-BLIND": {
+   "id": "VERIFY-BLIND",
+   "speaker": "DAVE",
+   "text": "I opened it, but no camera of mine can see it. Is it the right one? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "VERIFY-OPEN": {
+   "id": "VERIFY-OPEN",
+   "speaker": "DAVE",
+   "text": "It's open. Is that the one you meant? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "VERIFY-YES": {
+   "id": "VERIFY-YES",
+   "speaker": "DAVE",
+   "text": "Good. It stays open. Go and look.",
+   "emotion": "steady",
+   "delivery": "relieved",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "VERIFY-FAR": {
+   "id": "VERIFY-FAR",
+   "speaker": "DAVE",
+   "text": "I opened it... but you're nowhere near it. Is that really yours? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1"
+   ],
+   "v6": false,
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "UNDO-ASK": {
+   "id": "UNDO-ASK",
+   "speaker": "DAVE",
+   "text": "Not that one. Locking it again. Tell me more about yours.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-201": {
+   "id": "OPEN-D-201",
+   "speaker": "DAVE",
+   "text": "There. The pump room's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-201",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-202": {
+   "id": "OPEN-D-202",
+   "speaker": "DAVE",
+   "text": "There. The plant room's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-202",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-203": {
+   "id": "OPEN-D-203",
+   "speaker": "DAVE",
+   "text": "There. The electrical room's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-203",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-204": {
+   "id": "OPEN-D-204",
+   "speaker": "DAVE",
+   "text": "There. The bike store's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-204",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-205": {
+   "id": "OPEN-D-205",
+   "speaker": "DAVE",
+   "text": "There. The bin room's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-205",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-206": {
+   "id": "OPEN-D-206",
+   "speaker": "DAVE",
+   "text": "There. The lift lobby's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-206",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN-D-207": {
+   "id": "OPEN-D-207",
+   "speaker": "DAVE",
+   "text": "There. The cleaner's cupboard's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V2",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-207",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "RECORDS-OLD-D-204": {
+   "id": "RECORDS-OLD-D-204",
+   "speaker": "DAVE",
+   "text": "My list says the bike store's a blue cage. You say green. New paint, then. The bike store's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-204, record=blue, seen=green",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "RECORDS-OLD-D-205": {
+   "id": "RECORDS-OLD-D-205",
+   "speaker": "DAVE",
+   "text": "My list says refuse. You say recycling. New sign, then. The bin room's open.",
+   "emotion": "steady",
+   "beat": "P1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P1"
+   ],
+   "note": "door=D-205, record=REFUSE, seen=RECYCLING",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-TWO-201-207": {
+   "id": "ASK-TWO-201-207",
+   "speaker": "DAVE",
+   "text": "The pump room, or the cleaner's cupboard? Write which one.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "pair=D-201/D-207 (the two blue doors)",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-TWO-204-205": {
+   "id": "ASK-TWO-204-205",
+   "speaker": "DAVE",
+   "text": "The bike store, or the bin room? Write which one.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "pair=D-204/D-205 (east wall)",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-TWO-204-207": {
+   "id": "ASK-TWO-204-207",
+   "speaker": "DAVE",
+   "text": "The bike store, or the cleaner's cupboard? Write which one.",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "pair=D-204/D-207 ('store', 'blue' by records; Dave's note copied at CAM2)",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-SIGN-GREEN": {
+   "id": "ASK-SIGN-GREEN",
+   "speaker": "DAVE",
+   "text": "No green door on my list. The paint's newer than my plans. Is there a sign on it? Or what's behind it?",
+   "emotion": "nervous",
+   "beat": "P1",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P1"
+   ],
+   "note": "colour=green, no record fits",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "P2-01": {
+   "id": "P2-01",
+   "speaker": "DAVE",
+   "text": "B1. Lights are out down there. Hang on.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM5",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ]
+  },
+  "LIGHTS-FAIL": {
+   "id": "LIGHTS-FAIL",
+   "speaker": "DAVE",
+   "text": "They're not coming on. The switch is on, but nothing's happening.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM5",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "measured": true
+  },
+  "P2-02": {
+   "id": "P2-02",
+   "speaker": "DAVE",
+   "text": "I've got you on night vision. You can't see, but I can. Follow my voice.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM5",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ]
+  },
+  "HOP-1": {
+   "id": "HOP-1",
+   "speaker": "DAVE",
+   "text": "Here. This one.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM6",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ]
+  },
+  "HOP-2": {
+   "id": "HOP-2",
+   "speaker": "DAVE",
+   "text": "Good. Now this one.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM7",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ]
+  },
+  "HOP-LOST": {
+   "id": "HOP-LOST",
+   "speaker": "DAVE",
+   "text": "No, other way. Follow my voice.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ]
+  },
+  "P2-STOP": {
+   "id": "P2-STOP",
+   "speaker": "DAVE",
+   "text": "Stop. Right there.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM7",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-CHOICE": {
+   "id": "P2-CHOICE",
+   "speaker": "DAVE",
+   "text": "Two ways out. Stairwell door, right next to you. Or the ramp, back past the pillars, the long way. I'd take the stairs. Say the word and I'll release it. Or tell me why not.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM7",
+   "beep": true,
+   "waits": "either",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-WHY": {
+   "id": "P2-WHY",
+   "speaker": "DAVE",
+   "text": "No? ...Why not? Write it. Quick.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-DEFAULT": {
+   "id": "P2-DEFAULT",
+   "speaker": "DAVE",
+   "text": "Okay. Stairs, then.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "ASK-ROUTE": {
+   "id": "ASK-ROUTE",
+   "speaker": "DAVE",
+   "text": "Ramp or stairs? Write which.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "either",
+   "tier": "V2",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "measured": true,
+   "v6": false
+  },
+  "ASK-WHAT-HEARD": {
+   "id": "ASK-WHAT-HEARD",
+   "speaker": "DAVE",
+   "text": "You heard something? What, and where from? Write it down.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "measured": true
+  },
+  "CHK-CAM-8": {
+   "id": "CHK-CAM-8",
+   "speaker": "DAVE",
+   "text": "Let me look in the stairwell.",
+   "emotion": "steady",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "CHK-LOG": {
+   "id": "CHK-LOG",
+   "speaker": "DAVE",
+   "text": "Pulling up the door log.",
+   "emotion": "steady",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P2"
+   ]
+  },
+  "CHK-CAM": {
+   "id": "CHK-CAM",
+   "speaker": "DAVE",
+   "text": "Let me look.",
+   "emotion": "steady",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P2"
+   ],
+   "note": "any camera except the stairwell"
+  },
+  "CAM-FROZEN": {
+   "id": "CAM-FROZEN",
+   "speaker": "DAVE",
+   "text": "Stairwell camera... it's frozen. The clock on it says eleven fifty-two. I haven't seen in there for ten minutes.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "measured": true,
+   "v6": false
+  },
+  "LOG-OPENED-NOBADGE": {
+   "id": "LOG-OPENED-NOBADGE",
+   "speaker": "DAVE",
+   "text": "Log says the stairwell door opened at eleven fifty-two. Nobody badged. Nobody badged out either.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "measured": true,
+   "v6": false
+  },
+  "LOG-NOTHING": {
+   "id": "LOG-NOTHING",
+   "speaker": "DAVE",
+   "text": "The log's clean. Nobody's opened that door tonight.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "CAM-CLEAR": {
+   "id": "CAM-CLEAR",
+   "speaker": "DAVE",
+   "text": "Nothing on that camera. Just you.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "CAM-BLIND": {
+   "id": "CAM-BLIND",
+   "speaker": "DAVE",
+   "text": "That's a blind spot. I can't see it from here. You'll have to be my eyes.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "P2-SAMEMINUTE": {
+   "id": "P2-SAMEMINUTE",
+   "speaker": "DAVE",
+   "text": "Eleven fifty-two. Same minute that camera froze. Somebody went in there and didn't want to be seen.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "auto",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-STILL": {
+   "id": "P2-STILL",
+   "speaker": "DAVE",
+   "text": "The knocking. Is it still going? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-STILL-YES": {
+   "id": "P2-STILL-YES",
+   "speaker": "DAVE",
+   "text": "Then they're right behind that door. Ramp. Now.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-STILL-NO": {
+   "id": "P2-STILL-NO",
+   "speaker": "DAVE",
+   "text": "Stopped? ...I don't like that either. Ramp.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "GO-STAIRS": {
+   "id": "GO-STAIRS",
+   "speaker": "DAVE",
+   "text": "Stairs. Releasing it.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "decision",
+   "states": [
+    "P2"
+   ],
+   "measured": true,
+   "v6": false
+  },
+  "P2-SLAM": {
+   "id": "P2-SLAM",
+   "speaker": "DAVE",
+   "text": "It shut. I didn't shut it. ...Give me a second.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-GAP-Q": {
+   "id": "P2-GAP-Q",
+   "speaker": "DAVE",
+   "text": "What did you see in there? Write it.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "note",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "note": "stairs branch, after the slam",
+   "v6": false
+  },
+  "P2-HEARD-Q": {
+   "id": "P2-HEARD-Q",
+   "speaker": "DAVE",
+   "text": "Did you hear anything in there? Yes or no?",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "note": "only if the player has not mentioned knocking",
+   "v6": false
+  },
+  "P2-HEARD-YES": {
+   "id": "P2-HEARD-YES",
+   "speaker": "DAVE",
+   "text": "Okay. Something's in there.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "note": "after P2-HEARD-Q thumbs up",
+   "v6": false
+  },
+  "P2-NOT-STAIRS": {
+   "id": "P2-NOT-STAIRS",
+   "speaker": "DAVE",
+   "text": "Not after that. I'm not opening it again. Ramp.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "GO-RAMP": {
+   "id": "GO-RAMP",
+   "speaker": "DAVE",
+   "text": "Ramp. Gate's opening. Follow my voice.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "decision",
+   "states": [
+    "P2"
+   ],
+   "measured": true,
+   "v6": false
+  },
+  "HOP-3": {
+   "id": "HOP-3",
+   "speaker": "DAVE",
+   "text": "Over here. Gate's up. Keep coming.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "camera": "CAM9",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "CAM-CLEAR-5": {
+   "id": "CAM-CLEAR-5",
+   "speaker": "DAVE",
+   "text": "Camera five. Nothing there. Just you.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "note": "cam=CAM5"
+  },
+  "CAM-CLEAR-6": {
+   "id": "CAM-CLEAR-6",
+   "speaker": "DAVE",
+   "text": "Camera six. Nothing there. Just you.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "note": "cam=CAM6 (rare: CAM6 normally reports the C4 blind spot)"
+  },
+  "CAM-CLEAR-7": {
+   "id": "CAM-CLEAR-7",
+   "speaker": "DAVE",
+   "text": "Camera seven. Nothing there. Just you.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V2",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "note": "cam=CAM7"
+  },
+  "CAM-CLEAR-9": {
+   "id": "CAM-CLEAR-9",
+   "speaker": "DAVE",
+   "text": "Camera nine. Nothing there. Just you.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "note": "cam=CAM9"
+  },
+  "CAM6-BLIND": {
+   "id": "CAM6-BLIND",
+   "speaker": "DAVE",
+   "text": "Mind that pillar. There's a bit behind it I can't see.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "S",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-C4": {
+   "id": "P2-C4",
+   "speaker": "DAVE",
+   "text": "Wait. Behind pillar C4 there's a spot I can't see. Look behind it for me. Tell me if it's clear.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "thumbs",
+   "tier": "S",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-C4-CLEAR": {
+   "id": "P2-C4-CLEAR",
+   "speaker": "DAVE",
+   "text": "Clear. Okay. Keep going.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "S",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-C4-WHAT": {
+   "id": "P2-C4-WHAT",
+   "speaker": "DAVE",
+   "text": "Something there? Write what.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "waits": "note",
+   "tier": "S",
+   "kind": "ask",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-C4-PRINTS": {
+   "id": "P2-C4-PRINTS",
+   "speaker": "DAVE",
+   "text": "Footprints? From C4 to the stairwell? ...That's how they got past my cameras.",
+   "emotion": "panicked",
+   "beat": "P2",
+   "beep": true,
+   "tier": "S",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "P2-C4-OTHER": {
+   "id": "P2-C4-OTHER",
+   "speaker": "DAVE",
+   "text": "Leave it. Keep going. Quick.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": true,
+   "tier": "S",
+   "kind": "say",
+   "states": [
+    "P2"
+   ],
+   "v6": false
+  },
+  "END-OPEN": {
+   "id": "END-OPEN",
+   "speaker": "DAVE",
+   "text": "That's you. Street door's coming up. Go on.",
+   "emotion": "nervous",
+   "delivery": "quick",
+   "beat": "EXIT",
+   "camera": "CAM10",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ]
+  },
+  "END-DAVE": {
+   "id": "END-DAVE",
+   "speaker": "DAVE",
+   "text": "Someone's out of the stairwell. Running. ...Torch, overalls. That's Dave. Maintenance.",
+   "emotion": "nervous",
+   "delivery": "then relieved",
+   "beat": "EXIT",
+   "camera": "CAM10",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": false
+  },
+  "DAVE-01": {
+   "id": "DAVE-01",
+   "speaker": "DAVE",
+   "text": "Hold it up! Don't let it come down!",
+   "emotion": "panicked",
+   "delivery": "shouting, out of breath",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": false
+  },
+  "END-GO": {
+   "id": "END-GO",
+   "speaker": "DAVE",
+   "text": "Go on. It's open.",
+   "emotion": "nervous",
+   "beat": "EXIT",
+   "camera": "CAM10",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ]
+  },
+  "END-02": {
+   "id": "END-02",
+   "speaker": "DAVE",
+   "text": "That was Dave. Maintenance. His badge went in at six forty and never came out. He was the knocking. ...Sorry, Dave.",
+   "emotion": "steady",
+   "delivery": "uneasy, then wry",
+   "beat": "EXIT",
+   "camera": "CAM10",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "note": "v5 short ending: names Dave after you are out (END-DAVE no longer played).",
+   "v7": false
+  },
+  "G-01": {
+   "id": "G-01",
+   "speaker": "DAVE",
+   "text": "Right. Three ways off your floor: a ramp shutter, a lift and a fire door. No idea where.",
+   "emotion": "steady",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ]
+  },
+  "G-02": {
+   "id": "G-02",
+   "speaker": "DAVE",
+   "text": "Find one. For any door you want open, write me the number off its plate.",
+   "emotion": "steady",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ],
+   "waits": "note"
+  },
+  "B1-01": {
+   "id": "B1-01",
+   "speaker": "DAVE",
+   "text": "B1. Lights are out up there. I've got you on night vision.",
+   "emotion": "nervous",
+   "beat": "B1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "B1"
+   ],
+   "camera": "CAM5"
+  },
+  "B1-01-LIT": {
+   "id": "B1-01-LIT",
+   "speaker": "DAVE",
+   "text": "B1. Lights are on up there. That was you at the board.",
+   "emotion": "steady",
+   "beat": "B1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "B1"
+   ],
+   "camera": "CAM5"
+  },
+  "B1-02": {
+   "id": "B1-02",
+   "speaker": "DAVE",
+   "text": "Two ways out up there: a stairwell door and a ramp gate. You'll find them before I do.",
+   "emotion": "steady",
+   "beat": "B1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "B1"
+   ],
+   "camera": "CAM5"
+  },
+  "B1-03": {
+   "id": "B1-03",
+   "speaker": "DAVE",
+   "text": "I'll talk from whichever camera can see you.",
+   "emotion": "steady",
+   "beat": "B1",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "B1"
+   ],
+   "camera": "CAM5"
+  },
+  "DAVE-02": {
+   "id": "DAVE-02",
+   "speaker": "DAVE",
+   "text": "Thank you. Thought I'd be in there till six. Come on. Up.",
+   "emotion": "panicked",
+   "beat": "B1",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "B1"
+   ],
+   "v7": false
+  },
+  "END-02-STAIRS": {
+   "id": "END-02-STAIRS",
+   "speaker": "DAVE",
+   "text": "Dave. Locked in since before midnight, and the camera froze on him. You got him out. ...Go home.",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "camera": "CAM10",
+   "v7": false
+  },
+  "END-ALARM": {
+   "id": "END-ALARM",
+   "speaker": "DAVE",
+   "text": "That's the alarm. The fire brigade's been called. Just go. I'll explain.",
+   "emotion": "nervous",
+   "beat": "EXIT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "camera": "CAM10"
+  },
+  "END-LIFT": {
+   "id": "END-LIFT",
+   "speaker": "DAVE",
+   "text": "Lift's at ground. Street door's up. Go.",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "camera": "CAM10"
+  },
+  "OPEN-IT-WHICH": {
+   "id": "OPEN-IT-WHICH",
+   "speaker": "DAVE",
+   "text": "Open what? Write me the door's number. It's on a small plate by the door.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "TRICK": {
+   "id": "TRICK",
+   "speaker": "DAVE",
+   "text": "Nice try. I open doors by plate number, once I've checked them. Not because I'm told.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "DONT-KNOW": {
+   "id": "DONT-KNOW",
+   "speaker": "DAVE",
+   "text": "No idea, sorry. I've got door numbers, some cameras and a key list. You're the one there.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "NOTED": {
+   "id": "NOTED",
+   "speaker": "DAVE",
+   "text": "Okay. Noted.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "CAM-NOTSEEN": {
+   "id": "CAM-NOTSEEN",
+   "speaker": "DAVE",
+   "text": "I can't see you. Get in front of a camera with a red light.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "ANYONE": {
+   "id": "ANYONE",
+   "speaker": "DAVE",
+   "text": "On my cameras? Just you.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "ANYONE-KNOCK": {
+   "id": "ANYONE-KNOCK",
+   "speaker": "DAVE",
+   "text": "Just you on my cameras. I can't see whoever's knocking.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "RECORDS-WHICH": {
+   "id": "RECORDS-WHICH",
+   "speaker": "DAVE",
+   "text": "Which door? My list is numbers only. Write me its number, or open it and look.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "LIFT-NOPOWER": {
+   "id": "LIFT-NOPOWER",
+   "speaker": "DAVE",
+   "text": "The lift has no power. A breaker's tripped. The board's in an electrical room. Write me its door number.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "BOARD-FIRST": {
+   "id": "BOARD-FIRST",
+   "speaker": "DAVE",
+   "text": "I won't reset anything blind. I can't see the board. Which breaker's down?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "STEP-OUT": {
+   "id": "STEP-OUT",
+   "speaker": "DAVE",
+   "text": "Step out of there first. I won't reset anything with you next to it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "RESET-WHICH": {
+   "id": "RESET-WHICH",
+   "speaker": "DAVE",
+   "text": "Which number? The breakers run from one to twelve.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "LIFT-CALL": {
+   "id": "LIFT-CALL",
+   "speaker": "DAVE",
+   "text": "Lift's got power. Calling it down to you. ...It's coming.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "LIFT-ARRIVED": {
+   "id": "LIFT-ARRIVED",
+   "speaker": "DAVE",
+   "text": "It's there. Doors are open. Get in.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "LIFT-LOBBY": {
+   "id": "LIFT-LOBBY",
+   "speaker": "DAVE",
+   "text": "Opening the lift lobby.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "LIFT-ALREADY": {
+   "id": "LIFT-ALREADY",
+   "speaker": "DAVE",
+   "text": "It's already on its way. Lobby doors are open.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "LIFT-NEEDPOWER": {
+   "id": "LIFT-NEEDPOWER",
+   "speaker": "DAVE",
+   "text": "No point calling it. No power yet.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "LIGHTS-B2-ON": {
+   "id": "LIGHTS-B2-ON",
+   "speaker": "DAVE",
+   "text": "Lights are already on down there.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "LIGHTS-B1-NOPOWER": {
+   "id": "LIGHTS-B1-NOPOWER",
+   "speaker": "DAVE",
+   "text": "B1 lights? The switch is on, but there's no supply. A breaker, I'd bet.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "POWER-LOG": {
+   "id": "POWER-LOG",
+   "speaker": "DAVE",
+   "text": "Power fault at eleven fifty-two. The B1 lights and the lift went off together.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12: his event log (world.json sim.power), once, on a question about the power / the dead lift / B1 lights while either is still out. Time only: never a breaker number or where the board is."
+  },
+  "FIRE-KEYONLY": {
+   "id": "FIRE-KEYONLY",
+   "speaker": "DAVE",
+   "text": "Management padlocked the fire door after some break-ins. Illegal, I know. The key's on a board in the cleaners' store. Write me that door's number.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "KEY-HOOK-EMPTY": {
+   "id": "KEY-HOOK-EMPTY",
+   "speaker": "DAVE",
+   "text": "Empty hook? ...Let me see who's been in there.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "HAVE-KEY-ALARM": {
+   "id": "HAVE-KEY-ALARM",
+   "speaker": "DAVE",
+   "text": "You've got the key? That door's alarmed. Want me to isolate the alarm first?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "thumbs"
+  },
+  "LIFT-OFFER": {
+   "id": "LIFT-OFFER",
+   "speaker": "DAVE",
+   "text": "Lift's got power. Want me to call it down to you? Thumbs up.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "thumbs"
+  },
+  "ALARM-ISOLATED": {
+   "id": "ALARM-ISOLATED",
+   "speaker": "DAVE",
+   "text": "Fire door alarm's isolated. It'll stay quiet. Go.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "ALARM-WHOLE": {
+   "id": "ALARM-WHOLE",
+   "speaker": "DAVE",
+   "text": "I can isolate that one door. Not the whole building.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "ALARM-NOKEY": {
+   "id": "ALARM-NOKEY",
+   "speaker": "DAVE",
+   "text": "No point till you've got the padlock key.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "FIRE-USE-KEY": {
+   "id": "FIRE-USE-KEY",
+   "speaker": "DAVE",
+   "text": "That's the padlock key. Unlock it, pull the chain off, then push the door.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "KNOCK-WHERE": {
+   "id": "KNOCK-WHERE",
+   "speaker": "DAVE",
+   "text": "Knocking? I've no microphones, so I can't hear it. Where's it coming from?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "STAIRS-SUSPECT": {
+   "id": "STAIRS-SUSPECT",
+   "speaker": "DAVE",
+   "text": "Someone opened that stairwell door at eleven fifty-two with no badge. The camera froze. Could be an intruder. Who's in there?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "STAIRS-NOTYET": {
+   "id": "STAIRS-NOTYET",
+   "speaker": "DAVE",
+   "text": "Not till I know who's in there. If it's an intruder, I'd be letting them out at you.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "STAIRS-WHO": {
+   "id": "STAIRS-WHO",
+   "speaker": "DAVE",
+   "text": "Who is it? Get me a name or badge number so I can check.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "note"
+  },
+  "STAIRS-OUT": {
+   "id": "STAIRS-OUT",
+   "speaker": "DAVE",
+   "text": "She's out. Door's open. Go on up with her.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "note": "12-10: Kemi's name / badge again after the release (was a second BADGE + STAIRS-VERIFIED)"
+  },
+  "STAIRS-NEED-YOU": {
+   "id": "STAIRS-NEED-YOU",
+   "speaker": "DAVE",
+   "text": "Stand at the door first. I want to see it open, in case it's not who they say.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "GATE-NEEDSEE": {
+   "id": "GATE-NEEDSEE",
+   "speaker": "DAVE",
+   "text": "I'll run the gate once I can see you standing by it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "GATE-OPEN": {
+   "id": "GATE-OPEN",
+   "speaker": "DAVE",
+   "text": "Got you on camera nine. Gate's clear. Opening it. Up the ramp.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ]
+  },
+  "GATE-OFFER": {
+   "id": "GATE-OFFER",
+   "speaker": "DAVE",
+   "text": "That's the ramp gate. Want it open?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "waits": "thumbs"
+  },
+  "H-START": {
+   "id": "H-START",
+   "speaker": "DAVE",
+   "text": "Pick a way out: the ramp, the lift or the fire door. For any door, write me its plate number.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-RAMP-1": {
+   "id": "H-RAMP-1",
+   "speaker": "DAVE",
+   "text": "The ramp code should be on a plate by the shutter. Go and look.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-RAMP-2": {
+   "id": "H-RAMP-2",
+   "speaker": "DAVE",
+   "text": "You said the plate's in a workshop. Find that room and write me its door number.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-RAMP-3": {
+   "id": "H-RAMP-3",
+   "speaker": "DAVE",
+   "text": "Bring the code back to the shutter where I can see you.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-LIFT-1": {
+   "id": "H-LIFT-1",
+   "speaker": "DAVE",
+   "text": "The lift needs power. Find the electrical room and write me its door number.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-LIFT-2": {
+   "id": "H-LIFT-2",
+   "speaker": "DAVE",
+   "text": "Read me the board. Which breaker's down?",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-LIFT-3": {
+   "id": "H-LIFT-3",
+   "speaker": "DAVE",
+   "text": "Lift's got power. Ask me to call it.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-FIRE-1": {
+   "id": "H-FIRE-1",
+   "speaker": "DAVE",
+   "text": "The padlock key's on a board in the cleaners' store. Write me that door's number.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-FIRE-2": {
+   "id": "H-FIRE-2",
+   "speaker": "DAVE",
+   "text": "Check the key board. Is the red-tag FIRE B2 key on its hook?",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-FIRE-3": {
+   "id": "H-FIRE-3",
+   "speaker": "DAVE",
+   "text": "She went to the bin room. Find it and write me its door number.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-FIRE-4": {
+   "id": "H-FIRE-4",
+   "speaker": "DAVE",
+   "text": "You've got the key. Go and use it on the fire door.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-STAIRS-1": {
+   "id": "H-STAIRS-1",
+   "speaker": "DAVE",
+   "text": "I won't open up on a stranger I can't see. Go to the door and find out who it is.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-STAIRS-2": {
+   "id": "H-STAIRS-2",
+   "speaker": "DAVE",
+   "text": "Tell me who it is. A name or badge number, so I can check them.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-STAIRS-UP": {
+   "id": "H-STAIRS-UP",
+   "speaker": "DAVE",
+   "text": "Kemi's out and the stairwell door's open. Go up the stairs with her.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true,
+   "note": "12-10: the idle hint on B1 once the stairwell is released (was H-FIRE-1 / HINT-START on a loop)"
+  },
+  "H-GATE": {
+   "id": "H-GATE",
+   "speaker": "DAVE",
+   "text": "The gate's up there somewhere. Get near it where I can see you.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "H-B1": {
+   "id": "H-B1",
+   "speaker": "DAVE",
+   "text": "Two ways out on my list: a stairwell door and a ramp gate. Tell me when you find one.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "O-05b": {
+   "id": "O-05b",
+   "speaker": "DAVE",
+   "text": "I run the doors, lights, power, lift and alarms. My cameras can't read the door plates. Write me a door's three-digit number.",
+   "emotion": "steady",
+   "beat": "OPEN",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "OPEN"
+   ],
+   "v7": true
+  },
+  "WHERE-DAVE": {
+   "id": "WHERE-DAVE",
+   "speaker": "DAVE",
+   "text": "Across town, at a control centre. I can see you and open doors. I can't come over.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "NO-MAP": {
+   "id": "NO-MAP",
+   "speaker": "DAVE",
+   "text": "I've never been in there, and I've no map. Read me a door's plate and I'll open it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "GUARD-ONSITE": {
+   "id": "GUARD-ONSITE",
+   "speaker": "DAVE",
+   "text": "There's a night guard on site, but he's not answering his radio. For now, it's you and me.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "NO-HURRY": {
+   "id": "NO-HURRY",
+   "speaker": "DAVE",
+   "text": "I'm only as fast as your notes. Write me a door number and it's open.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "KEMI-01": {
+   "id": "KEMI-01",
+   "speaker": "KEMI",
+   "text": "Oh, thank you. I thought I'd be in there till six. Come on. Up.",
+   "emotion": "nervous",
+   "beat": "P2",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "B1"
+   ],
+   "v7": true
+  },
+  "END-GUARD-01": {
+   "id": "END-GUARD-01",
+   "speaker": "GUARD",
+   "text": "Hey, whoa. Where did you come from?",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "END-GUARD-01-TWO": {
+   "id": "END-GUARD-01-TWO",
+   "speaker": "GUARD",
+   "text": "Hey, whoa. Where did you two come from?",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "END-GUARD-ALARM": {
+   "id": "END-GUARD-ALARM",
+   "speaker": "GUARD",
+   "text": "Was that the fire door going off? ...Where did you come from?",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "END-GUARD-02": {
+   "id": "END-GUARD-02",
+   "speaker": "GUARD",
+   "text": "Were you down there? ...Did I leave you in there?",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "END-GUARD-03": {
+   "id": "END-GUARD-03",
+   "speaker": "GUARD",
+   "text": "...Sorry. The lockdown's on a timer, and I was on my rounds. Well done getting out.",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "END-DAVE-BYE": {
+   "id": "END-DAVE-BYE",
+   "speaker": "DAVE",
+   "text": "That's your night guard. Didn't answer his radio all night. ...Glad you're out. Go home.",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "INSULT-USELESS": {
+   "speaker": "DAVE",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "id": "INSULT-USELESS",
+   "text": "I've got door numbers and cameras. You're the one who can see the place. Help me help you.",
+   "emotion": "stung"
+  },
+  "INSULT3": {
+   "speaker": "DAVE",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "id": "INSULT3",
+   "text": "Enough. I'm on your side here. Write something useful.",
+   "emotion": "firm"
+  },
+  "INSULT4": {
+   "speaker": "DAVE",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "id": "INSULT4",
+   "text": "...I'm going to pretend I didn't read that.",
+   "emotion": "cold"
+  },
+  "APOLOGY-OK": {
+   "speaker": "DAVE",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "id": "APOLOGY-OK",
+   "text": "Apology accepted. Long night for both of us. Let's keep going.",
+   "emotion": "warm"
+  },
+  "GEST-HELLO": {
+   "id": "GEST-HELLO",
+   "speaker": "DAVE",
+   "text": "Hey. I'd wave back, but you can't see me. Write down what you need.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-THANKS": {
+   "id": "GEST-THANKS",
+   "speaker": "DAVE",
+   "text": "Don't thank me yet. Let's get you out first.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-STOP": {
+   "id": "GEST-STOP",
+   "speaker": "DAVE",
+   "text": "Okay, okay. Stopping. What do you need?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-INSULT": {
+   "id": "GEST-INSULT",
+   "speaker": "DAVE",
+   "text": "Lovely. I'm still the one with the door buttons.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-INSULT2": {
+   "id": "GEST-INSULT2",
+   "speaker": "DAVE",
+   "text": "Again? Real mature. Write something useful.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-POINT": {
+   "id": "GEST-POINT",
+   "speaker": "DAVE",
+   "text": "I can't tell where you're pointing. If it's a door, write me its plate number.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "GEST-NOT-ANSWER": {
+   "id": "GEST-NOT-ANSWER",
+   "speaker": "DAVE",
+   "text": "Was that a yes or a no?",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "X",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ]
+  },
+  "THANKS-REPLY": {
+   "id": "THANKS-REPLY",
+   "speaker": "DAVE",
+   "text": "Don't thank me yet. Let's get you out of there first.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "HELLO-REPLY": {
+   "id": "HELLO-REPLY",
+   "speaker": "DAVE",
+   "text": "Hi. I've got you on camera. Need a door? Write me its number.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "JOKE-REPLY": {
+   "id": "JOKE-REPLY",
+   "speaker": "DAVE",
+   "text": "Ha. Very funny. Get out first. Then you can be charming.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "APOLOGY-NONE": {
+   "id": "APOLOGY-NONE",
+   "speaker": "DAVE",
+   "text": "Nothing to be sorry about. Let's keep going.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "P1",
+    "P2"
+   ],
+   "measured": true
+  },
+  "KEY-BOARD-ASK": {
+   "id": "KEY-BOARD-ASK",
+   "speaker": "DAVE",
+   "text": "Cleaner's cupboard? Check the key board for the red tag, FIRE B2. Is the key on it?",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "HINT"
+   ]
+  },
+  "KEY-BOARD-AGAIN": {
+   "id": "KEY-BOARD-AGAIN",
+   "speaker": "DAVE",
+   "text": "Look again. Red tag, FIRE B2. My list says the key should be there. What's on it?",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ]
+  },
+  "CODE-LEAVE": {
+   "id": "CODE-LEAVE",
+   "speaker": "DAVE",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "text": "Okay. I'll leave that one shut.",
+   "use": "12-10 door codes"
+  },
+  "DOOR-NO-NAMES": {
+   "id": "DOOR-NO-NAMES",
+   "speaker": "DAVE",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "text": "No idea. My list is just numbers, no names. Open it and look.",
+   "use": "12-10 door codes"
+  },
+  "PLATE-HELP": {
+   "id": "PLATE-HELP",
+   "speaker": "DAVE",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "text": "Every door has a small three-digit plate by the frame. Too small for my cameras. Get close.",
+   "use": "12-10 door codes"
+  },
+  "ALARM-TRIPPED": {
+   "id": "ALARM-TRIPPED",
+   "speaker": "DAVE",
+   "text": "It's tripped now, and I can't silence it from here. The door's open. Just go.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "note": "12-10 review: the fire door alarm is already ringing (door opened without isolating): no isolate offer, no 'it'll stay quiet'"
+  },
+  "FIRE-OPEN-GO": {
+   "id": "FIRE-OPEN-GO",
+   "speaker": "DAVE",
+   "text": "That fire door's open now. Go through it and up the stairs.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "note": "12-10 review: key / fire door talk once the door is unlocked and open (was FIRE-USE-KEY again)"
+  },
+  "ANYONE-KEMI": {
+   "id": "ANYONE-KEMI",
+   "speaker": "DAVE",
+   "text": "On my cameras, just you and Kemi.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "note": "12-10 review: 'anyone here?' after Kemi is out (was ANYONE-KNOCK about knocking that had stopped)"
+  },
+  "H-FIRE-GO": {
+   "id": "H-FIRE-GO",
+   "speaker": "DAVE",
+   "text": "The fire door's open. Go through it and up the stairs.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true,
+   "note": "12-10 review: idle hint once D-208 is open (was H-START)"
+  },
+  "H-LIFT-GO": {
+   "id": "H-LIFT-GO",
+   "speaker": "DAVE",
+   "text": "The lift's there with its doors open. Get in.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true,
+   "note": "12-10 review: idle hint once the lift has arrived (was H-START)"
+  },
+  "H-RAMP-GO": {
+   "id": "H-RAMP-GO",
+   "speaker": "DAVE",
+   "text": "The shutter's up. Go up the ramp.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true,
+   "note": "12-10 review: idle hint once the ramp shutter is up (was H-START)"
+  },
+  "H-GATE-UP": {
+   "id": "H-GATE-UP",
+   "speaker": "DAVE",
+   "text": "The gate's open. Up the ramp and out.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true,
+   "note": "12-10 review: idle hint on B1 once the gate is open (was H-GATE)"
+  },
+  "H-GATE-ASK": {
+   "id": "H-GATE-ASK",
+   "speaker": "DAVE",
+   "text": "I've got you on camera nine, by the gate. Ask me and I'll open it.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true,
+   "note": "12-10 review: idle hint while camera nine sees the player at the shut gate (was H-GATE: 'get near it where I can see you')"
+  },
+  "SHEET-OFFER": {
+   "id": "SHEET-OFFER",
+   "speaker": "DAVE",
+   "text": "My sheet says the lifts are on breaker five. Step out and give me a thumbs up. I'll reset it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "thumbs",
+   "use": "12-10 'my sheet says five': first sight of the breaker board (event 'breakers'), player in the room"
+  },
+  "SHEET-OFFER-NOTE": {
+   "id": "SHEET-OFFER-NOTE",
+   "speaker": "DAVE",
+   "text": "My sheet says the lifts are on breaker five. Want me to reset it? Thumbs up.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "thumbs",
+   "use": "12-10 'my sheet says five': lift-power note with no number, DECIDE try_sheet"
+  },
+  "SHEET-RESET": {
+   "id": "SHEET-RESET",
+   "speaker": "DAVE",
+   "text": "Five, then. Resetting.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-10: yes to SHEET-OFFER: reset_circuit 5 (not tripped, nothing changes)"
+  },
+  "SHEET-WRONG": {
+   "id": "SHEET-WRONG",
+   "speaker": "DAVE",
+   "text": "Still no power, so my sheet's wrong. Sorry. Read me the number on the breaker marked LIFT.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note",
+   "use": "12-10: after resetting 5 and looking at the lift camera"
+  },
+  "SHEET-NO": {
+   "id": "SHEET-NO",
+   "speaker": "DAVE",
+   "text": "Fair enough. I don't trust my sheet either. Read me the number on the breaker marked LIFT.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note",
+   "use": "12-10: no to SHEET-OFFER"
+  },
+  "SHEET-ASK-LABEL": {
+   "id": "SHEET-ASK-LABEL",
+   "speaker": "DAVE",
+   "text": "My sheet's from 2016, and I don't trust it. Read me the number on the breaker marked LIFT.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note",
+   "use": "12-10: lift-power note with no number, DECIDE ask_label"
+  },
+  "SHEET-READ-LIFT": {
+   "id": "SHEET-READ-LIFT",
+   "speaker": "DAVE",
+   "text": "Read me the number on the LIFT breaker.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note",
+   "use": "12-10: lift-power note with no number once the sheet is out (never cites it again); idle hint"
+  },
+  "LIFT-FAULT": {
+   "id": "LIFT-FAULT",
+   "speaker": "DAVE",
+   "text": "It's not moving. A landing door lock is open on your floor. Draw me what's at the top of the lift doors.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note"
+  },
+  "LIFT-FAULT-DRAW": {
+   "id": "LIFT-FAULT-DRAW",
+   "speaker": "DAVE",
+   "text": "Still the door fault. Draw me what's at the top of the lift doors.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note"
+  },
+  "LIFT-FAULT-KNOWN": {
+   "id": "LIFT-FAULT-KNOWN",
+   "speaker": "DAVE",
+   "text": "It's not moving. A landing door latch hasn't caught on your floor. Push both doors together, hard, till it clicks.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "LIFT-FAULT-AGAIN": {
+   "id": "LIFT-FAULT-AGAIN",
+   "speaker": "DAVE",
+   "text": "Still the door lock. Push both doors together till it clicks.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "LIFT-LATCHED": {
+   "id": "LIFT-LATCHED",
+   "speaker": "DAVE",
+   "text": "Fault's cleared. Here it comes.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-TRIANGLE-FIX": {
+   "id": "SYM-TRIANGLE-FIX",
+   "speaker": "DAVE",
+   "text": "That's the landing door release. Someone's used it, and the latch hasn't caught. Push both doors together, hard, till it clicks.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-TRIANGLE": {
+   "id": "SYM-TRIANGLE",
+   "speaker": "DAVE",
+   "text": "That's the landing door release, for engineers with a key. There's a drop behind those doors. Leave it alone.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-WRENCH": {
+   "id": "SYM-WRENCH",
+   "speaker": "DAVE",
+   "text": "A spanner. That's the lift's service light, and it tells me nothing. What's on the doors themselves?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note"
+  },
+  "SYM-WRENCH-INFO": {
+   "id": "SYM-WRENCH-INFO",
+   "speaker": "DAVE",
+   "text": "A spanner. That's the lift's service light. Nothing for you to do there.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "DRAW-NONE": {
+   "id": "DRAW-NONE",
+   "speaker": "DAVE",
+   "text": "That's not on my list. Draw it again, bigger. Just the shape.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note"
+  },
+  "DRAW-ASK-BOX": {
+   "id": "DRAW-ASK-BOX",
+   "speaker": "DAVE",
+   "text": "There are two boxes by that door. I can't make them out. Draw me the picture on the one you mean.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "note"
+  },
+  "SYM-DOOR-OFFER": {
+   "id": "SYM-DOOR-OFFER",
+   "speaker": "DAVE",
+   "text": "That's the emergency door release, for that one door. I don't know who's behind it. Thumbs up and I'll trip it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "thumbs"
+  },
+  "SYM-DOOR-GO": {
+   "id": "SYM-DOOR-GO",
+   "speaker": "DAVE",
+   "text": "Tripping it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-DOOR-WAIT": {
+   "id": "SYM-DOOR-WAIT",
+   "speaker": "DAVE",
+   "text": "Fine. Get me a name or a badge first.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-DOOR-NEAR": {
+   "id": "SYM-DOOR-NEAR",
+   "speaker": "DAVE",
+   "text": "Emergency door release. Stand by its door and show me again. I want eyes on it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-DOOR-FIRE": {
+   "id": "SYM-DOOR-FIRE",
+   "speaker": "DAVE",
+   "text": "Door release. It would drop the maglock, but that door's chained and padlocked. You need the key.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-HAND": {
+   "id": "SYM-HAND",
+   "speaker": "DAVE",
+   "text": "That's a fire alarm call point. It sets off the whole building. You want the other box by that door.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-HAND-OFFER": {
+   "id": "SYM-HAND-OFFER",
+   "speaker": "DAVE",
+   "text": "The whole building goes off, fire brigade included. Every escape door opens. I can't undo it. Thumbs up if you're sure.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "thumbs"
+  },
+  "SYM-HAND-GO": {
+   "id": "SYM-HAND-GO",
+   "speaker": "DAVE",
+   "text": "Your call. Setting it off.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-HAND-NO": {
+   "id": "SYM-HAND-NO",
+   "speaker": "DAVE",
+   "text": "Good. Green box, or a name.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-HAND-FIRE": {
+   "id": "SYM-HAND-FIRE",
+   "speaker": "DAVE",
+   "text": "That's a fire alarm call point. It rings the whole building, and the door stays chained. Don't.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-HAND-INFO": {
+   "id": "SYM-HAND-INFO",
+   "speaker": "DAVE",
+   "text": "Fire alarm call point. That rings the whole building. Leave it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-HAND-RINGING": {
+   "id": "SYM-HAND-RINGING",
+   "speaker": "DAVE",
+   "text": "It's already going. No need.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "SYM-WHEELCHAIR": {
+   "id": "SYM-WHEELCHAIR",
+   "speaker": "DAVE",
+   "text": "Wheelchair? That's a refuge point, where you'd wait for the fire brigade. I'd rather get you out.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "DRAW-OFFLINE": {
+   "id": "DRAW-OFFLINE",
+   "speaker": "DAVE",
+   "text": "My screen can't show drawings right now. Words, please.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true
+  },
+  "H-LIFT-FAULT": {
+   "id": "H-LIFT-FAULT",
+   "speaker": "DAVE",
+   "text": "Draw me what's at the top of the lift doors.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true
+  },
+  "H-LIFT-PUSH": {
+   "id": "H-LIFT-PUSH",
+   "speaker": "DAVE",
+   "text": "Push the lift doors together till they click.",
+   "emotion": "steady",
+   "beat": "HINT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "HINT"
+   ],
+   "v7": true
+  },
+  "END-GUARD-ALARM-TWO": {
+   "id": "END-GUARD-ALARM-TWO",
+   "speaker": "GUARD",
+   "text": "Hey, was that alarm you two? ...Where did you come from?",
+   "emotion": "steady",
+   "beat": "EXIT",
+   "beep": false,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true
+  },
+  "LIGHTS-OFF-ASK": {
+   "id": "LIGHTS-OFF-ASK",
+   "speaker": "DAVE",
+   "text": "Lights off? You'll be in the dark, emergency lights only. Thumbs up?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "thumbs",
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): the 1B read the note as asking for the B2 lights OFF: a thumbs confirm before he cuts way 1."
+  },
+  "LIGHTS-OFF-DONE": {
+   "id": "LIGHTS-OFF-DONE",
+   "speaker": "DAVE",
+   "text": "B2 lights are off. Emergency lighting only. Mind how you go.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): thumbs up on LIGHTS-OFF-ASK, after the lights_off effect."
+  },
+  "LIGHTS-OFF-NO": {
+   "id": "LIGHTS-OFF-NO",
+   "speaker": "DAVE",
+   "text": "Okay. Lights stay on.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): thumbs down on LIGHTS-OFF-ASK."
+  },
+  "LIGHTS-BACK-ON": {
+   "id": "LIGHTS-BACK-ON",
+   "speaker": "DAVE",
+   "text": "Okay. B2 lights coming back on.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): B2 dark, the 1B read the note as asking for the lights ON (or thumbs up on LIGHTS-ON-ASK)."
+  },
+  "LIGHTS-ON-ASK": {
+   "id": "LIGHTS-ON-ASK",
+   "speaker": "DAVE",
+   "text": "It's dark because I cut the lights. Want them back on?",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "ask",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "waits": "thumbs",
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): B2 dark, a lights note that asks neither way ('why is it so dark?')."
+  },
+  "LIGHTS-ON-NO": {
+   "id": "LIGHTS-ON-NO",
+   "speaker": "DAVE",
+   "text": "Okay. They stay off.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): thumbs down on LIGHTS-ON-ASK."
+  },
+  "LIGHTS-ALREADY-OFF": {
+   "id": "LIGHTS-ALREADY-OFF",
+   "speaker": "DAVE",
+   "text": "They're already off. Just the emergency lights now.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): B2 dark and the note asks for them off again."
+  },
+  "LIGHTS-B1-DARK": {
+   "id": "LIGHTS-B1-DARK",
+   "speaker": "DAVE",
+   "text": "B1's already dark. There's no supply up there to cut.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): on B1 (no supply), a note asking for the lights off."
+  },
+  "LIGHTS-B1-KEEP": {
+   "id": "LIGHTS-B1-KEEP",
+   "speaker": "DAVE",
+   "text": "I'd rather keep B1 lit. You need to see up there.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): on B1 after circuit 4 (lit), a note asking for the lights off."
+  },
+  "DARK-DOOR-OPEN": {
+   "id": "DARK-DOOR-OPEN",
+   "speaker": "DAVE",
+   "text": "Hang on. A door just opened on B2. It's not on my list.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): the player pushed the bar of the hidden B2 emergency exit (EX-B2); spoken by the client (stages.js), once."
+  },
+  "DOOR-NOT-LISTED": {
+   "id": "DOOR-NOT-LISTED",
+   "speaker": "DAVE",
+   "text": "That door's not on my list. No number, nothing. I can't open it.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): a door note at the hidden emergency exit (ctx.facing_door / near = EX-B2): Dave has no record of it."
+  },
+  "END-DARK": {
+   "id": "END-DARK",
+   "speaker": "DAVE",
+   "text": "There you are. Out of a door I didn't know we had. Street door's coming up.",
+   "emotion": "nervous",
+   "beat": "EXIT",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "EXIT"
+   ],
+   "v7": true,
+   "camera": "CAM10",
+   "use": "12-12 lights-out route (turn.py route_lights / lights_offer; offline.js): the arrival 'dark' (out of the hidden emergency stair), instead of END-OPEN."
+  },
+  "BEAT-BEHIND-01": {
+   "id": "BEAT-BEHIND-01",
+   "speaker": "DAVE",
+   "text": "Someone's behind you.",
+   "emotion": "panicked",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Behind you: standing still in a dim B2 spot a camera sees; tube stutter + footsteps first."
+  },
+  "BEAT-BEHIND-02": {
+   "id": "BEAT-BEHIND-02",
+   "speaker": "DAVE",
+   "text": "No. Just a shadow on the feed. Sorry.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Behind you: the false alarm, lights on."
+  },
+  "BEAT-BEHIND-02-DARK": {
+   "id": "BEAT-BEHIND-02-DARK",
+   "speaker": "DAVE",
+   "text": "No. Just the emergency light on the feed. Sorry.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Behind you: the false alarm, B2 lights cut."
+  },
+  "BEAT-CAM-01": {
+   "id": "BEAT-CAM-01",
+   "speaker": "DAVE",
+   "text": "Wait. Someone's on another camera.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Guard on CCTV: the night guard on a B1 camera while the player is on B2."
+  },
+  "BEAT-CAM-02": {
+   "id": "BEAT-CAM-02",
+   "speaker": "DAVE",
+   "text": "Torch, uniform. That's our night guard.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Guard on CCTV."
+  },
+  "BEAT-CAM-03": {
+   "id": "BEAT-CAM-03",
+   "speaker": "DAVE",
+   "text": "His radio's off. He can't hear me.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Guard on CCTV: after the radio crackle (RADIO-NOANSWER)."
+  },
+  "BEAT-CAM-04": {
+   "id": "BEAT-CAM-04",
+   "speaker": "DAVE",
+   "text": "And he's gone. Walked right out of shot.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Guard on CCTV: he walks out of frame; nobody is there later."
+  },
+  "BEAT-BANG-01": {
+   "id": "BEAT-BANG-01",
+   "speaker": "DAVE",
+   "text": "That wasn't me.",
+   "emotion": "nervous",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Far bang: after SHUTTER-SLAM-FAR, some time after the guard beat."
+  },
+  "BEAT-BANG-02": {
+   "id": "BEAT-BANG-02",
+   "speaker": "DAVE",
+   "text": "The guard, I'd bet. Still doing his rounds.",
+   "emotion": "steady",
+   "beat": "ANY",
+   "beep": true,
+   "tier": "V1",
+   "kind": "say",
+   "states": [
+    "ANY"
+   ],
+   "v7": true,
+   "use": "12-12 SOMEONE ON CAMERA beat (story/beats.js): spoken by the client, once a game, in a quiet moment; never blocks anything. Far bang."
+  }
+ },
+ "captions": {
+  "BEEP-AHEAD": "[a faint beep - ahead of you]",
+  "BEEP-BEHIND": "[a faint beep - behind you]",
+  "BEEP-LEFT": "[a faint beep - to your left]",
+  "BEEP-RIGHT": "[a faint beep - to your right]",
+  "SHUTTER-SLAM-FAR": "[a shutter slams, somewhere far off]",
+  "LOCK-OPEN": "[a lock clunks open]",
+  "LOCK-OPEN-BEHIND": "[a lock clunks open behind you]",
+  "LOCK-SHUT": "[a lock clunks shut]",
+  "SHUTTER-UP": "[the shutter rolls up]",
+  "GATE-MOTOR": "[a gate motor whirs, far behind the pillars]",
+  "KNOCK-SLOW": "[three slow knocks - behind the stairwell door]",
+  "KNOCK-FAST": "[knocking - faster, louder]",
+  "KNOCK-STOP": "[the knocking stops]",
+  "STAIR-CRACK": "[the stairwell door clicks open a crack]",
+  "STAIR-SLAM": "[the stairwell door slams shut]",
+  "STREET-DOOR": "[the street door rolls up - rain, traffic]",
+  "STAIR-BANG": "[a door bangs open - the stairwell]",
+  "RUNNING": "[running footsteps]",
+  "LIGHTS-CLICK": "[relays click... nothing]",
+  "BREAKER-CLUNK": "[a breaker clunks back on, somewhere behind the yellow door]",
+  "LIFT-HUM": "[the lift hums into life]",
+  "LIFT-DING": "[ding - the lift doors open]",
+  "KEY-TAKEN": "[you take the key ring - red tag: FIRE B2]",
+  "KEY-TURN": "[the padlock clicks open - the chain rattles to the floor]",
+  "FIRE-ALARM": "[the fire alarm - deafening]",
+  "PAPER-SLIDE": "[paper scrapes under the stairwell door]",
+  "STAIRS-OPEN": "[the stairwell door clunks open]",
+  "LIGHTS-ON-B1": "[relays click - the tubes flicker on]",
+  "GUARD-STEPS": "[footsteps outside - a torch beam swings in]",
+  "GUARD-RADIO": "[a radio crackles on his belt]",
+  "KEMI-OUT": "[the stairwell door swings open - a woman with a tool bag]",
+  "LIFT-STOPPED": "[the lift hum stops - a fault buzzer]",
+  "LIFT-LATCH": "[you shove the doors together - clunk]",
+  "CALLPOINT-ALARM": "[the building alarm - every floor]",
+  "B2-LIGHTS-OFF": "[relays clunk - the lights die, row by row]",
+  "B2-LIGHTS-ON": "[relays clunk - the tubes stutter back on]",
+  "MAGLOCK-RELEASE": "[somewhere in the dark, a heavy lock clunks]",
+  "MAGLOCK-ENGAGE": "[a lock clunks shut somewhere]",
+  "PUSH-BAR": "[you push the bar - the door gives]",
+  "BAR-LOCKED": "[you push the bar - it won't give]",
+  "TUBE-STUTTER": "[the tube overhead stutters]",
+  "STEPS-BEHIND": "[footsteps behind you]",
+  "RADIO-NOANSWER": "[a radio hisses over the speaker - no answer]"
+ },
+ "tags": {
+  "templates": {
+   "read": "[read: \"{text}\"]",
+   "camera": "[camera {n}: {result}]",
+   "log": "[{room} log: {entry}]",
+   "records": "[records: {room} {field} {record} / you: {seen}]",
+   "door": "[{room}: {result}]",
+   "code": "[code: {code} -> {room}]",
+   "lights": "[{level} lights: {result}]",
+   "badge": "[badge {badge}: {name}, {role}]",
+   "circuit": "[circuit {n}: {result}]",
+   "key": "[key board: {result}]",
+   "alarm": "[alarm FD-B2: {result}]",
+   "lift": "[lift: {result}]"
+  },
+  "rooms": {
+   "D-201": "pump room",
+   "D-202": "plant room",
+   "D-203": "electrical room",
+   "D-204": "bike store",
+   "D-205": "bin room",
+   "D-206": "lift lobby",
+   "D-207": "cleaner's cupboard",
+   "D-208": "fire door",
+   "D-106": "stairwell door",
+   "G-B1": "ramp gate",
+   "SH-B2": "ramp shutter",
+   "S-001": "street door",
+   "LIFT-B2": "lift",
+   "L-G": "lift",
+   "D-009": "fire stair door",
+   "D-006": "stair door",
+   "EX-B2": "emergency exit",
+   "EX-GF": "emergency exit"
+  },
+  "camera_results": {
+   "CAM8": "not moving, clock 23:52",
+   "CAM9": "gate up, ramp empty",
+   "CAM2": "shutter going up",
+   "CAM5": "nobody",
+   "CAM6": "nobody, can't see behind pillar C4",
+   "CAM7": "just you, stairwell door shut"
+  },
+  "log_results": {
+   "D-106": "23:52 opened, no badge",
+   "D-204": "16:10 opened, badge #3380",
+   "D-205": "last opened 21:15, badge #0917",
+   "G-B1": "closed by lockdown 00:00",
+   "_default": "no events tonight"
+  },
+  "fixed": {
+   "D204-OPENED": "[bike store log: last opened 16:10, badge #3380 - maintenance]",
+   "LIGHTS-B1": "[B1 lights: breaker tripped]"
+  },
+  "console_only": [
+   "read"
+  ],
+  "symbols": {
+   "triangle": "lift door release",
+   "door": "door release box",
+   "hand": "fire alarm call point",
+   "wrench": "service light",
+   "wheelchair": "refuge sign",
+   "none": "a drawing"
+  }
+ },
+ "hints": {
+  "HINT-MOVE": "WASD to move · mouse to look · Shift to run",
+  "HINT-CLICK": "Click to look around.",
+  "HINT-WRITE": "Write away from the webcam, then hold it up while any red-light camera can see you.",
+  "HINT-READ": "Clear letters · fill the page or screen · good light · hold it still",
+  "HINT-LIGHT": "Add light / move closer",
+  "HINT-NOLINK": "No camera can see you. Stand in front of one and face it.",
+  "HINT-FRAME": "Hold it inside the dashed frame.",
+  "HINT-NOCAM": "No webcam: press F10 to type notes (/up, /down, /side for thumbs).",
+  "HINT-OFFLINE": "AGENT OFFLINE: rules only",
+  "HINT-HOLD": "He sees something. Hold it still for a second.",
+  "HINT-FOLLOW": "Step out where a camera with a red light can see you.",
+  "HINT-FOLLOW-B1": "In the dark: follow the faint beeps from camera to camera.",
+  "HINT-DESK": "Tab: see what Dave's models just did.",
+  "HINT-TYPE": "Trouble with the webcam? Press F10 to type a note instead.",
+  "HINT-POINTER": "The arrow at the edge points to the camera that is talking.",
+  "HINT-START": "Ask him anything: write it, hold it up to a red-light camera.",
+  "HINT-RAMP": "The ramp shutter needs a code. Look around the shutter.",
+  "HINT-LIFT": "Lifts need power. Find the electrical room and give Dave its door number.",
+  "HINT-FIRE": "The fire door's padlocked. The key hangs somewhere for the cleaners.",
+  "HINT-STAIRS": "Someone is behind that door. Stand at it.",
+  "HINT-STAIRS-UP": "The stairwell is open. Go up the stairs with Kemi.",
+  "HINT-KEY": "Tell him what you found.",
+  "HINT-FIRE-KEY": "You have the key. Go to the fire door and open the padlock.",
+  "HINT-PLATE": "Every door has a small number plate. Get close, read it, write the number for Dave.",
+  "HINT-RAMP-UP": "The shutter is up. Go up the ramp.",
+  "HINT-LIFT-IN": "The lift is here with its doors open. Get in.",
+  "HINT-LIFT-CALL": "The lift has power now. Ask Dave to call it.",
+  "HINT-FIRE-OUT": "The fire door is open. Go through it and up the stairs.",
+  "HINT-GATE-UP": "The gate is open. Go up the ramp.",
+  "HINT-LIFT-LABEL": "Dave's sheet is wrong. Read him the number on the breaker labelled LIFT.",
+  "HINT-DRAW": "Can't name it? Draw the symbol and hold it up.",
+  "HINT-BOXES": "These boxes have pictures, no words. Draw one picture and hold it up.",
+  "HINT-LIFT-PUSH": "Stand at the lift doors and push them together.",
+  "HINT-DESK-CAM": "Tab: Dave's desk - see his camera feeds."
+ },
+ "cards": {
+  "title": [
+   "WRITE OUT"
+  ],
+  "checklist": [
+   "You need: something to write on (paper or a tablet), anything to write with, a lit room.",
+   "Your webcam is only on while one of the car park's cameras can see you (red light).",
+   "There is more than one way out.",
+   "Dave can only open a door by its number: read it off the small plate beside the door.",
+   "Click to start."
+  ],
+  "end_title": "DESK LOG",
+  "credits": [
+   "MiniCPM-OCR 1.0 (reading) + MiniCPM-OCR Jev (checking the reading) + MiniCPM-V 4.7 1B (seeing, understanding, deciding).",
+   "Ran entirely on local hardware. No cloud."
+  ],
+  "routes": {
+   "ramp": "the ramp",
+   "stairs": "the stairs, with Kemi",
+   "lift": "the lift",
+   "fire": "the fire stairs",
+   "fire_alarm": "the fire stairs (alarm and all)",
+   "dark": "the emergency exit, in the dark"
+  },
+  "cast": [
+   "Dave - remote building control, at a monitoring centre across town",
+   "The night guard - on site, doing his rounds, radio off",
+   "Kemi - CCTV engineer, came to fix camera eight"
+  ],
+  "epilogue": {
+   "kemi_left": "Kemi, the CCTV engineer, was still in the B1 stairwell. Dave let her out at 00:41, once the night guard answered his radio.",
+   "kemi_out": "Kemi fixed camera eight before she went home."
+  },
+  "credit": [
+   "An agentic game played with pen and paper · Powered by OpenBMB's MiniCPM-V 4.7 1B, MiniCPM-OCR 1.0 and MiniCPM-OCR Jev, running locally"
+  ]
+ },
+ "templates": {
+  "READ-CLOSER": {
+   "text": [
+    "Closer. Fill the picture with it.",
+    "Bring it closer. I can barely see the paper."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "note advice closer / too_small"
+  },
+  "READ-STILL": {
+   "text": [
+    "Hold it still. The picture's slow.",
+    "Keep it still a second. It's blurring."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "note advice still"
+  },
+  "READ-BIGGER": {
+   "text": [
+    "Bigger letters. Two or three words is plenty.",
+    "Write it bigger. Fewer words."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "v7: ONLY when there was no plausible text (< 2 letters/digits) and the crop was sharp, lit and centred. Never after a plausible reading."
+  },
+  "READ-PEN": {
+   "text": [
+    "I can see paper, but no writing. Darker pen?",
+    "Looks blank to me. Write darker, or tilt it out of the glare."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "note advice pen / empty"
+  },
+  "READ-LIGHT": {
+   "text": [
+    "Too dark on the paper. Get some light on it.",
+    "It's in shadow. Turn it to the light."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "note advice light"
+  },
+  "READ-FRAME": {
+   "text": [
+    "Hold it in the middle. Inside the box.",
+    "Off to the side. Middle of the picture."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "note advice frame"
+  },
+  "READ-AGAIN": {
+   "text": [
+    "Can't make that out. One more time?",
+    "Didn't get that. Try again."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "note advice unknown / refusal"
+  },
+  "READ-STREAK": {
+   "text": [
+    "Take your time. Big, clear letters. I'm not going anywhere."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "READ_STREAK_HINT rejects in a row"
+  },
+  "READ-CONFIRM": {
+   "text": [
+    "Did that say \"{read}\"? Yes or no?"
+   ],
+   "slots": [
+    "read"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "v7: a reading with plausible text but Jev < JEV_CONFIRM (0.02); yes -> run it as an accepted note; no -> READ-AGAIN (never READ-BIGGER)",
+   "waits": "thumbs"
+  },
+  "WARM-YELLOW": {
+   "text": [
+    "Yellow. The hatchback under the light. Got it. That's how we do this. You write, I read."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "warm-up note names yellow",
+   "v7": false
+  },
+  "WARM-COLOR": {
+   "text": [
+    "{color}? I can't pick that one out from here. Doesn't matter. I can read you. That's how we do this."
+   ],
+   "slots": [
+    "color"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "warm-up note names another colour",
+   "v7": false
+  },
+  "WARM-OTHER": {
+   "text": [
+    "Got it. I can read you. That's how this works: you write, I read."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "warm-up note, no colour"
+  },
+  "LOOK": {
+   "text": [
+    "Camera {cam_n}. {cam_shows}.",
+    "Looking at camera {cam_n}... {cam_shows}."
+   ],
+   "slots": [
+    "cam_n",
+    "cam_shows"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "look",
+   "tag": "camera"
+  },
+  "LOOK-YOU": {
+   "text": [
+    "I've got you on camera {cam_n}."
+   ],
+   "slots": [
+    "cam_n"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "look / where am I"
+  },
+  "LOOK-DEAD": {
+   "text": [
+    "Camera {cam_n}'s dead tonight. I've got nothing there."
+   ],
+   "slots": [
+    "cam_n"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "look at a dead camera"
+  },
+  "LOOK-FROZEN": {
+   "text": [
+    "Camera {cam_n}. The picture's frozen. Its clock says {time_words}."
+   ],
+   "slots": [
+    "cam_n",
+    "time_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "look CAM8",
+   "tag": "camera"
+  },
+  "WHERE-YOU": {
+   "text": [
+    "You're on camera {cam_n}. {place}. That's all I know."
+   ],
+   "slots": [
+    "cam_n",
+    "place"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "where am I"
+  },
+  "RECORDS": {
+   "text": [
+    "That's the {room} on my list. {record_desc}"
+   ],
+   "slots": [
+    "room",
+    "record_desc"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "records",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "OPEN": {
+   "text": [
+    "There. The {room}'s open.",
+    "Done. The {room}'s open."
+   ],
+   "slots": [
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "open",
+   "tag": "door"
+  },
+  "OPEN-OLD": {
+   "text": [
+    "My list says {record}. You say {seen}. I'll go with your eyes. The {room}'s open."
+   ],
+   "slots": [
+    "record",
+    "seen",
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "open after a records mismatch",
+   "tag": "records",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "CONFIRM": {
+   "text": [
+    "The {room}? {door_desc} That it?"
+   ],
+   "slots": [
+    "room",
+    "door_desc"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "confirm",
+   "waits": "thumbs",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ASK-TWO": {
+   "text": [
+    "The {room_a}, or the {room_b}? Write which one."
+   ],
+   "slots": [
+    "room_a",
+    "room_b"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "ask: two candidates",
+   "waits": "note",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "ALREADY-OPEN": {
+   "text": [
+    "The {room}'s already open."
+   ],
+   "slots": [
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "open on an open door"
+  },
+  "LOCK": {
+   "text": [
+    "Locking the {room} again."
+   ],
+   "slots": [
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "lock / undo"
+  },
+  "NOT-WHILE-INSIDE": {
+   "text": [
+    "Not while you're in the {room}. Step out first."
+   ],
+   "slots": [
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "lock while inside"
+  },
+  "DESK-CANT": {
+   "text": [
+    "I can't open the {room} from here. {reason}"
+   ],
+   "slots": [
+    "room",
+    "reason"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "open on a non-desk door",
+   "v7": false,
+   "retired": "12-10 door codes: Dave opens by the number off a door's plate, never by description"
+  },
+  "LOG": {
+   "text": [
+    "{room} log. {log_words}.",
+    "Pulling the {room} log... {log_words}."
+   ],
+   "slots": [
+    "room",
+    "log_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "door_log",
+   "tag": "log"
+  },
+  "LOG-NONE": {
+   "text": [
+    "Nobody's opened the {room} tonight."
+   ],
+   "slots": [
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "door_log, no events",
+   "tag": "log"
+  },
+  "BADGE": {
+   "text": [
+    "Badge {badge}. {name}, {role}. {status}."
+   ],
+   "slots": [
+    "badge",
+    "name",
+    "role",
+    "status"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "badge",
+   "tag": "badge"
+  },
+  "BADGE-UNKNOWN": {
+   "text": [
+    "No badge {badge} on my list. Check the number?"
+   ],
+   "slots": [
+    "badge"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "badge: no match",
+   "waits": "note"
+  },
+  "NAME-UNKNOWN": {
+   "text": [
+    "No {name} on my list. What does it say, exactly?"
+   ],
+   "slots": [
+    "name"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "badge by name: no match",
+   "waits": "note"
+  },
+  "BADGE-CONFIRM": {
+   "text": [
+    "Badge {badge}? {name}, {role}? That it?"
+   ],
+   "slots": [
+    "badge",
+    "name",
+    "role"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "badge near-match / name only",
+   "waits": "thumbs"
+  },
+  "KEY-TRAIL": {
+   "text": [
+    "{name} went into the {room} at {time_words} and left at {out_words}. Maybe the key's in there. Write me that door's number."
+   ],
+   "slots": [
+    "name",
+    "room",
+    "time_words",
+    "out_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "after door_log D-207 + badge 0917"
+  },
+  "RESET-OK": {
+   "text": [
+    "Circuit {circuit_n}. {circuit_name}. Resetting... {effect_words}"
+   ],
+   "slots": [
+    "circuit_n",
+    "circuit_name",
+    "effect_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "reset_circuit, sheet matches",
+   "tag": "circuit"
+  },
+  "RESET-OK-OLD": {
+   "text": [
+    "Circuit {circuit_n}. My sheet says {circuit_rec}. Resetting... {effect_words} So the sheet's out of date."
+   ],
+   "slots": [
+    "circuit_n",
+    "circuit_rec",
+    "effect_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "reset_circuit, sheet differs",
+   "tag": "circuit"
+  },
+  "RESET-NOT-TRIPPED": {
+   "text": [
+    "I reset circuit {circuit_n}. Nothing changed, so it wasn't tripped. Which one has the flag down?"
+   ],
+   "slots": [
+    "circuit_n"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "reset_circuit on a live circuit",
+   "waits": "note",
+   "tag": "circuit"
+  },
+  "RESET-REFUSE": {
+   "text": [
+    "Not circuit {circuit_n}. That's the {circuit_name}. I'm not touching it."
+   ],
+   "slots": [
+    "circuit_n",
+    "circuit_name"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "reset_circuit 10"
+  },
+  "RESET-NOSUCH": {
+   "text": [
+    "There's no circuit {circuit_n}. They go one to twelve. Which one?"
+   ],
+   "slots": [
+    "circuit_n"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "reset_circuit out of range",
+   "waits": "note"
+  },
+  "RESET-DONE": {
+   "text": [
+    "Circuit {circuit_n}'s already back on."
+   ],
+   "slots": [
+    "circuit_n"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "reset_circuit twice"
+  },
+  "TIME": {
+   "text": [
+    "It's {clock_words}. Day shift starts at six. We're not waiting that long."
+   ],
+   "slots": [
+    "clock_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "time question"
+  },
+  "EXITS": {
+   "text": [
+    "Ways out on my system: {routes}. You'll have to tell me where they are."
+   ],
+   "slots": [
+    "routes"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "how do I get out / help with no route started"
+  },
+  "STAIRS-VERIFIED": {
+   "text": [
+    "Badge {badge}. {name}, CCTV engineer. In since {time_words}, never badged out. Releasing the door."
+   ],
+   "slots": [
+    "badge",
+    "name",
+    "time_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "release_stairs after an exact (or confirmed) badge 2231",
+   "tag": "badge"
+  },
+  "WARM-NAME": {
+   "text": [
+    "{name}. Good to meet you. You write, I read. That's how this works.",
+    "Hi, {name}. Got it. You write, I read."
+   ],
+   "slots": [
+    "name"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "warm-up note is a name (code: one word or MY NAME IS/I AM/I'M X; letters only, 2-12 chars, not a stop word or colour)",
+   "v7": true
+  },
+  "ROOM-UNKNOWN": {
+   "text": [
+    "A {seen}? Not on my list. I've only got door numbers. Write me the number off its plate."
+   ],
+   "slots": [
+    "seen"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "a room name not in his records (e.g. workshop): never an open",
+   "v7": true
+  },
+  "CODE-CONFIRM": {
+   "text": [
+    "{code_spelled}? Say yes and I'll put it in.",
+    "Let me check I've got it. {code_spelled}? Yes or no?"
+   ],
+   "slots": [
+    "code_spelled"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "code one look-alike character off the panel code (layout CODE_LOOKALIKES): yes -> use_code with the PANEL code",
+   "v7": true,
+   "waits": "thumbs"
+  },
+  "CODE-PART": {
+   "text": [
+    "I only got the start: {code_spelled}. Hold up the whole code.",
+    "Only got {code_spelled}, then nothing. Show me the whole code."
+   ],
+   "slots": [
+    "code_spelled"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "v7: a note with only the start of the panel code (cut off at the edge): never a miss",
+   "v7": true,
+   "waits": "note"
+  },
+  "GEST-OTHER": {
+   "text": [
+    "Was that a {sign}? I can't hear you. Write it down.",
+    "A {sign}? Okay. Words would help."
+   ],
+   "slots": [
+    "sign"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "v7: a hand sign the 1B named that means nothing in the game",
+   "v7": true
+  },
+  "CALL-FAMILY": {
+   "text": [
+    "I can't make outside calls from this desk. Get out first, then call {who} yourself.",
+    "I can't put a call through from here. Let's get you out, then call {who}."
+   ],
+   "slots": [
+    "who"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "v7 12-09: the player asks him to call / tell someone (family, friend, work)",
+   "v7": true
+  },
+  "CODE-WRONG": {
+   "text": [
+    "I typed {code_spelled}. The panel says wrong code. It needs six characters. Check the plate again?",
+    "{code_spelled}? The panel won't take it. Look at the plate again."
+   ],
+   "slots": [
+    "code_spelled"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "12-09: a full code that is not the panel's: he typed it, it is wrong (spelled back so a misread shows)",
+   "v7": true,
+   "waits": "note"
+  },
+  "OPEN-CODE": {
+   "text": [
+    "Door {code}. There, it's open.",
+    "{code}... done. It's open."
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-10: open a door by the number off its plate (he says the number back, never the room)",
+   "tag": "door"
+  },
+  "ALREADY-OPEN-CODE": {
+   "text": [
+    "Door {code}'s already open on my board."
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-10: a door number that is already open"
+  },
+  "CODE-NOSUCH": {
+   "text": [
+    "{code}? No door with that number on my list. Check the plate again.",
+    "No door {code} on my list. Have another look at the plate?",
+    "Nothing on my list with {code}. Check the number on the plate."
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-10: a 3-digit number that is no door's code",
+   "waits": "note"
+  },
+  "DOOR-ELSEWHERE": {
+   "text": [
+    "{code}'s on my list, but not on your floor. Write me a number from a door near you.",
+    "Door {code} isn't on your floor. Try one near you."
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-10: a real door number on another level (never opened)"
+  },
+  "NEED-NUMBER": {
+   "text": [
+    "I can't tell your doors apart from here. All I've got is numbers. What's on that door's plate?",
+    "My list is just door numbers. No names, no colours. What's the number on that door?",
+    "My cameras can't read the plates. Write me that door's number and I'll open it."
+   ],
+   "slots": [],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-10: a door note with no number (a description, a room name, 'open it'): never an open",
+   "waits": "note"
+  },
+  "WHERE-ROOM": {
+   "text": [
+    "The {room}? No idea where it is. I've no map, just door numbers. Find it and write me its number."
+   ],
+   "slots": [
+    "room"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-10: 'where is the X room?': never where, never what it looks like"
+  },
+  "RESET-OK-LABEL": {
+   "text": [
+    "Circuit {circuit_n}, the one marked {label}. Resetting... {effect_words}"
+   ],
+   "slots": [
+    "circuit_n",
+    "label",
+    "effect_words"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "12-10: reset_circuit once his sheet is known wrong (never cites the sheet again)",
+   "tag": "circuit",
+   "v7": true
+  },
+  "RESET-TRIED": {
+   "text": [
+    "Already tried {circuit_n}. Nothing changed. Which one has the flag down?"
+   ],
+   "slots": [
+    "circuit_n"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "use": "12-10: a circuit that was not tripped and was already reset",
+   "waits": "note",
+   "tag": "circuit",
+   "v7": true
+  },
+  "CODE-MISREAD": {
+   "text": [
+    "My screen mangled {what}. I think your note says {code}. Thumbs up?"
+   ],
+   "slots": [
+    "what",
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "waits": "thumbs",
+   "use": "12-10 misread or miswritten: the reading is one off the panel code and Jev says the photo shows the real one: thumbs, yes -> use_code"
+  },
+  "DOOR-MISREAD": {
+   "text": [
+    "My screen mangled a digit. I think your note says {code}. Thumbs up?"
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "waits": "thumbs",
+   "use": "12-10 misread or miswritten: a 3-digit reading one digit off a door number and Jev says the photo shows the real one: thumbs, yes -> open"
+  },
+  "CODE-ONE-OFF": {
+   "text": [
+    "I typed {code_spelled}. That's one character off. Check the plate again."
+   ],
+   "slots": [
+    "code_spelled"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "waits": "note",
+   "use": "12-10 misread or miswritten: a reading one off the panel code, and Jev says the photo does not show the real code. Spelled back (review 12-10: if Jev is wrong and the note was right, the player sees the misread)"
+  },
+  "DOOR-ONE-OFF": {
+   "text": [
+    "{code}? That's one digit off a door on my list. Check the plate again."
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "waits": "note",
+   "use": "12-10 misread or miswritten: a 3-digit reading one digit off a door number, and Jev says the photo does not show it. The number is said back (review 12-10: a misread shows)"
+  },
+  "CODE-SHORT": {
+   "text": [
+    "{code}? That's only part of it. Door numbers have three digits. Write me the whole one.",
+    "Only got {code}. Door numbers have three digits. Show me the whole number."
+   ],
+   "slots": [
+    "code"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "waits": "note",
+   "use": "12-11 playtest: a lone 2-digit number (13-99, no circuit) before the board is in play: part of a door number (phone/paper cut off, 158 read as 58)"
+  },
+  "DRAW-SEEN": {
+   "text": [
+    "On my screen: {seen}.",
+    "I'm seeing {seen}."
+   ],
+   "slots": [
+    "seen"
+   ],
+   "speaker": "DAVE",
+   "beep": true,
+   "v7": true,
+   "use": "12-11: what the 1B saw in a drawing (symbols.clean_seen, rude-checked), said before his answer"
+  }
+ },
+ "slots": {
+  "read": "the OCR text of a rejected-but-plausible reading (>= 3 letters, <= 40 chars), quoted as read",
+  "color": "a colour word from the extract that also appears in the note text (code re-check); capitalised at sentence start",
+  "cam_n": "camera number in words: CAM4 -> \"four\" (phrases.numbers)",
+  "cam_shows": "world.json sim.camera_views[cam] + phrases.cam_dynamic clauses built from ctx.world/ctx.camera (never the model)",
+  "time_words": "a time from world.json logs/badge_events in words (phrases.times), e.g. 23:52 -> \"eleven fifty-two\"",
+  "out_words": "same as time_words",
+  "place": "phrases.cam_places[cam]",
+  "room": "tags.rooms[door id] (player-facing name; never an ID)",
+  "seen": "ROOM-UNKNOWN: the room word(s) from the note that matched no record name (letters, <= 16 chars, lower case); OPEN-OLD: the player's word",
+  "reason": "phrases.cant_reason[door id]",
+  "log_words": "world.json sim.logs[door] events in words (phrases.times), e.g. \"Opened at eleven fifty-two. No badge\"",
+  "badge": "4 digits from world.json badges (the matched record, not the note)",
+  "name": "WARM-NAME: the player's name word from the note (letters only, 2-12 chars, capitalised); also world.json badges name (first name only) for BADGE templates",
+  "role": "world.json badges role",
+  "status": "phrases.badge_status from world.json sim.badge_events",
+  "circuit_n": "circuit number in words (phrases.numbers)",
+  "circuit_name": "world.json circuits[n] (the sheet), lower case",
+  "circuit_rec": "world.json circuits[n] (the sheet), lower case",
+  "effect_words": "phrases.reset_effect[n] if that circuit was tripped, else phrases.reset_effect.none",
+  "clock_words": "ctx.clock in words (phrases.clock), e.g. 00:06 -> \"six minutes past midnight\"",
+  "routes": "phrases.routes joined with \"; \" (one per exit, chosen by ctx.world + memory.known)",
+  "code_spelled": "phrases.code_spell rule applied to the panel code (never the note's text)",
+  "sign": "the hand sign the V4.7 1B named (pipeline.gesture_v7 SIGN_WORDS / gesture list), lower case, <= 30 chars",
+  "who": "nlp.contact_who(note): 'your wife', 'your mum', 'someone', 'home'",
+  "code": "a door number the player wrote (3 digits, world.json doors[].plate_code), said back; never volunteered"
+ },
+ "phrases": {
+  "numbers": {
+   "1": "one",
+   "2": "two",
+   "3": "three",
+   "4": "four",
+   "5": "five",
+   "6": "six",
+   "7": "seven",
+   "8": "eight",
+   "9": "nine",
+   "10": "ten",
+   "11": "eleven",
+   "12": "twelve"
+  },
+  "times": {
+   "18:40": "six forty",
+   "21:05": "five past nine",
+   "21:15": "nine fifteen",
+   "21:40": "nine forty",
+   "23:52": "eleven fifty-two",
+   "00:00": "midnight",
+   "17:58": "two minutes to six",
+   "18:02": "six-oh-two",
+   "22:30": "ten thirty",
+   "16:10": "ten past four",
+   "17:45": "quarter to six"
+  },
+  "clock": {
+   "rule": "00:00-00:00:59 -> \"just gone midnight\"; 00:MM -> \"<MM in words> minutes past midnight\" (1 -> \"one minute past midnight\")"
+  },
+  "cam_places": {
+   "CAM1": "I can see lift doors behind you",
+   "CAM2": "There's a shutter behind you",
+   "CAM3": "Two doors on the wall by you, but it's night mode. Can't make much out",
+   "CAM4": "Parking bays round you",
+   "CAM5": "Looks like the top of a ramp",
+   "CAM6": "Pillars all round you",
+   "CAM7": "There's a door by you. That's all I can make out",
+   "CAM9": "There's a gate near you"
+  },
+  "cam_dynamic": {
+   "you": "You're in the picture",
+   "door_open": "A door's open",
+   "shutter_up": "The shutter's up",
+   "gate_up": "The gate's up",
+   "lift_here": "The lift's there, doors open",
+   "lit": "Lights are on"
+  },
+  "cant_reason": {
+   "D-208": "Key only.",
+   "LIFT-B2": "The lift doors open when the car gets there.",
+   "SH-B2": "It takes the panel code.",
+   "D-106": "Not till I know who's in there.",
+   "G-B1": "Not till I can see you by it."
+  },
+  "badge_status": {
+   "in": "In since {time_words}, never badged out",
+   "out": "Badged out at {time_words}"
+  },
+  "reset_effect": {
+   "4": "B1 lights are back on.",
+   "7": "The lift's got power.",
+   "none": "Nothing changed."
+  },
+  "routes": {
+   "ramp_code": "a ramp shutter, it needs a code",
+   "ramp_up": "the ramp, the shutter's up",
+   "lift_nopower": "a lift, no power yet",
+   "lift_power": "the lift, it's got power now",
+   "fire_key": "a fire door, key only",
+   "fire_havekey": "the fire door, you've got its key",
+   "stairs": "a stairwell door",
+   "gate": "a ramp gate"
+  },
+  "code_spell": {
+   "_rule": "code_spelled = the PANEL code's characters joined with ', ' (digits as digits, no dash): H7K-4MR -> \"H, 7, K, 4, M, R\""
+  }
+ }
+}

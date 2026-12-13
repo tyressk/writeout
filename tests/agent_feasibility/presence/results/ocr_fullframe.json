@@ -1,0 +1,194 @@
+[
+ {
+  "note": "simple",
+  "case": "full_1920_q90",
+  "text": "go back",
+  "sim": 1.0,
+  "secs": 1.57,
+  "prompt_tokens": 2329
+ },
+ {
+  "note": "simple",
+  "case": "full_1280_q85",
+  "text": "go back",
+  "sim": 1.0,
+  "secs": 1.49,
+  "prompt_tokens": 1815
+ },
+ {
+  "note": "simple",
+  "case": "full_640_q60",
+  "text": "go back",
+  "sim": 1.0,
+  "secs": 0.46,
+  "prompt_tokens": 786
+ },
+ {
+  "note": "simple",
+  "case": "note_box_q85",
+  "text": "go back",
+  "sim": 1.0,
+  "secs": 0.56,
+  "prompt_tokens": 788
+ },
+ {
+  "note": "simple",
+  "case": "text_crop_q85",
+  "text": "go back",
+  "sim": 1.0,
+  "secs": 0.23,
+  "prompt_tokens": 273
+ },
+ {
+  "note": "simple",
+  "case": "text_crop_from640_q60",
+  "text": "go back",
+  "sim": 1.0,
+  "secs": 0.26,
+  "prompt_tokens": 273
+ },
+ {
+  "note": "indirect",
+  "case": "full_1920_q90",
+  "text": "don't trust the door\nwith the flickering light,\ntake the second one",
+  "sim": 1.0,
+  "secs": 1.37,
+  "prompt_tokens": 2329
+ },
+ {
+  "note": "indirect",
+  "case": "full_1280_q85",
+  "text": "don't trust the door\nwith the flickering light,\ntake the second one",
+  "sim": 1.0,
+  "secs": 1.22,
+  "prompt_tokens": 1815
+ },
+ {
+  "note": "indirect",
+  "case": "full_640_q60",
+  "text": "don't trust the door\nwith the flickering light\ntake the second one",
+  "sim": 1.0,
+  "secs": 0.87,
+  "prompt_tokens": 786
+ },
+ {
+  "note": "indirect",
+  "case": "note_box_q85",
+  "text": "don't trust the door\nwith the flickering light,\ntake the second one",
+  "sim": 1.0,
+  "secs": 0.57,
+  "prompt_tokens": 789
+ },
+ {
+  "note": "indirect",
+  "case": "text_crop_q85",
+  "text": "don't trust the door\nwith the flickering light,\ntake the second one",
+  "sim": 1.0,
+  "secs": 0.54,
+  "prompt_tokens": 798
+ },
+ {
+  "note": "indirect",
+  "case": "text_crop_from640_q60",
+  "text": "don't trust the door\nwith the flickering light,\ntake the second one",
+  "sim": 1.0,
+  "secs": 0.52,
+  "prompt_tokens": 284
+ },
+ {
+  "note": "crossout",
+  "case": "full_1920_q90",
+  "text": "Take the right left\npath",
+  "sim": 1.0,
+  "secs": 1.62,
+  "prompt_tokens": 2329
+ },
+ {
+  "note": "crossout",
+  "case": "full_1280_q85",
+  "text": "Take the right left\npath",
+  "sim": 1.0,
+  "secs": 0.83,
+  "prompt_tokens": 1815
+ },
+ {
+  "note": "crossout",
+  "case": "full_640_q60",
+  "text": "Take the right\npath",
+  "sim": 0.884,
+  "secs": 0.42,
+  "prompt_tokens": 786
+ },
+ {
+  "note": "crossout",
+  "case": "note_box_q85",
+  "text": "Take the right left\npath",
+  "sim": 1.0,
+  "secs": 0.6,
+  "prompt_tokens": 784
+ },
+ {
+  "note": "crossout",
+  "case": "text_crop_q85",
+  "text": "Take the right left\npath",
+  "sim": 1.0,
+  "secs": 0.21,
+  "prompt_tokens": 281
+ },
+ {
+  "note": "crossout",
+  "case": "text_crop_from640_q60",
+  "text": "Take the right path",
+  "sim": 0.884,
+  "secs": 0.24,
+  "prompt_tokens": 281
+ },
+ {
+  "note": "scribble",
+  "case": "full_1920_q90",
+  "text": "Give him the\nmoney",
+  "sim": 1.0,
+  "secs": 1.41,
+  "prompt_tokens": 2329
+ },
+ {
+  "note": "scribble",
+  "case": "full_1280_q85",
+  "text": "Give him the\nmoney",
+  "sim": 1.0,
+  "secs": 0.95,
+  "prompt_tokens": 1815
+ },
+ {
+  "note": "scribble",
+  "case": "full_640_q60",
+  "text": "Give him the\nmoney",
+  "sim": 1.0,
+  "secs": 0.7,
+  "prompt_tokens": 786
+ },
+ {
+  "note": "scribble",
+  "case": "note_box_q85",
+  "text": "Give him the\nmoney",
+  "sim": 1.0,
+  "secs": 0.58,
+  "prompt_tokens": 786
+ },
+ {
+  "note": "scribble",
+  "case": "text_crop_q85",
+  "text": "Give him the\nmoney",
+  "sim": 1.0,
+  "secs": 0.18,
+  "prompt_tokens": 284
+ },
+ {
+  "note": "scribble",
+  "case": "text_crop_from640_q60",
+  "text": "Give him the\nmoney",
+  "sim": 1.0,
+  "secs": 0.18,
+  "prompt_tokens": 284
+ }
+]

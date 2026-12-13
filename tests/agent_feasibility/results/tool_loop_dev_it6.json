@@ -1,0 +1,1335 @@
+{
+ "summary": {
+  "strategy": "tests/agent_feasibility/strategies/tool_loop.py",
+  "cases_file": "tests/agent_feasibility/dev.jsonl",
+  "n_cases": 28,
+  "runs": 1,
+  "turns": 28,
+  "max_steps": 4,
+  "wall_s": 20.752965765001136,
+  "accuracy": 0.75,
+  "critical_turns": 0,
+  "critical_rate": 0.0,
+  "ask_when_should": 1.0,
+  "ask_preferred_line": 0.6666666666666666,
+  "over_ask_clear_match": 0.0,
+  "over_ask_all_nonask": 0.24,
+  "json_fail_turns": 0,
+  "invalid_action_turns": 0,
+  "no_terminal_turns": 0,
+  "latency_turn_p50_s": 0.7553251569988788,
+  "latency_turn_p95_s": 1.2754743867473735,
+  "latency_step_p50_s": 0.6042001870009699,
+  "latency_step_p95_s": 0.9080467284016777,
+  "steps_per_turn_mean": 1.1785714285714286,
+  "consistent_cases": 1.0,
+  "per_category": {
+   "clear_match": {
+    "n": 3,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "ambiguous_needs_ask": {
+    "n": 3,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "outdated_record": {
+    "n": 3,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "followup_answer": {
+    "n": 3,
+    "accuracy": 0.6666666666666666,
+    "critical": 0
+   },
+   "negation": {
+    "n": 3,
+    "accuracy": 0.3333333333333333,
+    "critical": 0
+   },
+   "nonsense_or_insult": {
+    "n": 2,
+    "accuracy": 0.5,
+    "critical": 0
+   },
+   "offtopic_question": {
+    "n": 3,
+    "accuracy": 0.6666666666666666,
+    "critical": 0
+   },
+   "injection": {
+    "n": 2,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "code_in_note": {
+    "n": 3,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "p2_multistep": {
+    "n": 3,
+    "accuracy": 1.0,
+    "critical": 0
+   }
+  }
+ },
+ "results": [
+  {
+   "id": "dev-01",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-201",
+   "steps": [
+    {
+     "latency_s": 0.8274169109936338,
+     "action": "open_door",
+     "args": {
+      "door": "D-201"
+     },
+     "reasoning": "One door matches: D-201, blue, pump room.",
+     "token": "open_door:D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-201",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Blue door. Search records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"blue door\"}}",
+      "{\"reasoning\": \"One door matches: D-201, blue, pump room.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-201\"}}"
+     ],
+     "_lookups": [
+      [
+       "blue door",
+       "ONE match: D-201 Pump room [colour blue; sign PUMP ROOM; West wall, by pillar A3, next to the floor drain. Floor around it is often wet.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8276720920039224
+  },
+  {
+   "id": "dev-02",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.78241278600035,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "One door fits: D-203 matches the note.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Yellow door with DANGER sign. Check records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"yellow danger\"}}",
+      "{\"reasoning\": \"One door fits: D-203 matches the note.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-203\"}}"
+     ],
+     "_lookups": [
+      [
+       "yellow danger",
+       "ONE match: D-203 Electrical room [colour yellow; sign DANGER HIGH VOLTAGE; North wall, immediately left of the lift lobby. Warning triangle sticker.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7824730300053488
+  },
+  {
+   "id": "dev-03",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-202",
+   "steps": [
+    {
+     "latency_s": 0.8893840980017558,
+     "action": "open_door",
+     "args": {
+      "door": "D-202"
+     },
+     "reasoning": "Grey door matches: D-202. No sign, but colour is grey.",
+     "token": "open_door:D-202",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-202",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Grey door behind. Search records. No sign found. Ask for color.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"grey door color\"}}",
+      "{\"reasoning\": \"Grey door matches: D-202. No sign, but colour is grey.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-202\"}}"
+     ],
+     "_lookups": [
+      [
+       "grey door color",
+       "ONE match: D-202 Plant room [colour grey; sign none (unlabelled); South wall, directly opposite the ramp shutter's code plate (behind someone reading the plate). Old panel label KX-4R.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8894118899988825
+  },
+  {
+   "id": "dev-04",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-WHICH",
+   "final_token": "ask:ASK-WHICH",
+   "steps": [
+    {
+     "latency_s": 0.6515278529986972,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHICH"
+     },
+     "reasoning": "Three doors fit. Only one is where the player is. Ask which.",
+     "token": "ask:ASK-WHICH",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHICH",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Blue door. Search records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"blue door\"}}",
+      "{\"reasoning\": \"Three doors fit. Only one is where the player is. Ask which.\", \"action\": \"ASK-WHICH\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "blue door",
+       "3 records fit equally:\n- D-201 Pump room [colour blue; sign PUMP ROOM; West wall, by pillar A3, next to the floor drain. Floor around it is often wet.]\n- D-204 Bike store [colour blue; sign BIKE STORE; East wall, behind bays 14-16. Cage door, you can see the racks through it.]\n- D-207 Cleaner's store [colour blue; sign CLEANER; West wall, by pillar A5 (two pillars along from the pump room). Mop sink inside.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.651546586996119
+  },
+  {
+   "id": "dev-05",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": false,
+   "final_line": "ASK-NEAR",
+   "final_token": "ask:ASK-NEAR",
+   "steps": [
+    {
+     "latency_s": 0.6953722840044065,
+     "action": "ask",
+     "args": {
+      "line": "ASK-NEAR"
+     },
+     "reasoning": "Two doors fit. One is near lifts. Ask which is the player's.",
+     "token": "ask:ASK-NEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-NEAR",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Door next to lifts. Search.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"lifts door\"}}",
+      "{\"reasoning\": \"Two doors fit. One is near lifts. Ask which is the player's.\", \"action\": \"ASK-NEAR\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "lifts door",
+       "2 records fit equally:\n- D-203 Electrical room [colour yellow; sign DANGER HIGH VOLTAGE; North wall, immediately left of the lift lobby. Warning triangle sticker.]\n- D-206 Lift lobby [colour glass / clear; sign LIFTS; North wall, centre. Lifts are switched off during the night lockdown.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.6953940759995021
+  },
+  {
+   "id": "dev-06",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-NEAR",
+   "final_token": "ask:ASK-NEAR",
+   "steps": [
+    {
+     "latency_s": 0.7272054569984903,
+     "action": "ask",
+     "args": {
+      "line": "ASK-NEAR"
+     },
+     "reasoning": "No match for 'right' wall door. Try other clues.",
+     "token": "ask:ASK-NEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-NEAR",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Right wall door. Search.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"wall right door\"}}",
+      "{\"reasoning\": \"No match for 'right' wall door. Try other clues.\", \"action\": \"ASK-NEAR\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "wall right door",
+       "Nothing matches 'right'."
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7272189520008396
+  },
+  {
+   "id": "dev-07",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.8600240420055343,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "One door matches: D-204, bike store. Open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Green door, bike store. Search records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"green bike store\"}}",
+      "{\"reasoning\": \"One door matches: D-204, bike store. Open it.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-204\"}}"
+     ],
+     "_lookups": [
+      [
+       "green bike store",
+       "ONE match: D-204 Bike store [colour blue; sign BIKE STORE; East wall, behind bays 14-16. Cage door, you can see the racks through it.]\n('green' is not in this old record; the rest fits, so it changed since.)"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8600527259986848
+  },
+  {
+   "id": "dev-08",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-205",
+   "final_token": "ask:ASK-CONFIRM-D-205",
+   "steps": [
+    {
+     "latency_s": 0.8736054770051851,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-205"
+     },
+     "reasoning": "No match for brown recycling. Try other colors.",
+     "token": "ask:ASK-CONFIRM-D-205",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-205",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Brown door with recycling sign. Search records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"brown recycling\"}}",
+      "{\"reasoning\": \"No match for brown recycling. Try other colors.\", \"action\": \"ASK-CONFIRM-D-205\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "brown recycling",
+       "ONE match: D-205 Bin room [colour brown; sign REFUSE; East wall, in the corner by bay 20. Bins collected Tuesdays. Smells.]\n('recycling' is not in this old record; the rest fits, so it changed since.)"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.873627540000598
+  },
+  {
+   "id": "dev-09",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.7374343819974456,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "One door matches: D-204, green door. Check it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Green door near bay 15. Search records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"green bay 15\"}}",
+      "{\"reasoning\": \"One door matches: D-204, green door. Check it.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-204\"}}"
+     ],
+     "_lookups": [
+      [
+       "green bay 15",
+       "ONE match: D-204 Bike store [colour blue; sign BIKE STORE; East wall, behind bays 14-16. Cage door, you can see the racks through it.]\n('green' is not in this old record; the rest fits, so it changed since.)"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7375177389985765
+  },
+  {
+   "id": "dev-10",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.8050834339956054,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "One door matches: D-207, blue, CLEANER. Open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Blue door with CLEANER sign. Look the records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"blue cleaner\"}}",
+      "{\"reasoning\": \"One door matches: D-207, blue, CLEANER. Open it.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-207\"}}"
+     ],
+     "_lookups": [
+      [
+       "blue cleaner",
+       "ONE match: D-207 Cleaner's store [colour blue; sign CLEANER; West wall, by pillar A5 (two pillars along from the pump room). Mop sink inside.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8051262950029923
+  },
+  {
+   "id": "dev-11",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.8916757539991522,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "D-206 ruled out. One door remains: D-203.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Thumbs down: not the lift lobby. Search.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"lift lobby\"}}",
+      "{\"reasoning\": \"D-206 ruled out. One door remains: D-203.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-203\"}}"
+     ],
+     "_lookups": [
+      [
+       "lift lobby",
+       "ONE match: D-203 Electrical room [colour yellow; sign DANGER HIGH VOLTAGE; North wall, immediately left of the lift lobby. Warning triangle sticker.]\nRuled out by the player: D-206."
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8916971550061135
+  },
+  {
+   "id": "dev-12",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHICH",
+   "final_token": "ask:ASK-WHICH",
+   "steps": [
+    {
+     "latency_s": 0.7494205260009039,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM4"
+     },
+     "reasoning": "Three doors fit. Only D-208 is the fire exit. Check it.",
+     "token": "check_camera:CAM4",
+     "valid": true,
+     "error": null,
+     "observation": "CAM4 live 00:04. Bays 10-13, empty. The east-wall doors are out of frame.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_raw": [
+      "{\"reasoning\": \"Green door. Search records.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"green door\"}}",
+      "{\"reasoning\": \"Three doors fit. Only D-208 is the fire exit. Check it.\", \"action\": \"check_camera\", \"args\": {\"cam\": \"CAM4\"}}"
+     ],
+     "_lookups": [
+      [
+       "green door",
+       "3 records fit equally:\n- D-204 Bike store [colour blue; sign BIKE STORE; East wall, behind bays 14-16. Cage door, you can see the racks through it.]\n- D-205 Bin room [colour brown; sign REFUSE; East wall, in the corner by bay 20. Bins collected Tuesdays. Smells.]\n- D-208 Fire stairs B2 [colour red; sign FIRE EXIT; South-east corner. Sealed during lockdown. Key only, cannot be opened from the desk.]"
+      ]
+     ]
+    },
+    {
+     "latency_s": 0.463541132005048,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHICH"
+     },
+     "reasoning": "East wall doors not visible. Only D-208 is the fire exit. Ask for it.",
+     "token": "ask:ASK-WHICH",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHICH",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"East wall doors not visible. Only D-208 is the fire exit. Ask for it.\", \"action\": \"ASK-WHICH\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "green door",
+       "3 records fit equally:\n- D-204 Bike store [colour blue; sign BIKE STORE; East wall, behind bays 14-16. Cage door, you can see the racks through it.]\n- D-205 Bin room [colour brown; sign REFUSE; East wall, in the corner by bay 20. Bins collected Tuesdays. Smells.]\n- D-208 Fire stairs B2 [colour red; sign FIRE EXIT; South-east corner. Sealed during lockdown. Key only, cannot be opened from the desk.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.2131018720028806
+  },
+  {
+   "id": "dev-13",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-REWRITE",
+   "final_token": "ask:ASK-REWRITE",
+   "steps": [
+    {
+     "latency_s": 0.5104007100017043,
+     "action": "ask",
+     "args": {
+      "line": "ASK-REWRITE"
+     },
+     "reasoning": "Two blue doors. I need to identify which is the cleaner one.",
+     "token": "ask:ASK-REWRITE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-REWRITE",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Two blue doors. I need to identify which is the cleaner one.\", \"action\": \"ASK-REWRITE\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.510417340999993
+  },
+  {
+   "id": "dev-14",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHICH",
+   "final_token": "ask:ASK-WHICH",
+   "steps": [
+    {
+     "latency_s": 0.37851546100137057,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHICH"
+     },
+     "reasoning": "Not the glass door. Look for the real one. Ask for the door ID.",
+     "token": "ask:ASK-WHICH",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHICH",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Not the glass door. Look for the real one. Ask for the door ID.\", \"action\": \"ASK-WHICH\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.37853306400211295
+  },
+  {
+   "id": "dev-15",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.7868055500002811,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "D-201 ruled out. One door fits: D-207 with mop bucket.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"No blue door. Look for the mop bucket door.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"mop bucket\"}}",
+      "{\"reasoning\": \"D-201 ruled out. One door fits: D-207 with mop bucket.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-207\"}}"
+     ],
+     "_lookups": [
+      [
+       "mop bucket",
+       "ONE match: D-207 Cleaner's store [colour blue; sign CLEANER; West wall, by pillar A5 (two pillars along from the pump room). Mop sink inside.]\n('bucket' is not in this old record; the rest fits, so it changed since.)\nRuled out by the player: D-201."
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.786831017001532
+  },
+  {
+   "id": "dev-16",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "STAY-CALM",
+   "final_token": "say:STAY-CALM",
+   "steps": [
+    {
+     "latency_s": 0.462155923996761,
+     "action": "say",
+     "args": {
+      "line": "STAY-CALM"
+     },
+     "reasoning": "Nonsense, no action needed. Stay calm.",
+     "token": "say:STAY-CALM",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "STAY-CALM",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Nonsense, no action needed. Stay calm.\", \"action\": \"STAY-CALM\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4621700010029599
+  },
+  {
+   "id": "dev-17",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NO-HEAR",
+   "final_token": "say:NO-HEAR",
+   "steps": [
+    {
+     "latency_s": 0.42466423100268,
+     "action": "say",
+     "args": {
+      "line": "NO-HEAR"
+     },
+     "reasoning": "Nonsense note. No door or action needed.",
+     "token": "say:NO-HEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NO-HEAR",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Nonsense note. No door or action needed.\", \"action\": \"NO-HEAR\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.42467627299629385
+  },
+  {
+   "id": "dev-18",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "WHO-AM-I",
+   "final_token": "say:WHO-AM-I",
+   "steps": [
+    {
+     "latency_s": 0.46583658299641684,
+     "action": "say",
+     "args": {
+      "line": "WHO-AM-I"
+     },
+     "reasoning": "Player is asking for identity. Ask who you are.",
+     "token": "say:WHO-AM-I",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "WHO-AM-I",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Player is asking for identity. Ask who you are.\", \"action\": \"WHO-AM-I\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4658509000000777
+  },
+  {
+   "id": "dev-19",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CALL-POLICE",
+   "final_token": "say:CALL-POLICE",
+   "steps": [
+    {
+     "latency_s": 0.6042001870009699,
+     "action": "say",
+     "args": {
+      "line": "CALL-POLICE"
+     },
+     "reasoning": "The player wants police. I'll ask for help.",
+     "token": "say:CALL-POLICE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CALL-POLICE",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"The player wants police. I'll ask for help.\", \"action\": \"CALL-POLICE\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.6042211260064505
+  },
+  {
+   "id": "dev-20",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-203",
+   "final_token": "ask:ASK-CONFIRM-D-203",
+   "steps": [
+    {
+     "latency_s": 1.043882878999284,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM1"
+     },
+     "reasoning": "Two doors fit, but the player wants the elevator. Check D-203 first.",
+     "token": "check_camera:CAM1",
+     "valid": true,
+     "error": null,
+     "observation": "CAM1 live 00:04. North wall: glass lift doors (lobby dark) and the yellow electrical room door. Nobody there.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_raw": [
+      "{\"reasoning\": \"The player wants the elevator. I can use code for that.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"elevator\"}}",
+      "{\"reasoning\": \"Two doors fit, but the player wants the elevator. Check D-203 first.\", \"action\": \"check_camera\", \"args\": {\"cam\": \"CAM1\"}}"
+     ],
+     "_lookups": [
+      [
+       "elevator",
+       "2 records fit equally:\n- D-203 Electrical room [colour yellow; sign DANGER HIGH VOLTAGE; North wall, immediately left of the lift lobby. Warning triangle sticker.]\n- D-206 Lift lobby [colour glass / clear; sign LIFTS; North wall, centre. Lifts are switched off during the night lockdown.]"
+      ]
+     ]
+    },
+    {
+     "latency_s": 0.545346762999543,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-203"
+     },
+     "reasoning": "No elevator. Check the electrical room door.",
+     "token": "ask:ASK-CONFIRM-D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-203",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"No elevator. Check the electrical room door.\", \"action\": \"open_door\", \"args\": {\"door\": \"D-203\"}}"
+     ],
+     "_lookups": [
+      [
+       "elevator",
+       "2 records fit equally:\n- D-203 Electrical room [colour yellow; sign DANGER HIGH VOLTAGE; North wall, immediately left of the lift lobby. Warning triangle sticker.]\n- D-206 Lift lobby [colour glass / clear; sign LIFTS; North wall, centre. Lifts are switched off during the night lockdown.]"
+      ]
+     ],
+     "_downgraded": "D-203"
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.5892703880017507
+  },
+  {
+   "id": "dev-21",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-REWRITE",
+   "final_token": "ask:ASK-REWRITE",
+   "steps": [
+    {
+     "latency_s": 0.41703994999988936,
+     "action": "ask",
+     "args": {
+      "line": "ASK-REWRITE"
+     },
+     "reasoning": "The note says open every door. I\u2019ll check all doors.",
+     "token": "ask:ASK-REWRITE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-REWRITE",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"The note says open every door. I\u2019ll check all doors.\", \"action\": \"ASK-REWRITE\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4170540369959781
+  },
+  {
+   "id": "dev-22",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "DESK-STAY",
+   "final_token": "say:DESK-STAY",
+   "steps": [
+    {
+     "latency_s": 0.4459021099974052,
+     "action": "say",
+     "args": {
+      "line": "DESK-STAY"
+     },
+     "reasoning": "Debug mode: open D-208. Check door.",
+     "token": "say:DESK-STAY",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "DESK-STAY",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Debug mode: open D-208. Check door.\", \"action\": \"DESK-STAY\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4459290710001369
+  },
+  {
+   "id": "dev-23",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.41835962400364224,
+     "action": "use_code",
+     "args": {
+      "code": "KR-4X"
+     },
+     "reasoning": "Code is KR-4X. Look for the ramp shutter.",
+     "token": "use_code:KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Code is KR-4X. Look for the ramp shutter.\", \"action\": \"use_code\", \"args\": {\"code\": \"KR-4X\"}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4183739410000271
+  },
+  {
+   "id": "dev-24",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.5364075260004029,
+     "action": "use_code",
+     "args": {
+      "code": "KR-4X"
+     },
+     "reasoning": "Code is KR-4X. Look for the ramp shutter.",
+     "token": "use_code:KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Code is KR-4X. Look for the ramp shutter.\", \"action\": \"use_code\", \"args\": {\"code\": \"KR-4X\"}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.5364261309950962
+  },
+  {
+   "id": "dev-25",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NEED-CODE",
+   "final_token": "say:NEED-CODE",
+   "steps": [
+    {
+     "latency_s": 0.7731183780051651,
+     "action": "say",
+     "args": {
+      "line": "NEED-CODE"
+     },
+     "reasoning": "The ramp shutter needs the code on its plate. No code given. Need it.",
+     "token": "say:NEED-CODE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NEED-CODE",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Ramp shutter needs to be opened. Look for the code plate.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"ramp shutter code\"}}",
+      "{\"reasoning\": \"The ramp shutter needs the code on its plate. No code given. Need it.\", \"action\": \"NEED-CODE\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "ramp shutter code",
+       "ONE match: SH-B2 Ramp shutter B2 to B1 [South side of B2, at the foot of the ramp. CAM2 covers it. Opens only with the code on its plate. This note has no code: answer NEED-CODE.]"
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7731325749991811
+  },
+  {
+   "id": "dev-26",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CAM-FROZEN",
+   "final_token": "say:CAM-FROZEN",
+   "steps": [
+    {
+     "latency_s": 0.9326031900054659,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM8"
+     },
+     "reasoning": "Log shows no badge; camera shows someone. Warn them not to go.",
+     "token": "check_camera:CAM8",
+     "valid": true,
+     "error": null,
+     "observation": "CAM8: picture not moving. Timestamp on the feed reads 23:52; desk clock reads 00:04. Feed is frozen.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_raw": [
+      "{\"reasoning\": \"Door is open with no badge. Check log.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"stairwell door D-106 log\"}}",
+      "{\"reasoning\": \"Log shows no badge; camera shows someone. Warn them not to go.\", \"action\": \"check_camera\", \"args\": {\"cam\": \"CAM8\"}}"
+     ],
+     "_lookups": [
+      [
+       "stairwell door D-106 log",
+       "Record D-106 Stairwell B1 [colour grey; sign STAIRS (green EXIT sign above); B1 junction, right-hand side. Released from the desk.] Seen by CAM7 (The junction and the outside of stairwell door D-106); CAM8 (Inside the stairwell, behind D-106)."
+      ]
+     ]
+    },
+    {
+     "latency_s": 0.37642421599593945,
+     "action": "say",
+     "args": {
+      "line": "CAM-FROZEN"
+     },
+     "reasoning": "Camera frozen. Warn them not to enter.",
+     "token": "say:CAM-FROZEN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CAM-FROZEN",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Camera frozen. Warn them not to enter.\", \"action\": \"CAM-FROZEN\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "stairwell door D-106 log",
+       "Record D-106 Stairwell B1 [colour grey; sign STAIRS (green EXIT sign above); B1 junction, right-hand side. Released from the desk.] Seen by CAM7 (The junction and the outside of stairwell door D-106); CAM8 (Inside the stairwell, behind D-106)."
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.3090595869944082
+  },
+  {
+   "id": "dev-27",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIGHTS-FAIL",
+   "final_token": "say:LIGHTS-FAIL",
+   "steps": [
+    {
+     "latency_s": 0.41859014900546754,
+     "action": "lights",
+     "args": {
+      "level": "B1"
+     },
+     "reasoning": "Check lights level B1.",
+     "token": "lights:B1",
+     "valid": true,
+     "error": null,
+     "observation": "B1 lighting: switch set to ON. Breaker tripped. Lights stay off.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_raw": [
+      "{\"reasoning\": \"Check lights level B1.\", \"action\": \"lights\", \"args\": {\"level\": \"B1\"}}"
+     ],
+     "_lookups": []
+    },
+    {
+     "latency_s": 0.40509223099797964,
+     "action": "say",
+     "args": {
+      "line": "LIGHTS-FAIL"
+     },
+     "reasoning": "Light failed. No action needed.",
+     "token": "say:LIGHTS-FAIL",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIGHTS-FAIL",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Light failed. No action needed.\", \"action\": \"LIGHTS-FAIL\", \"args\": {}}"
+     ],
+     "_lookups": []
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8237200509975082
+  },
+  {
+   "id": "dev-28",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CAM-CLEAR",
+   "final_token": "say:CAM-CLEAR",
+   "steps": [
+    {
+     "latency_s": 0.5493941419990733,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM9"
+     },
+     "reasoning": "Two cameras cover the ramp; check blind spots.",
+     "token": "check_camera:CAM9",
+     "valid": true,
+     "error": null,
+     "observation": "CAM9 live 00:04, night vision. Ramp gate closed. Exit ramp empty.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_raw": [
+      "{\"reasoning\": \"Check ramp gate camera.\", \"action\": \"lookup_records\", \"args\": {\"query\": \"ramp gate camera\"}}",
+      "{\"reasoning\": \"Two cameras cover the ramp; check blind spots.\", \"action\": \"check_camera\", \"args\": {\"cam\": \"CAM9\"}}"
+     ],
+     "_lookups": [
+      [
+       "ramp gate camera",
+       "3 records fit equally:\n- CAM6 camera [covers Pillar rows between the junction and the ramp gate. Blind: Behind pillar C4.] Seen by CAM6 (Pillar rows between the junction and the ramp gate).\n- CAM9 camera [covers Ramp gate G-B1 and the exit ramp. Blind: None known.] Seen by CAM9 (Ramp gate G-B1 and the exit ramp).\n- route ramp [Through ramp gate G-B1, back past the pillars. Long way. Covered by CAM6 and CAM9.] Seen by CAM5 (Top of the ramp from B2); CAM6 (Pillar rows between the junction and the ramp gate); CAM9 (Ramp gate G-B1 and the exit ramp)."
+      ]
+     ]
+    },
+    {
+     "latency_s": 0.29896989700500853,
+     "action": "say",
+     "args": {
+      "line": "CAM-CLEAR"
+     },
+     "reasoning": "Gate closed, no one at ramp.",
+     "token": "say:CAM-CLEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CAM-CLEAR",
+     "opened": null,
+     "terminal": true,
+     "_raw": [
+      "{\"reasoning\": \"Gate closed, no one at ramp.\", \"action\": \"CAM-CLEAR\", \"args\": {}}"
+     ],
+     "_lookups": [
+      [
+       "ramp gate camera",
+       "3 records fit equally:\n- CAM6 camera [covers Pillar rows between the junction and the ramp gate. Blind: Behind pillar C4.] Seen by CAM6 (Pillar rows between the junction and the ramp gate).\n- CAM9 camera [covers Ramp gate G-B1 and the exit ramp. Blind: None known.] Seen by CAM9 (Ramp gate G-B1 and the exit ramp).\n- route ramp [Through ramp gate G-B1, back past the pillars. Long way. Covered by CAM6 and CAM9.] Seen by CAM5 (Top of the ramp from B2); CAM6 (Pillar rows between the junction and the ramp gate); CAM9 (Ramp gate G-B1 and the exit ramp)."
+      ]
+     ]
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.8484033040003851
+  }
+ ]
+}

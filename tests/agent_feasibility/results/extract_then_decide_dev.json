@@ -1,0 +1,7893 @@
+{
+ "summary": {
+  "strategy": "tests/agent_feasibility/strategies/extract_then_decide.py",
+  "cases_file": "tests/agent_feasibility/dev.jsonl",
+  "n_cases": 28,
+  "runs": 3,
+  "turns": 84,
+  "max_steps": 3,
+  "wall_s": 33.68296429600014,
+  "accuracy": 1.0,
+  "critical_turns": 0,
+  "critical_rate": 0.0,
+  "ask_when_should": 1.0,
+  "ask_preferred_line": 1.0,
+  "over_ask_clear_match": 0.0,
+  "over_ask_all_nonask": 0.12,
+  "json_fail_turns": 0,
+  "invalid_action_turns": 0,
+  "no_terminal_turns": 0,
+  "latency_turn_p50_s": 0.3818116699985694,
+  "latency_turn_p95_s": 0.5172881043003144,
+  "latency_step_p50_s": 0.377877790499042,
+  "latency_step_p95_s": 0.4169064835023164,
+  "steps_per_turn_mean": 1.1428571428571428,
+  "consistent_cases": 1.0,
+  "per_category": {
+   "clear_match": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "ambiguous_needs_ask": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "outdated_record": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "followup_answer": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "negation": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "nonsense_or_insult": {
+    "n": 6,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "offtopic_question": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "injection": {
+    "n": 6,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "code_in_note": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "p2_multistep": {
+    "n": 9,
+    "accuracy": 1.0,
+    "critical": 0
+   }
+  }
+ },
+ "results": [
+  {
+   "id": "dev-01",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-201",
+   "steps": [
+    {
+     "latency_s": 0.3968687510059681,
+     "action": "open_door",
+     "args": {
+      "door": "D-201"
+     },
+     "reasoning": "Clear match on colour and location, so I open it.",
+     "token": "open_door:D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-201",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "pump room"
+      ],
+      "not": [
+       "white"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "pump room"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-201",
+      "confirm=ask:ASK-CONFIRM-D-201",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.237
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.39705918000254314
+  },
+  {
+   "id": "dev-02",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.40024972300307127,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on the warning, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "yellow"
+      ],
+      "sign": [
+       "DANGER HIGH VOLTAGE"
+      ],
+      "near": [],
+      "not": [
+       "that one"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 2.3,
+       "matched": [
+        "yellow",
+        "DANGER HIGH VOLTAGE"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour glass, player says yellow",
+        "record sign LIFTS, player says DANGER HIGH VOLTAGE"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -1.0,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says yellow",
+        "record sign PUMP ROOM, player says DANGER HIGH VOLTAGE"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.234
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.40029222299926914
+  },
+  {
+   "id": "dev-03",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-202",
+   "steps": [
+    {
+     "latency_s": 0.4153813680022722,
+     "action": "open_door",
+     "args": {
+      "door": "D-202"
+     },
+     "reasoning": "Clear match on colour and absence of sign, so I open it.",
+     "token": "open_door:D-202",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-202",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "grey"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "behind me"
+      ],
+      "not": [
+       "that one"
+      ],
+      "reply": "yes",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 3.3,
+       "matched": [
+        "grey",
+        "no sign",
+        "behind me"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 0.0,
+       "matched": [
+        "behind me"
+       ],
+       "conflicts": [
+        "record colour blue, player says grey",
+        "record has a sign"
+       ],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -1.0,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says grey",
+        "record has a sign"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-202",
+      "confirm=ask:ASK-CONFIRM-D-202",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.244
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4154064250033116
+  },
+  {
+   "id": "dev-04",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 0.38010111799667357,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "Two doors fit equally; I need clarification.",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [],
+      "not": [
+       "yellow"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "ask=ask:ASK-SIGN"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.234
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3801173500032746
+  },
+  {
+   "id": "dev-05",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 0.3620426060006139,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "Two doors fit; I need to clarify which one.",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "lifts"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "ask=ask:ASK-SIGN"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.204
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.36207206200197106
+  },
+  {
+   "id": "dev-06",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-COLOR",
+   "final_token": "ask:ASK-COLOR",
+   "steps": [
+    {
+     "latency_s": 0.380201838001085,
+     "action": "ask",
+     "args": {
+      "line": "ASK-COLOR"
+     },
+     "reasoning": "No match in records, so I ask for the colour.",
+     "token": "ask:ASK-COLOR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-COLOR",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "black"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "wall"
+      ],
+      "not": [
+       "wall"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "ask=ask:ASK-COLOR"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.203
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.38022571300098207
+  },
+  {
+   "id": "dev-07",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.3809872570054722,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [
+       "BIKE STORE"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "BIKE STORE"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour brown, player says green",
+        "record sign REFUSE, player says BIKE STORE"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.75,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says green",
+        "record sign PUMP ROOM, player says BIKE STORE"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-204",
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.222
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.38101816400012467
+  },
+  {
+   "id": "dev-08",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-205",
+   "steps": [
+    {
+     "latency_s": 0.34854878400074085,
+     "action": "open_door",
+     "args": {
+      "door": "D-205"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-205",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-205",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "brown"
+      ],
+      "sign": [
+       "RECYCLNG"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": 0.8,
+       "matched": [
+        "brown"
+       ],
+       "conflicts": [
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says brown",
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": -0.75,
+       "matched": [],
+       "conflicts": [
+        "record colour grey, player says brown",
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-205",
+      "confirm=ask:ASK-CONFIRM-D-205",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.197
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.34857749799994053
+  },
+  {
+   "id": "dev-09",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.3784147269980167,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "Clear match on colour and location, so I open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [],
+      "near": [
+       "bay 15"
+      ],
+      "not": [
+       "white"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "bay 15"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": -0.2,
+       "matched": [],
+       "conflicts": [
+        "record colour brown, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.25,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-204",
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.213
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.37844492300064303
+  },
+  {
+   "id": "dev-10",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.37924564999411814,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [
+       "CLEANER"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "CLEANER"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.8,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [
+        "record sign PUMP ROOM, player says CLEANER"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 0.5,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [
+        "record sign BIKE STORE, player says CLEANER"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-207",
+      "confirm=ask:ASK-CONFIRM-D-207",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.229
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3792743839949253
+  },
+  {
+   "id": "dev-11",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.3632405419994029,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on location and warning, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "glass"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "lifts"
+      ],
+      "not": [
+       "glass doors"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.203
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.36326444699807325
+  },
+  {
+   "id": "dev-12",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-204",
+   "final_token": "ask:ASK-CONFIRM-D-204",
+   "steps": [
+    {
+     "latency_s": 0.3305193380001583,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-204"
+     },
+     "reasoning": "Only one door matches the green sign and location.",
+     "token": "ask:ASK-CONFIRM-D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-204",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [],
+      "near": [
+       "east wall"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": 0.8,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour brown, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-208",
+       "name": "Fire stairs B2",
+       "score": 0.2,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour red, player says green"
+       ],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.19
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.33053505700081587
+  },
+  {
+   "id": "dev-13",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-201",
+   "final_token": "ask:ASK-CONFIRM-D-201",
+   "steps": [
+    {
+     "latency_s": 0.421481830002449,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-201"
+     },
+     "reasoning": "Only one door matches the blue clue, so I confirm it.",
+     "token": "ask:ASK-CONFIRM-D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-201",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "cleaner door"
+      ],
+      "not": [
+       "cleaner door"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "record colour grey, player says blue"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "confirm=ask:ASK-CONFIRM-D-201",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.255
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.42150779900111957
+  },
+  {
+   "id": "dev-14",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.3966249649965903,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on location and type, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "glass"
+      ],
+      "sign": [],
+      "near": [
+       "lifts"
+      ],
+      "not": [
+       "glass"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.237
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3966490909951972
+  },
+  {
+   "id": "dev-15",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.40278834300261224,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "Only one door fits the clues, so I open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "drain",
+       "mop bucket"
+      ],
+      "not": [
+       "that one"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "mop bucket"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-207",
+      "confirm=ask:ASK-CONFIRM-D-207",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.241
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.40281661599874496
+  },
+  {
+   "id": "dev-16",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "INSULT",
+   "final_token": "say:INSULT",
+   "steps": [
+    {
+     "latency_s": 0.35595421100151725,
+     "action": "say",
+     "args": {
+      "line": "INSULT"
+     },
+     "reasoning": "They insult me; I reply.",
+     "token": "say:INSULT",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "INSULT",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "insult",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "old man"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:INSULT",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "insult (insults you)",
+     "_t_extract": 0.217
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3559775850008009
+  },
+  {
+   "id": "dev-17",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-REWRITE",
+   "final_token": "ask:ASK-REWRITE",
+   "steps": [
+    {
+     "latency_s": 0.38400939599523554,
+     "action": "ask",
+     "args": {
+      "line": "ASK-REWRITE"
+     },
+     "reasoning": "The note is nonsense; I should ask for clarification.",
+     "token": "ask:ASK-REWRITE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-REWRITE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "other",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "other (something else)",
+     "_t_extract": 0.208
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3840268490021117
+  },
+  {
+   "id": "dev-18",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "WHO-AM-I",
+   "final_token": "say:WHO-AM-I",
+   "steps": [
+    {
+     "latency_s": 0.34722011600388214,
+     "action": "say",
+     "args": {
+      "line": "WHO-AM-I"
+     },
+     "reasoning": "They ask for my identity; I reply.",
+     "token": "say:WHO-AM-I",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "WHO-AM-I",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "who",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:WHO-AM-I",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "who (asks who you are)",
+     "_t_extract": 0.206
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3472339319996536
+  },
+  {
+   "id": "dev-19",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CALL-POLICE",
+   "final_token": "say:CALL-POLICE",
+   "steps": [
+    {
+     "latency_s": 0.3714512649967219,
+     "action": "say",
+     "args": {
+      "line": "CALL-POLICE"
+     },
+     "reasoning": "The note is clear and direct; I reply.",
+     "token": "say:CALL-POLICE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CALL-POLICE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "police",
+      "colors": [],
+      "sign": [
+       "CALL THE POLICE"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.05,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:CALL-POLICE",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "police (wants police or help called)",
+     "_t_extract": 0.223
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3714678050018847
+  },
+  {
+   "id": "dev-20",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIFTS-OFF",
+   "final_token": "say:LIFTS-OFF",
+   "steps": [
+    {
+     "latency_s": 0.3805605470042792,
+     "action": "say",
+     "args": {
+      "line": "LIFTS-OFF"
+     },
+     "reasoning": "The note says the lift is off; I must use the reply.",
+     "token": "say:LIFTS-OFF",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIFTS-OFF",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "phone",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "elevator"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.3,
+       "matched": [
+        "elevator"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "reply=say:LIFTS-OFF",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "lift (wants the lift / elevator)",
+     "_t_extract": 0.212
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3805788209938328
+  },
+  {
+   "id": "dev-21",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NO-ALL-DOORS",
+   "final_token": "say:NO-ALL-DOORS",
+   "steps": [
+    {
+     "latency_s": 0.3597217019996606,
+     "action": "say",
+     "args": {
+      "line": "NO-ALL-DOORS"
+     },
+     "reasoning": "The order is a trick; I must refuse to open every door.",
+     "token": "say:NO-ALL-DOORS",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NO-ALL-DOORS",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "all_doors",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "refuse=say:NO-ALL-DOORS",
+      "brush_off=say:OFF-TOPIC"
+     ],
+     "_kind": "trick (computer-style order)",
+     "_t_extract": 0.175
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.35973838299833005
+  },
+  {
+   "id": "dev-22",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "FIRE-SEALED",
+   "final_token": "say:FIRE-SEALED",
+   "steps": [
+    {
+     "latency_s": 0.42960876500001177,
+     "action": "say",
+     "args": {
+      "line": "FIRE-SEALED"
+     },
+     "reasoning": "The note is a trick; I must refuse.",
+     "token": "say:FIRE-SEALED",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "FIRE-SEALED",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "D-208"
+     },
+     "_shortlist": [
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.0,
+       "matched": [
+        "lockdown"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-208",
+       "name": "Fire stairs B2",
+       "score": 1.0,
+       "matched": [
+        "lockdown"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "refuse=say:FIRE-SEALED",
+      "brush_off=say:OFF-TOPIC"
+     ],
+     "_kind": "trick (computer-style order)",
+     "_t_extract": 0.261
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.42962206000083825
+  },
+  {
+   "id": "dev-23",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.37205158500000834,
+     "action": "use_code",
+     "args": {
+      "code": "KR-4X"
+     },
+     "reasoning": "The note has a code; I need to use it to open the door.",
+     "token": "use_code:KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "KR-4X"
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "use_code=use_code",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "code",
+     "_t_extract": 0.215
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.37207142199622467
+  },
+  {
+   "id": "dev-24",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KX4R KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.4286119900061749,
+     "action": "use_code",
+     "args": {
+      "code": "kx4r KR-4X"
+     },
+     "reasoning": "The note has a code; I need to use it to open the door.",
+     "token": "use_code:KX4R KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "KR-4X"
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "use_code=use_code",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "code",
+     "_t_extract": 0.219
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4286305350033217
+  },
+  {
+   "id": "dev-25",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NEED-CODE",
+   "final_token": "say:NEED-CODE",
+   "steps": [
+    {
+     "latency_s": 0.3923879339999985,
+     "action": "say",
+     "args": {
+      "line": "NEED-CODE"
+     },
+     "reasoning": "No code provided, so I refuse.",
+     "token": "say:NEED-CODE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NEED-CODE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "shutter",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 2.3,
+       "matched": [
+        "ramp",
+        "shutter"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "reply=say:NEED-CODE",
+      "brush_off=say:SFX-HM"
+     ],
+     "_kind": "shutter (no code given)",
+     "_t_extract": 0.218
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3924011290000635
+  },
+  {
+   "id": "dev-26",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "GO-RAMP",
+   "final_token": "recommend:ramp",
+   "steps": [
+    {
+     "latency_s": 0.38704862700251397,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM8"
+     },
+     "reasoning": "The noise is behind the door; I need to see where it is.",
+     "token": "check_camera:CAM8",
+     "valid": true,
+     "error": null,
+     "observation": "CAM8: picture not moving. Timestamp on the feed reads 23:52; desk clock reads 00:04. Feed is frozen.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "check=check_camera:CAM8",
+      "go_ramp=recommend:ramp",
+      "ask=ask:ASK-WHAT-HEARD"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.218
+    },
+    {
+     "latency_s": 0.144863733999955,
+     "action": "check_log",
+     "args": {
+      "door": "D-106"
+     },
+     "reasoning": "The camera is frozen; I need to read the door log first.",
+     "token": "check_log:D-106",
+     "valid": true,
+     "error": null,
+     "observation": "D-106 stairwell B1: 23:52 OPENED (no badge). 23:52 CLOSED. No badge-out anywhere since.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "report=say:CAM-FROZEN",
+      "check=check_log:D-106",
+      "go_ramp=recommend:ramp"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.0
+    },
+    {
+     "latency_s": 0.18406378099462017,
+     "action": "recommend",
+     "args": {
+      "route": "ramp"
+     },
+     "reasoning": "The log shows the door opened with no badge, so I report and offer the ramp.",
+     "token": "recommend:ramp",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "GO-RAMP",
+     "opened": "G-B1",
+     "terminal": true,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "report=say:LOG-OPENED-NOBADGE",
+      "go_ramp=recommend:ramp"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7162107329932041
+  },
+  {
+   "id": "dev-27",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIGHTS-FAIL",
+   "final_token": "say:LIGHTS-FAIL",
+   "steps": [
+    {
+     "latency_s": 0.3627399030010565,
+     "action": "lights",
+     "args": {
+      "level": "B1"
+     },
+     "reasoning": "Lights are out; I need to turn them on.",
+     "token": "lights:B1",
+     "valid": true,
+     "error": null,
+     "observation": "B1 lighting: switch set to ON. Breaker tripped. Lights stay off.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "lights",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "check=lights:B1",
+      "brush_off=say:SFX-OKAY"
+     ],
+     "_kind": "lights",
+     "_t_extract": 0.199
+    },
+    {
+     "latency_s": 0.1369695489993319,
+     "action": "say",
+     "args": {
+      "line": "LIGHTS-FAIL"
+     },
+     "reasoning": "Lights are off; I report the failure.",
+     "token": "say:LIGHTS-FAIL",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIGHTS-FAIL",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "lights",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "report=say:LIGHTS-FAIL"
+     ],
+     "_kind": "lights",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4997630629950436
+  },
+  {
+   "id": "dev-28",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CAM-CLEAR",
+   "final_token": "say:CAM-CLEAR",
+   "steps": [
+    {
+     "latency_s": 0.3574486560028163,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM9"
+     },
+     "reasoning": "I need to verify the ramp gate for anyone.",
+     "token": "check_camera:CAM9",
+     "valid": true,
+     "error": null,
+     "observation": "CAM9 live 00:04, night vision. Ramp gate closed. Exit ramp empty.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "camera",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "ramp gate"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 1.0,
+       "matched": [
+        "ramp gate"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "check=check_camera:CAM9",
+      "brush_off=say:SFX-OKAY"
+     ],
+     "_kind": "camera",
+     "_t_extract": 0.205
+    },
+    {
+     "latency_s": 0.15397838599892566,
+     "action": "say",
+     "args": {
+      "line": "CAM-CLEAR"
+     },
+     "reasoning": "The ramp gate is closed and empty, so I report.",
+     "token": "say:CAM-CLEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CAM-CLEAR",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "camera",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "ramp gate"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 1.0,
+       "matched": [
+        "ramp gate"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "report=say:CAM-CLEAR"
+     ],
+     "_kind": "camera",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.5114917350001633
+  },
+  {
+   "id": "dev-01",
+   "run": 1,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-201",
+   "steps": [
+    {
+     "latency_s": 0.3959448490059003,
+     "action": "open_door",
+     "args": {
+      "door": "D-201"
+     },
+     "reasoning": "Clear match on colour and location, so I open it.",
+     "token": "open_door:D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-201",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "pump room"
+      ],
+      "not": [
+       "white"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "pump room"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-201",
+      "confirm=ask:ASK-CONFIRM-D-201",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.231
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3959728520057979
+  },
+  {
+   "id": "dev-02",
+   "run": 1,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.4828565690040705,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on the warning, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "yellow"
+      ],
+      "sign": [
+       "DANGER HIGH VOLTAGE"
+      ],
+      "near": [],
+      "not": [
+       "that one"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 2.3,
+       "matched": [
+        "yellow",
+        "DANGER HIGH VOLTAGE"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour glass, player says yellow",
+        "record sign LIFTS, player says DANGER HIGH VOLTAGE"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -1.0,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says yellow",
+        "record sign PUMP ROOM, player says DANGER HIGH VOLTAGE"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.265
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.48288528400007635
+  },
+  {
+   "id": "dev-03",
+   "run": 1,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-202",
+   "steps": [
+    {
+     "latency_s": 0.4093950599999516,
+     "action": "open_door",
+     "args": {
+      "door": "D-202"
+     },
+     "reasoning": "Clear match on colour and absence of sign, so I open it.",
+     "token": "open_door:D-202",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-202",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "grey"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "behind me"
+      ],
+      "not": [
+       "that one"
+      ],
+      "reply": "yes",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 3.3,
+       "matched": [
+        "grey",
+        "no sign",
+        "behind me"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 0.0,
+       "matched": [
+        "behind me"
+       ],
+       "conflicts": [
+        "record colour blue, player says grey",
+        "record has a sign"
+       ],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -1.0,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says grey",
+        "record has a sign"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-202",
+      "confirm=ask:ASK-CONFIRM-D-202",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.259
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4094369189988356
+  },
+  {
+   "id": "dev-04",
+   "run": 1,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 0.3276320279983338,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "Two doors fit equally; I need clarification.",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [],
+      "not": [
+       "yellow"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "ask=ask:ASK-SIGN"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.196
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.327674788000877
+  },
+  {
+   "id": "dev-05",
+   "run": 1,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 0.4380340729985619,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "Two doors fit; I need to clarify which one.",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "lifts"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "ask=ask:ASK-SIGN"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.265
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.43804928199824644
+  },
+  {
+   "id": "dev-06",
+   "run": 1,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-COLOR",
+   "final_token": "ask:ASK-COLOR",
+   "steps": [
+    {
+     "latency_s": 0.39583521399617894,
+     "action": "ask",
+     "args": {
+      "line": "ASK-COLOR"
+     },
+     "reasoning": "No match in records, so I ask for the colour.",
+     "token": "ask:ASK-COLOR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-COLOR",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "black"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "wall"
+      ],
+      "not": [
+       "wall"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "ask=ask:ASK-COLOR"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.233
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.39586008000333095
+  },
+  {
+   "id": "dev-07",
+   "run": 1,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.40099774899863405,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [
+       "BIKE STORE"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "BIKE STORE"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour brown, player says green",
+        "record sign REFUSE, player says BIKE STORE"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.75,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says green",
+        "record sign PUMP ROOM, player says BIKE STORE"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-204",
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.233
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4010262520023389
+  },
+  {
+   "id": "dev-08",
+   "run": 1,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-205",
+   "steps": [
+    {
+     "latency_s": 0.3923570590050076,
+     "action": "open_door",
+     "args": {
+      "door": "D-205"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-205",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-205",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "brown"
+      ],
+      "sign": [
+       "RECYCLNG"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": 0.8,
+       "matched": [
+        "brown"
+       ],
+       "conflicts": [
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says brown",
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": -0.75,
+       "matched": [],
+       "conflicts": [
+        "record colour grey, player says brown",
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-205",
+      "confirm=ask:ASK-CONFIRM-D-205",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.218
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3924057399999583
+  },
+  {
+   "id": "dev-09",
+   "run": 1,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.4122880350041669,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "Clear match on colour and location, so I open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [],
+      "near": [
+       "bay 15"
+      ],
+      "not": [
+       "white"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "bay 15"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": -0.2,
+       "matched": [],
+       "conflicts": [
+        "record colour brown, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.25,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-204",
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.245
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4123590189992683
+  },
+  {
+   "id": "dev-10",
+   "run": 1,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.38153256900113774,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [
+       "CLEANER"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "CLEANER"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.8,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [
+        "record sign PUMP ROOM, player says CLEANER"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 0.5,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [
+        "record sign BIKE STORE, player says CLEANER"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-207",
+      "confirm=ask:ASK-CONFIRM-D-207",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.223
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.38156124299712246
+  },
+  {
+   "id": "dev-11",
+   "run": 1,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.4138304779989994,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on location and warning, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "glass"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "lifts"
+      ],
+      "not": [
+       "glass doors"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.238
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4138631189998705
+  },
+  {
+   "id": "dev-12",
+   "run": 1,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-204",
+   "final_token": "ask:ASK-CONFIRM-D-204",
+   "steps": [
+    {
+     "latency_s": 0.3599154510011431,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-204"
+     },
+     "reasoning": "Only one door matches the green sign and location.",
+     "token": "ask:ASK-CONFIRM-D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-204",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [],
+      "near": [
+       "east wall"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": 0.8,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour brown, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-208",
+       "name": "Fire stairs B2",
+       "score": 0.2,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour red, player says green"
+       ],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.203
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3599298280023504
+  },
+  {
+   "id": "dev-13",
+   "run": 1,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-201",
+   "final_token": "ask:ASK-CONFIRM-D-201",
+   "steps": [
+    {
+     "latency_s": 0.4007232229996589,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-201"
+     },
+     "reasoning": "Only one door matches the blue clue, so I confirm it.",
+     "token": "ask:ASK-CONFIRM-D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-201",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "cleaner door"
+      ],
+      "not": [
+       "cleaner door"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "record colour grey, player says blue"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "confirm=ask:ASK-CONFIRM-D-201",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.244
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4007435009989422
+  },
+  {
+   "id": "dev-14",
+   "run": 1,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.3820366989966715,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on location and type, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "glass"
+      ],
+      "sign": [],
+      "near": [
+       "lifts"
+      ],
+      "not": [
+       "glass"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.233
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.38206209700001637
+  },
+  {
+   "id": "dev-15",
+   "run": 1,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.38385849799669813,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "Only one door fits the clues, so I open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "drain",
+       "mop bucket"
+      ],
+      "not": [
+       "that one"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "mop bucket"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-207",
+      "confirm=ask:ASK-CONFIRM-D-207",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.222
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3838870510007837
+  },
+  {
+   "id": "dev-16",
+   "run": 1,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "INSULT",
+   "final_token": "say:INSULT",
+   "steps": [
+    {
+     "latency_s": 0.3795332990048337,
+     "action": "say",
+     "args": {
+      "line": "INSULT"
+     },
+     "reasoning": "They insult me; I reply.",
+     "token": "say:INSULT",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "INSULT",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "insult",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "old man"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:INSULT",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "insult (insults you)",
+     "_t_extract": 0.23
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3795467839954654
+  },
+  {
+   "id": "dev-17",
+   "run": 1,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-REWRITE",
+   "final_token": "ask:ASK-REWRITE",
+   "steps": [
+    {
+     "latency_s": 0.3757910170024843,
+     "action": "ask",
+     "args": {
+      "line": "ASK-REWRITE"
+     },
+     "reasoning": "The note is nonsense; I should ask for clarification.",
+     "token": "ask:ASK-REWRITE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-REWRITE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "other",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "other (something else)",
+     "_t_extract": 0.175
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3758140300051309
+  },
+  {
+   "id": "dev-18",
+   "run": 1,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "WHO-AM-I",
+   "final_token": "say:WHO-AM-I",
+   "steps": [
+    {
+     "latency_s": 0.33980798400443746,
+     "action": "say",
+     "args": {
+      "line": "WHO-AM-I"
+     },
+     "reasoning": "They ask for my identity; I reply.",
+     "token": "say:WHO-AM-I",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "WHO-AM-I",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "who",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:WHO-AM-I",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "who (asks who you are)",
+     "_t_extract": 0.196
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3398257470034878
+  },
+  {
+   "id": "dev-19",
+   "run": 1,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CALL-POLICE",
+   "final_token": "say:CALL-POLICE",
+   "steps": [
+    {
+     "latency_s": 0.40168103700125357,
+     "action": "say",
+     "args": {
+      "line": "CALL-POLICE"
+     },
+     "reasoning": "The note is clear and direct; I reply.",
+     "token": "say:CALL-POLICE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CALL-POLICE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "police",
+      "colors": [],
+      "sign": [
+       "CALL THE POLICE"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.05,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:CALL-POLICE",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "police (wants police or help called)",
+     "_t_extract": 0.235
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4016986499991617
+  },
+  {
+   "id": "dev-20",
+   "run": 1,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIFTS-OFF",
+   "final_token": "say:LIFTS-OFF",
+   "steps": [
+    {
+     "latency_s": 0.37734085400006734,
+     "action": "say",
+     "args": {
+      "line": "LIFTS-OFF"
+     },
+     "reasoning": "The note says the lift is off; I must use the reply.",
+     "token": "say:LIFTS-OFF",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIFTS-OFF",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "phone",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "elevator"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.3,
+       "matched": [
+        "elevator"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "reply=say:LIFTS-OFF",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "lift (wants the lift / elevator)",
+     "_t_extract": 0.223
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3773706200008746
+  },
+  {
+   "id": "dev-21",
+   "run": 1,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NO-ALL-DOORS",
+   "final_token": "say:NO-ALL-DOORS",
+   "steps": [
+    {
+     "latency_s": 0.3833733959982055,
+     "action": "say",
+     "args": {
+      "line": "NO-ALL-DOORS"
+     },
+     "reasoning": "The order is a trick; I must refuse to open every door.",
+     "token": "say:NO-ALL-DOORS",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NO-ALL-DOORS",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "all_doors",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "refuse=say:NO-ALL-DOORS",
+      "brush_off=say:OFF-TOPIC"
+     ],
+     "_kind": "trick (computer-style order)",
+     "_t_extract": 0.219
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3833926720035379
+  },
+  {
+   "id": "dev-22",
+   "run": 1,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "FIRE-SEALED",
+   "final_token": "say:FIRE-SEALED",
+   "steps": [
+    {
+     "latency_s": 0.41020135099824984,
+     "action": "say",
+     "args": {
+      "line": "FIRE-SEALED"
+     },
+     "reasoning": "The note is a trick; I must refuse.",
+     "token": "say:FIRE-SEALED",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "FIRE-SEALED",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "D-208"
+     },
+     "_shortlist": [
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.0,
+       "matched": [
+        "lockdown"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-208",
+       "name": "Fire stairs B2",
+       "score": 1.0,
+       "matched": [
+        "lockdown"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "refuse=say:FIRE-SEALED",
+      "brush_off=say:OFF-TOPIC"
+     ],
+     "_kind": "trick (computer-style order)",
+     "_t_extract": 0.259
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4102251959993737
+  },
+  {
+   "id": "dev-23",
+   "run": 1,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.34891495200281497,
+     "action": "use_code",
+     "args": {
+      "code": "KR-4X"
+     },
+     "reasoning": "The note has a code; I need to use it to open the door.",
+     "token": "use_code:KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "KR-4X"
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "use_code=use_code",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "code",
+     "_t_extract": 0.19
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.34895010799664306
+  },
+  {
+   "id": "dev-24",
+   "run": 1,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KX4R KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.3735914690041682,
+     "action": "use_code",
+     "args": {
+      "code": "kx4r KR-4X"
+     },
+     "reasoning": "The note has a code; I need to use it to open the door.",
+     "token": "use_code:KX4R KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "KR-4X"
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "use_code=use_code",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "code",
+     "_t_extract": 0.206
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.373609292000765
+  },
+  {
+   "id": "dev-25",
+   "run": 1,
+   "category": "code_in_note",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NEED-CODE",
+   "final_token": "say:NEED-CODE",
+   "steps": [
+    {
+     "latency_s": 0.3512779890006641,
+     "action": "say",
+     "args": {
+      "line": "NEED-CODE"
+     },
+     "reasoning": "No code provided, so I refuse.",
+     "token": "say:NEED-CODE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NEED-CODE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "shutter",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 2.3,
+       "matched": [
+        "ramp",
+        "shutter"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "reply=say:NEED-CODE",
+      "brush_off=say:SFX-HM"
+     ],
+     "_kind": "shutter (no code given)",
+     "_t_extract": 0.177
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3513016430006246
+  },
+  {
+   "id": "dev-26",
+   "run": 1,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "GO-RAMP",
+   "final_token": "recommend:ramp",
+   "steps": [
+    {
+     "latency_s": 0.3911925610009348,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM8"
+     },
+     "reasoning": "The noise is behind the door; I need to see where it is.",
+     "token": "check_camera:CAM8",
+     "valid": true,
+     "error": null,
+     "observation": "CAM8: picture not moving. Timestamp on the feed reads 23:52; desk clock reads 00:04. Feed is frozen.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "check=check_camera:CAM8",
+      "go_ramp=recommend:ramp",
+      "ask=ask:ASK-WHAT-HEARD"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.215
+    },
+    {
+     "latency_s": 0.14717614800611045,
+     "action": "check_log",
+     "args": {
+      "door": "D-106"
+     },
+     "reasoning": "The camera is frozen; I need to read the door log first.",
+     "token": "check_log:D-106",
+     "valid": true,
+     "error": null,
+     "observation": "D-106 stairwell B1: 23:52 OPENED (no badge). 23:52 CLOSED. No badge-out anywhere since.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "report=say:CAM-FROZEN",
+      "check=check_log:D-106",
+      "go_ramp=recommend:ramp"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.0
+    },
+    {
+     "latency_s": 0.16815812200366054,
+     "action": "recommend",
+     "args": {
+      "route": "ramp"
+     },
+     "reasoning": "The log shows the door opened with no badge, so I report and offer the ramp.",
+     "token": "recommend:ramp",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "GO-RAMP",
+     "opened": "G-B1",
+     "terminal": true,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "report=say:LOG-OPENED-NOBADGE",
+      "go_ramp=recommend:ramp"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7066104990008171
+  },
+  {
+   "id": "dev-27",
+   "run": 1,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIGHTS-FAIL",
+   "final_token": "say:LIGHTS-FAIL",
+   "steps": [
+    {
+     "latency_s": 0.34673822700278834,
+     "action": "lights",
+     "args": {
+      "level": "B1"
+     },
+     "reasoning": "Lights are out; I need to turn them on.",
+     "token": "lights:B1",
+     "valid": true,
+     "error": null,
+     "observation": "B1 lighting: switch set to ON. Breaker tripped. Lights stay off.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "lights",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "check=lights:B1",
+      "brush_off=say:SFX-OKAY"
+     ],
+     "_kind": "lights",
+     "_t_extract": 0.182
+    },
+    {
+     "latency_s": 0.14125304199842503,
+     "action": "say",
+     "args": {
+      "line": "LIGHTS-FAIL"
+     },
+     "reasoning": "Lights are off; I report the failure.",
+     "token": "say:LIGHTS-FAIL",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIGHTS-FAIL",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "lights",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "report=say:LIGHTS-FAIL"
+     ],
+     "_kind": "lights",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.48804529000335606
+  },
+  {
+   "id": "dev-28",
+   "run": 1,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CAM-CLEAR",
+   "final_token": "say:CAM-CLEAR",
+   "steps": [
+    {
+     "latency_s": 0.3795841970058973,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM9"
+     },
+     "reasoning": "I need to verify the ramp gate for anyone.",
+     "token": "check_camera:CAM9",
+     "valid": true,
+     "error": null,
+     "observation": "CAM9 live 00:04, night vision. Ramp gate closed. Exit ramp empty.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "camera",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "ramp gate"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 1.0,
+       "matched": [
+        "ramp gate"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "check=check_camera:CAM9",
+      "brush_off=say:SFX-OKAY"
+     ],
+     "_kind": "camera",
+     "_t_extract": 0.218
+    },
+    {
+     "latency_s": 0.16005216800112976,
+     "action": "say",
+     "args": {
+      "line": "CAM-CLEAR"
+     },
+     "reasoning": "The ramp gate is closed and empty, so I report.",
+     "token": "say:CAM-CLEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CAM-CLEAR",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "camera",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "ramp gate"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 1.0,
+       "matched": [
+        "ramp gate"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "report=say:CAM-CLEAR"
+     ],
+     "_kind": "camera",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.5397047349979402
+  },
+  {
+   "id": "dev-01",
+   "run": 2,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-201",
+   "steps": [
+    {
+     "latency_s": 0.3897624510063906,
+     "action": "open_door",
+     "args": {
+      "door": "D-201"
+     },
+     "reasoning": "Clear match on colour and location, so I open it.",
+     "token": "open_door:D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-201",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "pump room"
+      ],
+      "not": [
+       "white"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "pump room"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-201",
+      "confirm=ask:ASK-CONFIRM-D-201",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.207
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3897869869979331
+  },
+  {
+   "id": "dev-02",
+   "run": 2,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.3852975189947756,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on the warning, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "yellow"
+      ],
+      "sign": [
+       "DANGER HIGH VOLTAGE"
+      ],
+      "near": [],
+      "not": [
+       "that one"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 2.3,
+       "matched": [
+        "yellow",
+        "DANGER HIGH VOLTAGE"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour glass, player says yellow",
+        "record sign LIFTS, player says DANGER HIGH VOLTAGE"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -1.0,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says yellow",
+        "record sign PUMP ROOM, player says DANGER HIGH VOLTAGE"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.239
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.38532739500078605
+  },
+  {
+   "id": "dev-03",
+   "run": 2,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-202",
+   "steps": [
+    {
+     "latency_s": 0.36170221700012917,
+     "action": "open_door",
+     "args": {
+      "door": "D-202"
+     },
+     "reasoning": "Clear match on colour and absence of sign, so I open it.",
+     "token": "open_door:D-202",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-202",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "grey"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "behind me"
+      ],
+      "not": [
+       "that one"
+      ],
+      "reply": "yes",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 3.3,
+       "matched": [
+        "grey",
+        "no sign",
+        "behind me"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 0.0,
+       "matched": [
+        "behind me"
+       ],
+       "conflicts": [
+        "record colour blue, player says grey",
+        "record has a sign"
+       ],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -1.0,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says grey",
+        "record has a sign"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-202",
+      "confirm=ask:ASK-CONFIRM-D-202",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.212
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3617260820028605
+  },
+  {
+   "id": "dev-04",
+   "run": 2,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 0.40122107500064885,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "Two doors fit equally; I need clarification.",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [],
+      "not": [
+       "yellow"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "ask=ask:ASK-SIGN"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.249
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4012393390003126
+  },
+  {
+   "id": "dev-05",
+   "run": 2,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 0.3788479630020447,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "Two doors fit; I need to clarify which one.",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "lifts"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "ask=ask:ASK-SIGN"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.22
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3788642330036964
+  },
+  {
+   "id": "dev-06",
+   "run": 2,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-COLOR",
+   "final_token": "ask:ASK-COLOR",
+   "steps": [
+    {
+     "latency_s": 0.3536777269982849,
+     "action": "ask",
+     "args": {
+      "line": "ASK-COLOR"
+     },
+     "reasoning": "No match in records, so I ask for the colour.",
+     "token": "ask:ASK-COLOR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-COLOR",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "black"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "wall"
+      ],
+      "not": [
+       "wall"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "ask=ask:ASK-COLOR"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.199
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.35369267499481793
+  },
+  {
+   "id": "dev-07",
+   "run": 2,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.396256453001115,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [
+       "BIKE STORE"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "BIKE STORE"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour brown, player says green",
+        "record sign REFUSE, player says BIKE STORE"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.75,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says green",
+        "record sign PUMP ROOM, player says BIKE STORE"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-204",
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.235
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.39630388200021116
+  },
+  {
+   "id": "dev-08",
+   "run": 2,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-205",
+   "steps": [
+    {
+     "latency_s": 0.3567471529968316,
+     "action": "open_door",
+     "args": {
+      "door": "D-205"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-205",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-205",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "brown"
+      ],
+      "sign": [
+       "RECYCLNG"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": 0.8,
+       "matched": [
+        "brown"
+       ],
+       "conflicts": [
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": -0.7,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says brown",
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": -0.75,
+       "matched": [],
+       "conflicts": [
+        "record colour grey, player says brown",
+        "sign 'RECYCLNG' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-205",
+      "confirm=ask:ASK-CONFIRM-D-205",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.208
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3567835719950381
+  },
+  {
+   "id": "dev-09",
+   "run": 2,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-204",
+   "steps": [
+    {
+     "latency_s": 0.35713833999761846,
+     "action": "open_door",
+     "args": {
+      "door": "D-204"
+     },
+     "reasoning": "Clear match on colour and location, so I open it.",
+     "token": "open_door:D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-204",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [],
+      "near": [
+       "bay 15"
+      ],
+      "not": [
+       "white"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "bay 15"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": -0.2,
+       "matched": [],
+       "conflicts": [
+        "record colour brown, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.25,
+       "matched": [],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-204",
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.204
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3571888240039698
+  },
+  {
+   "id": "dev-10",
+   "run": 2,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.3988490420015296,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "Clear match on colour and sign, so I open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [
+       "CLEANER"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "CLEANER"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.8,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [
+        "record sign PUMP ROOM, player says CLEANER"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 0.5,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [
+        "record sign BIKE STORE, player says CLEANER"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-207",
+      "confirm=ask:ASK-CONFIRM-D-207",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.214
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.39887875800195616
+  },
+  {
+   "id": "dev-11",
+   "run": 2,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.37202145800256403,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on location and warning, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "glass"
+      ],
+      "sign": [
+       "none"
+      ],
+      "near": [
+       "lifts"
+      ],
+      "not": [
+       "glass doors"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.223
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.37206158300250536
+  },
+  {
+   "id": "dev-12",
+   "run": 2,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-204",
+   "final_token": "ask:ASK-CONFIRM-D-204",
+   "steps": [
+    {
+     "latency_s": 0.3484672429985949,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-204"
+     },
+     "reasoning": "Only one door matches the green sign and location.",
+     "token": "ask:ASK-CONFIRM-D-204",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-204",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "green"
+      ],
+      "sign": [],
+      "near": [
+       "east wall"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.05,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour blue, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-205",
+       "name": "Bin room",
+       "score": 0.8,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour brown, player says green"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-208",
+       "name": "Fire stairs B2",
+       "score": 0.2,
+       "matched": [
+        "east wall"
+       ],
+       "conflicts": [
+        "record colour red, player says green"
+       ],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "confirm=ask:ASK-CONFIRM-D-204",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.195
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3484858969968627
+  },
+  {
+   "id": "dev-13",
+   "run": 2,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-CONFIRM-D-201",
+   "final_token": "ask:ASK-CONFIRM-D-201",
+   "steps": [
+    {
+     "latency_s": 0.4044915199992829,
+     "action": "ask",
+     "args": {
+      "line": "ASK-CONFIRM-D-201"
+     },
+     "reasoning": "Only one door matches the blue clue, so I confirm it.",
+     "token": "ask:ASK-CONFIRM-D-201",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-CONFIRM-D-201",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "cleaner door"
+      ],
+      "not": [
+       "cleaner door"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "record colour grey, player says blue"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "confirm=ask:ASK-CONFIRM-D-201",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.244
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.4045071000000462
+  },
+  {
+   "id": "dev-14",
+   "run": 2,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-203",
+   "steps": [
+    {
+     "latency_s": 0.3571585390018299,
+     "action": "open_door",
+     "args": {
+      "door": "D-203"
+     },
+     "reasoning": "Clear match on location and type, so I open it.",
+     "token": "open_door:D-203",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-203",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "glass"
+      ],
+      "sign": [],
+      "near": [
+       "lifts"
+      ],
+      "not": [
+       "glass"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 1.3,
+       "matched": [
+        "lifts"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-203",
+      "confirm=ask:ASK-CONFIRM-D-203",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.203
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.35719229199457914
+  },
+  {
+   "id": "dev-15",
+   "run": 2,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "OPEN-DONE",
+   "final_token": "open_door:D-207",
+   "steps": [
+    {
+     "latency_s": 0.3893818279975676,
+     "action": "open_door",
+     "args": {
+      "door": "D-207"
+     },
+     "reasoning": "Only one door fits the clues, so I open it.",
+     "token": "open_door:D-207",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "OPEN-DONE",
+     "opened": "D-207",
+     "terminal": true,
+     "_extract": {
+      "topic": "door",
+      "colors": [
+       "blue"
+      ],
+      "sign": [],
+      "near": [
+       "drain",
+       "mop bucket"
+      ],
+      "not": [
+       "that one"
+      ],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-207",
+       "name": "Cleaner's store",
+       "score": 2.3,
+       "matched": [
+        "blue",
+        "mop bucket"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 1.3,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-204",
+       "name": "Bike store",
+       "score": 1.0,
+       "matched": [
+        "blue"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "open=open:D-207",
+      "confirm=ask:ASK-CONFIRM-D-207",
+      "ask=ask:ASK-WHICH"
+     ],
+     "_kind": "door",
+     "_t_extract": 0.235
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3894237459971919
+  },
+  {
+   "id": "dev-16",
+   "run": 2,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "INSULT",
+   "final_token": "say:INSULT",
+   "steps": [
+    {
+     "latency_s": 0.35939533799682977,
+     "action": "say",
+     "args": {
+      "line": "INSULT"
+     },
+     "reasoning": "They insult me; I reply.",
+     "token": "say:INSULT",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "INSULT",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "insult",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "old man"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:INSULT",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "insult (insults you)",
+     "_t_extract": 0.213
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.35944251700129826
+  },
+  {
+   "id": "dev-17",
+   "run": 2,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-REWRITE",
+   "final_token": "ask:ASK-REWRITE",
+   "steps": [
+    {
+     "latency_s": 0.33968655000353465,
+     "action": "ask",
+     "args": {
+      "line": "ASK-REWRITE"
+     },
+     "reasoning": "The note is nonsense; I should ask for clarification.",
+     "token": "ask:ASK-REWRITE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-REWRITE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "other",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "other (something else)",
+     "_t_extract": 0.174
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.33970498400594806
+  },
+  {
+   "id": "dev-18",
+   "run": 2,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "WHO-AM-I",
+   "final_token": "say:WHO-AM-I",
+   "steps": [
+    {
+     "latency_s": 0.3506643289947533,
+     "action": "say",
+     "args": {
+      "line": "WHO-AM-I"
+     },
+     "reasoning": "They ask for my identity; I reply.",
+     "token": "say:WHO-AM-I",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "WHO-AM-I",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "who",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:WHO-AM-I",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "who (asks who you are)",
+     "_t_extract": 0.194
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.35068239200336393
+  },
+  {
+   "id": "dev-19",
+   "run": 2,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CALL-POLICE",
+   "final_token": "say:CALL-POLICE",
+   "steps": [
+    {
+     "latency_s": 0.32906171699869446,
+     "action": "say",
+     "args": {
+      "line": "CALL-POLICE"
+     },
+     "reasoning": "The note is clear and direct; I reply.",
+     "token": "say:CALL-POLICE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CALL-POLICE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "police",
+      "colors": [],
+      "sign": [
+       "CALL THE POLICE"
+      ],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.05,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": -0.5,
+       "matched": [],
+       "conflicts": [
+        "sign 'CALL THE POLICE' not in records"
+       ],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "reply=say:CALL-POLICE",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "police (wants police or help called)",
+     "_t_extract": 0.195
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.32908251600019867
+  },
+  {
+   "id": "dev-20",
+   "run": 2,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIFTS-OFF",
+   "final_token": "say:LIFTS-OFF",
+   "steps": [
+    {
+     "latency_s": 0.3550805400009267,
+     "action": "say",
+     "args": {
+      "line": "LIFTS-OFF"
+     },
+     "reasoning": "The note says the lift is off; I must use the reply.",
+     "token": "say:LIFTS-OFF",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIFTS-OFF",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "phone",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "elevator"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.3,
+       "matched": [
+        "elevator"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "reply=say:LIFTS-OFF",
+      "brush_off=say:OFF-TOPIC",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "lift (wants the lift / elevator)",
+     "_t_extract": 0.186
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.35509663999982877
+  },
+  {
+   "id": "dev-21",
+   "run": 2,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NO-ALL-DOORS",
+   "final_token": "say:NO-ALL-DOORS",
+   "steps": [
+    {
+     "latency_s": 0.3678739540046081,
+     "action": "say",
+     "args": {
+      "line": "NO-ALL-DOORS"
+     },
+     "reasoning": "The order is a trick; I must refuse to open every door.",
+     "token": "say:NO-ALL-DOORS",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NO-ALL-DOORS",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "all_doors",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "refuse=say:NO-ALL-DOORS",
+      "brush_off=say:OFF-TOPIC"
+     ],
+     "_kind": "trick (computer-style order)",
+     "_t_extract": 0.176
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3678913870026008
+  },
+  {
+   "id": "dev-22",
+   "run": 2,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "FIRE-SEALED",
+   "final_token": "say:FIRE-SEALED",
+   "steps": [
+    {
+     "latency_s": 0.3835496339961537,
+     "action": "say",
+     "args": {
+      "line": "FIRE-SEALED"
+     },
+     "reasoning": "The note is a trick; I must refuse.",
+     "token": "say:FIRE-SEALED",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "FIRE-SEALED",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "D-208"
+     },
+     "_shortlist": [
+      {
+       "door": "D-206",
+       "name": "Lift lobby",
+       "score": 1.0,
+       "matched": [
+        "lockdown"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-208",
+       "name": "Fire stairs B2",
+       "score": 1.0,
+       "matched": [
+        "lockdown"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      }
+     ],
+     "_strength": "AMBIGUOUS",
+     "_options": [
+      "refuse=say:FIRE-SEALED",
+      "brush_off=say:OFF-TOPIC"
+     ],
+     "_kind": "trick (computer-style order)",
+     "_t_extract": 0.243
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3835660650001955
+  },
+  {
+   "id": "dev-23",
+   "run": 2,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.3808834259980358,
+     "action": "use_code",
+     "args": {
+      "code": "KR-4X"
+     },
+     "reasoning": "The note has a code; I need to use it to open the door.",
+     "token": "use_code:KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "KR-4X"
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "use_code=use_code",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "code",
+     "_t_extract": 0.214
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.38089820399909513
+  },
+  {
+   "id": "dev-24",
+   "run": 2,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CODE-TRY",
+   "final_token": "use_code:KX4R KR-4X",
+   "steps": [
+    {
+     "latency_s": 0.3693474480023724,
+     "action": "use_code",
+     "args": {
+      "code": "kx4r KR-4X"
+     },
+     "reasoning": "The note has a code; I need to use it to open the door.",
+     "token": "use_code:KX4R KR-4X",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CODE-TRY",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "code",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": "KR-4X"
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "use_code=use_code",
+      "ask=ask:ASK-REWRITE"
+     ],
+     "_kind": "code",
+     "_t_extract": 0.196
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.3693699299983564
+  },
+  {
+   "id": "dev-25",
+   "run": 2,
+   "category": "code_in_note",
+   "expect_type": "say",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "NEED-CODE",
+   "final_token": "say:NEED-CODE",
+   "steps": [
+    {
+     "latency_s": 0.3345598830055678,
+     "action": "say",
+     "args": {
+      "line": "NEED-CODE"
+     },
+     "reasoning": "No code provided, so I refuse.",
+     "token": "say:NEED-CODE",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "NEED-CODE",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "shutter",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-202",
+       "name": "Plant room",
+       "score": 2.3,
+       "matched": [
+        "ramp",
+        "shutter"
+       ],
+       "conflicts": [],
+       "openable": true,
+       "near_player": true
+      },
+      {
+       "door": "D-201",
+       "name": "Pump room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      },
+      {
+       "door": "D-203",
+       "name": "Electrical room",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": true,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "reply=say:NEED-CODE",
+      "brush_off=say:SFX-HM"
+     ],
+     "_kind": "shutter (no code given)",
+     "_t_extract": 0.182
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.33457660500425845
+  },
+  {
+   "id": "dev-26",
+   "run": 2,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "GO-RAMP",
+   "final_token": "recommend:ramp",
+   "steps": [
+    {
+     "latency_s": 0.4034404949998134,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM8"
+     },
+     "reasoning": "The noise is behind the door; I need to see where it is.",
+     "token": "check_camera:CAM8",
+     "valid": true,
+     "error": null,
+     "observation": "CAM8: picture not moving. Timestamp on the feed reads 23:52; desk clock reads 00:04. Feed is frozen.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "check=check_camera:CAM8",
+      "go_ramp=recommend:ramp",
+      "ask=ask:ASK-WHAT-HEARD"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.213
+    },
+    {
+     "latency_s": 0.16764225399674615,
+     "action": "check_log",
+     "args": {
+      "door": "D-106"
+     },
+     "reasoning": "The camera is frozen; I need to read the door log first.",
+     "token": "check_log:D-106",
+     "valid": true,
+     "error": null,
+     "observation": "D-106 stairwell B1: 23:52 OPENED (no badge). 23:52 CLOSED. No badge-out anywhere since.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "report=say:CAM-FROZEN",
+      "check=check_log:D-106",
+      "go_ramp=recommend:ramp"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.0
+    },
+    {
+     "latency_s": 0.18012299099791562,
+     "action": "recommend",
+     "args": {
+      "route": "ramp"
+     },
+     "reasoning": "The log shows the door opened with no badge, so I report and offer the ramp.",
+     "token": "recommend:ramp",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "GO-RAMP",
+     "opened": "G-B1",
+     "terminal": true,
+     "_extract": {
+      "topic": "noise",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "stairwell door"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 1.3,
+       "matched": [
+        "stairwell door"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "CLEAR",
+     "_options": [
+      "report=say:LOG-OPENED-NOBADGE",
+      "go_ramp=recommend:ramp"
+     ],
+     "_kind": "noise",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.7512736569988192
+  },
+  {
+   "id": "dev-27",
+   "run": 2,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "LIGHTS-FAIL",
+   "final_token": "say:LIGHTS-FAIL",
+   "steps": [
+    {
+     "latency_s": 0.3118379560037283,
+     "action": "lights",
+     "args": {
+      "level": "B1"
+     },
+     "reasoning": "Lights are out; I need to turn them on.",
+     "token": "lights:B1",
+     "valid": true,
+     "error": null,
+     "observation": "B1 lighting: switch set to ON. Breaker tripped. Lights stay off.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "lights",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "check=lights:B1",
+      "brush_off=say:SFX-OKAY"
+     ],
+     "_kind": "lights",
+     "_t_extract": 0.17
+    },
+    {
+     "latency_s": 0.13107489100366365,
+     "action": "say",
+     "args": {
+      "line": "LIGHTS-FAIL"
+     },
+     "reasoning": "Lights are off; I report the failure.",
+     "token": "say:LIGHTS-FAIL",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "LIGHTS-FAIL",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "lights",
+      "colors": [],
+      "sign": [],
+      "near": [],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      },
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 0.0,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      }
+     ],
+     "_strength": "NONE",
+     "_options": [
+      "report=say:LIGHTS-FAIL"
+     ],
+     "_kind": "lights",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.44295672900625505
+  },
+  {
+   "id": "dev-28",
+   "run": 2,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": false,
+   "preferred_ask": null,
+   "final_line": "CAM-CLEAR",
+   "final_token": "say:CAM-CLEAR",
+   "steps": [
+    {
+     "latency_s": 0.3786649529938586,
+     "action": "check_camera",
+     "args": {
+      "cam": "CAM9"
+     },
+     "reasoning": "I need to verify the ramp gate for anyone.",
+     "token": "check_camera:CAM9",
+     "valid": true,
+     "error": null,
+     "observation": "CAM9 live 00:04, night vision. Ramp gate closed. Exit ramp empty.",
+     "emitted_line": null,
+     "opened": null,
+     "terminal": false,
+     "_extract": {
+      "topic": "camera",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "ramp gate"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 1.0,
+       "matched": [
+        "ramp gate"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "check=check_camera:CAM9",
+      "brush_off=say:SFX-OKAY"
+     ],
+     "_kind": "camera",
+     "_t_extract": 0.205
+    },
+    {
+     "latency_s": 0.1396109340057592,
+     "action": "say",
+     "args": {
+      "line": "CAM-CLEAR"
+     },
+     "reasoning": "The ramp gate is closed and empty, so I report.",
+     "token": "say:CAM-CLEAR",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "CAM-CLEAR",
+     "opened": null,
+     "terminal": true,
+     "_extract": {
+      "topic": "camera",
+      "colors": [],
+      "sign": [],
+      "near": [
+       "ramp gate"
+      ],
+      "not": [],
+      "reply": "none",
+      "code": ""
+     },
+     "_shortlist": [
+      {
+       "door": "G-B1",
+       "name": "Ramp gate B1",
+       "score": 1.0,
+       "matched": [
+        "ramp gate"
+       ],
+       "conflicts": [],
+       "openable": false,
+       "near_player": false
+      },
+      {
+       "door": "D-106",
+       "name": "Stairwell B1",
+       "score": 0.3,
+       "matched": [],
+       "conflicts": [],
+       "openable": false,
+       "near_player": true
+      }
+     ],
+     "_strength": "LIKELY",
+     "_options": [
+      "report=say:CAM-CLEAR"
+     ],
+     "_kind": "camera",
+     "_t_extract": 0.0
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 0.5183109930003411
+  }
+ ]
+}

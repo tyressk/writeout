@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>WRITE OUT · drawing check</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0d0f12; color: #d8dde3; font: 15px/1.4 system-ui, sans-serif; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px; padding: 18px; max-width: 1400px; margin: auto; }
+  h1 { font-size: 16px; font-weight: 600; margin: 0 0 4px; letter-spacing: .04em; }
+  .sub { color: #8a939d; font-size: 13px; margin: 0 0 12px; }
+  .cam { position: relative; background: #000; border-radius: 10px; overflow: hidden; aspect-ratio: 16/9; }
+  video { width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); display: block; }
+  .hold { position: absolute; left: 20%; top: 22%; width: 60%; height: 72%; border: 2px dashed #ffd36a99; border-radius: 6px; }
+  .count { position: absolute; inset: 0; display: grid; place-items: center; font-size: 120px; font-weight: 700; color: #ffd36a; text-shadow: 0 4px 30px #000; pointer-events: none; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  button { background: #1b2027; color: #d8dde3; border: 1px solid #2c333c; border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
+  button.on { border-color: #ffd36a; color: #ffd36a; background: #262418; }
+  button.go { background: #ffd36a; color: #15130b; border: 0; font-weight: 600; padding: 10px 18px; }
+  .sym { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 104px; }
+  .sym svg { width: 64px; height: 64px; background: #f4f1e8; border-radius: 6px; }
+  .sym small { color: #8a939d; font-size: 12px; }
+  aside { display: flex; flex-direction: column; gap: 12px; }
+  .card { background: #14181d; border: 1px solid #222930; border-radius: 10px; padding: 12px; }
+  .result { display: grid; grid-template-columns: 96px 1fr; gap: 10px; align-items: start; }
+  .result img { width: 96px; border-radius: 6px; }
+  .verdict { font-weight: 700; font-size: 18px; }
+  .ok { color: #7ddc8a; } .bad { color: #ff7a6b; }
+  .k { color: #8a939d; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  td, th { padding: 3px 4px; text-align: left; border-bottom: 1px solid #222930; }
+  #log .result { border-top: 1px solid #222930; padding-top: 8px; margin-top: 8px; }
+  #log { max-height: 46vh; overflow: auto; }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1>DRAWING CHECK</h1>
+    <p class="sub">Pick a room, pick what you drew, hold the paper inside the dashed box, press <b>Space</b> (3 s countdown).
+      The frame is read in memory and thrown away; only text results are logged.</p>
+    <div class="cam"><video id="v" autoplay playsinline muted></video><div class="hold"></div><div class="count" id="count"></div></div>
+    <div class="row" id="rooms"></div>
+    <div class="row" id="syms"></div>
+    <div class="row"><button class="go" id="go">Check (Space)</button><span class="k" id="status"></span></div>
+  </section>
+  <aside>
+    <div class="card"><b>Score</b><table id="score"></table></div>
+    <div class="card"><b>Last reads</b><div id="log"><p class="k">Nothing yet.</p></div></div>
+  </aside>
+</main>
+<script>
+const S = 'fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"';
+const ICON = {
+  triangle: `<circle cx="32" cy="32" r="22" ${S}/><path d="M32 20 L44 40 L20 40 Z" fill="#111"/>`,
+  wrench: `<path d="M18 48 L38 28" ${S} stroke-width="7"/><path d="M36 18 a10 10 0 1 0 10 10 l-6 2 l-4 -4 l2 -6 z" ${S}/>`,
+  hand: `<rect x="10" y="10" width="44" height="44" ${S}/><circle cx="32" cy="34" r="4" fill="#111"/><path d="M32 24v-6 M24 28l-4-4 M40 28l4-4 M38 40 l8 10" ${S}/>`,
+  door: `<rect x="14" y="10" width="22" height="44" ${S}/><circle cx="31" cy="33" r="2" fill="#111"/><path d="M40 32 h16 M50 26 l6 6 l-6 6" ${S}/>`,
+  wheelchair: `<circle cx="30" cy="12" r="4" fill="#111"/><path d="M30 18 v16 h12 l4 12 M30 24 h10" ${S}/><circle cx="28" cy="42" r="12" ${S}/>`,
+  valve: `<path d="M12 18 L32 32 L12 46 Z M52 18 L32 32 L52 46 Z" ${S}/>`,
+  valve_shut: `<path d="M12 18 L32 32 L12 46 Z M52 18 L32 32 L52 46 Z" fill="#111" stroke="#111" stroke-width="4" stroke-linejoin="round"/>`,
+  apart: `<path d="M32 12 v40 M24 22 L14 32 L24 42 M40 22 L50 32 L40 42" ${S}/>`,
+  bell: `<path d="M20 42 c0-14 2-24 12-24 s12 10 12 24 z M16 42 h32" ${S}/><circle cx="32" cy="48" r="3" fill="#111"/>`,
+  head: `<path d="M30 52 v-8 c-10 0-14-8-14-18 c0-10 8-14 14-14 c8 0 12 6 12 12 l4 8 h-4 v6 c0 4-3 6-6 6" ${S}/><path d="M50 22 c4 4 4 12 0 16 M56 18 c6 6 6 18 0 24" ${S} stroke-width="3"/>`,
+  none: `<path d="M14 40 c8-20 14 10 22-6 s12 10 16-4" ${S}/>`,
+};
+const ROOMS = {
+  lobby: [['triangle', 'Lift door unlock'], ['wrench', 'Spanner']],
+  stair: [['door', 'Door release (green)'], ['hand', 'Fire alarm (red)'], ['wheelchair', 'Refuge']],
+  plant: [['valve', 'Valve open'], ['valve_shut', 'Valve shut']],
+  car: [['apart', 'Door open'], ['bell', 'Alarm bell'], ['head', 'Voice link']],
+};
+const OTHER = ['none', 'Other doodle (should say none)'];
+let room = 'lobby', expect = 'triangle', busy = false;
+const tally = {};
+const $ = (id) => document.getElementById(id);
+
+function btn(label, on, click, html = '') {
+  const b = document.createElement('button');
+  b.className = on ? 'on' : '';
+  b.innerHTML = html || label;
+  b.onclick = click;
+  return b;
+}
+function render() {
+  $('rooms').replaceChildren(...Object.keys(ROOMS).map((r) => btn(r, r === room, () => { room = r; expect = ROOMS[r][0][0]; render(); })));
+  $('syms').replaceChildren(...[...ROOMS[room], OTHER].map(([k, label]) => {
+    const b = btn(label, k === expect, () => { expect = k; render(); },
+      `<span class="sym"><svg viewBox="0 0 64 64">${ICON[k]}</svg><small>${label}</small></span>`);
+    return b;
+  }));
+  const rows = Object.entries(tally).map(([k, t]) => `<tr><td>${k}</td><td>${t.r}/${t.n}</td><td class="k">${t.wrong.slice(-3).join(', ')}</td></tr>`);
+  $('score').innerHTML = '<tr><th>drawn</th><th>right</th><th>wrong answers</th></tr>' + (rows.join('') || '<tr><td colspan=3 class="k">none yet</td></tr>');
+}
+
+async function start() {
+  try {
+    const s = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false });
+    $('v').srcObject = s;
+  } catch (e) { $('status').textContent = 'Webcam failed: ' + e.message; }
+}
+function grab() {
+  const v = $('v'), k = Math.min(1, 1280 / Math.max(v.videoWidth, v.videoHeight));
+  const c = document.createElement('canvas');
+  c.width = Math.round(v.videoWidth * k); c.height = Math.round(v.videoHeight * k);
+  c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.88);
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function go() {
+  if (busy) return;
+  busy = true;
+  for (const n of [3, 2, 1]) { $('count').textContent = n; await sleep(1000); }
+  $('count').textContent = '';
+  const image = grab();
+  const want = expect === 'valve_shut' ? 'valve' : expect;
+  $('status').textContent = 'Reading…';
+  let r;
+  try {
+    r = await (await fetch('/api/drawcheck', { method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ image, room, expect: want }) })).json();
+  } catch (e) { r = { error: String(e) }; }
+  busy = false;
+  if (r.error) { $('status').textContent = 'Error: ' + r.error; return; }
+  // valve: also score open vs shut
+  let right = r.final === want;
+  if (right && want === 'valve') right = (r.shade === 'filled') === (expect === 'valve_shut');
+  const said = r.final === 'valve' ? `valve (${r.shade === 'filled' ? 'shut' : 'open'})` : r.final;
+  const t = (tally[expect] ||= { n: 0, r: 0, wrong: [] });
+  t.n++; if (right) t.r++; else t.wrong.push(said);
+  $('status').textContent = `${r.total_ms} ms`;
+  const el = document.createElement('div');
+  el.className = 'result';
+  el.innerHTML = `<img src="${r.thumb}" alt="">
+    <div><div class="verdict ${right ? 'ok' : 'bad'}">${right ? 'Right' : 'Wrong'}: ${said}</div>
+    <div><span class="k">drawn</span> ${expect} · <span class="k">pick</span> ${r.pick} → <span class="k">check</span> ${r.verify ?? '–'}</div>
+    <div><span class="k">1B says</span> “${r.desc ?? ''}”</div>
+    <div><span class="k">OCR says</span> “${r.ocr ?? ''}”</div>
+    <div class="k">${r.pick_ms + (r.verify_ms || 0) + (r.shade_ms || 0)} ms pick+check · crop ${r.method}</div></div>`;
+  const log = $('log');
+  if (log.querySelector('p')) log.innerHTML = '';
+  log.prepend(el);
+  render();
+}
+$('go').onclick = go;
+addEventListener('keydown', (e) => { if (e.code === 'Space') { e.preventDefault(); go(); } });
+render();
+start();
+</script>
+</body>
+</html>

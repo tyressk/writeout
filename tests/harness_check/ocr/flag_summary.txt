@@ -1,0 +1,19 @@
+== all 96 samples
+base(before)   d08 n=48 CER=0.485 wall_med=  250 prompt_med=  122 pred_med=  25 pred_mean= 33.5 pred_n= 6.0 ms/tok=5.56
+base(before)   raw n=48 CER=0.100 wall_med=  447 prompt_med=  309 pred_med=  30 pred_mean= 38.6 pred_n= 8.0 ms/tok=4.80
+official flags d08 n=48 CER=0.485 wall_med=  287 prompt_med=  163 pred_med=  29 pred_mean= 36.0 pred_n= 6.0 ms/tok=5.98
+official flags raw n=48 CER=0.100 wall_med=  506 prompt_med=  353 pred_med=  36 pred_mean= 46.2 pred_n= 8.0 ms/tok=5.75
+base(after)    d08 n=48 CER=0.485 wall_med=  347 prompt_med=  205 pred_med=  35 pred_mean= 44.1 pred_n= 6.0 ms/tok=7.32
+base(after)    raw n=48 CER=0.100 wall_med=  652 prompt_med=  481 pred_med=  53 pred_mean= 69.2 pred_n= 8.0 ms/tok=8.60
+== the 66 samples DSpark finished (same samples for all configs)
+base(before)   d08 n=33 CER=0.652 wall_med=  249 prompt_med=  121 pred_med=  19 pred_mean= 26.9 pred_n= 4.8 ms/tok=5.54
+base(before)   raw n=33 CER=0.107 wall_med=  460 prompt_med=  305 pred_med=  28 pred_mean= 35.2 pred_n= 7.8 ms/tok=4.54
+official flags d08 n=33 CER=0.652 wall_med=  287 prompt_med=  165 pred_med=  25 pred_mean= 29.9 pred_n= 4.8 ms/tok=6.17
+official flags raw n=33 CER=0.107 wall_med=  531 prompt_med=  353 pred_med=  32 pred_mean= 43.1 pred_n= 7.8 ms/tok=5.55
+dspark         d08 n=33 CER=0.652 wall_med=  332 prompt_med=  174 pred_med=  51 pred_mean= 57.1 pred_n= 4.8 ms/tok=11.77
+dspark         raw n=33 CER=0.107 wall_med=  603 prompt_med=  410 pred_med=  56 pred_mean= 63.8 pred_n= 7.8 ms/tok=8.23
+base(after)    d08 n=33 CER=0.652 wall_med=  345 prompt_med=  208 pred_med=  24 pred_mean= 34.7 pred_n= 4.8 ms/tok=7.15
+base(after)    raw n=33 CER=0.107 wall_med=  669 prompt_med=  480 pred_med=  51 pred_mean= 70.1 pred_n= 7.8 ms/tok=9.03
+identical outputs vs base: official 96/96
+identical outputs vs base: dspark 66/66
+identical outputs vs base: base2 96/96

@@ -1,0 +1,6341 @@
+{
+ "summary": [
+  {
+   "variant": "base",
+   "cond": "lo",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.439,
+   "p90_s": 0.568,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 321.0,
+   "errors": {}
+  },
+  {
+   "variant": "base,nl",
+   "cond": "lo",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.429,
+   "p90_s": 0.555,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 322.0,
+   "errors": {}
+  },
+  {
+   "variant": "rep",
+   "cond": "lo",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.456,
+   "p90_s": 0.582,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 321.0,
+   "errors": {}
+  },
+  {
+   "variant": "rep,nl",
+   "cond": "lo",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.455,
+   "p90_s": 0.671,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 322.0,
+   "errors": {}
+  },
+  {
+   "variant": "think",
+   "cond": "lo",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 1.112,
+   "p90_s": 1.374,
+   "median_completion_tokens": 92.5,
+   "prompt_tokens": 319.0,
+   "errors": {}
+  },
+  {
+   "variant": "base",
+   "cond": "hi",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.752,
+   "p90_s": 0.897,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 580.0,
+   "errors": {}
+  },
+  {
+   "variant": "base,nl",
+   "cond": "hi",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.581,
+   "p90_s": 0.736,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 581.0,
+   "errors": {}
+  },
+  {
+   "variant": "rep",
+   "cond": "hi",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.445,
+   "p90_s": 0.51,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 580.0,
+   "errors": {}
+  },
+  {
+   "variant": "rep,nl",
+   "cond": "hi",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 0.468,
+   "p90_s": 0.62,
+   "median_completion_tokens": 8.0,
+   "prompt_tokens": 581.0,
+   "errors": {}
+  },
+  {
+   "variant": "think",
+   "cond": "hi",
+   "n": 62,
+   "acc": 1.0,
+   "median_s": 1.066,
+   "p90_s": 1.272,
+   "median_completion_tokens": 96.0,
+   "prompt_tokens": 578.0,
+   "errors": {}
+  }
+ ],
+ "rows": {
+  "base|lo": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.497,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.397,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.661,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.546,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.371,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.555,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.479,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.423,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.408,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.448,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.429,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.56,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.353,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.54,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.371,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.505,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.361,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.631,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.611,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.403,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.398,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.366,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.477,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.409,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.374,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.33,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.402,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.386,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.334,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.564,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.359,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.489,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.476,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.573,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.387,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.446,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.453,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.571,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.57,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.47,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.376,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.527,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.543,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.535,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.391,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.483,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.374,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.568,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.343,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.306,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.468,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.385,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.432,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.494,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.53,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.387,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.615,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.376,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.551,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.33,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.397,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.306,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "base,nl|lo": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.327,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.354,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.562,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.462,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.383,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.392,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.433,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.409,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.458,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.438,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.414,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.427,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.347,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.596,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.445,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.54,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.411,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.374,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.475,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.559,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.522,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.424,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.478,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.355,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.487,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.431,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.449,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.426,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.455,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.466,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.567,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.36,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.555,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.464,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.338,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.403,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.473,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.449,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.555,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.379,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.504,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.601,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.351,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.415,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.492,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.561,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.492,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.402,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.383,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.321,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.318,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.492,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.289,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.302,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.309,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.529,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.466,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.4,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.343,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.234,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.347,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.274,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "rep|lo": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.565,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.592,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.559,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.398,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.439,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.403,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.464,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.421,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.367,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.525,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.532,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.661,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.587,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.534,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.418,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.448,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.561,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.594,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.365,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.483,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.37,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.496,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.381,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.451,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.495,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.721,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.344,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.488,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.373,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.359,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.366,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.447,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.459,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.515,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.451,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.421,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.453,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.612,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.47,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.45,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.567,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.593,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.504,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.395,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.582,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.463,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.475,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.385,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.516,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.561,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.493,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.543,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.407,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.362,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.337,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.45,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.398,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.458,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.323,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.27,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.449,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.296,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "rep,nl|lo": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.375,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.389,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.738,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.459,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.349,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.475,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.334,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.407,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.443,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.424,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.378,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.461,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.489,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.74,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.412,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.399,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.432,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.649,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.543,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.484,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.453,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.506,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.483,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.661,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.741,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.457,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.338,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.671,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.375,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.369,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.475,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.685,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.412,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.488,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.683,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.5,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.406,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.51,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.378,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.38,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.512,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.626,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.456,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.416,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.474,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.492,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.44,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.419,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.421,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.539,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.503,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.555,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.686,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.676,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.415,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.374,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.386,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.369,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.426,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.283,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.392,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.377,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "think|lo": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.104,
+    "prompt_tokens": 319,
+    "completion_tokens": 82,
+    "think": "So, let me analyze the image. The person is holding a notebook with a note. The note says something, and they\u2019re holding it up toward the camera. So the person is holding a note (sheet of paper) up. Let me check the categories. The note is a sheet of paper held up. So the answer should relate to the"
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.078,
+    "prompt_tokens": 319,
+    "completion_tokens": 98,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"Take the right left path\". So the person is holding a notebook (a sheet of paper) up toward the camera. Wait, the categories: note is a sheet of paper, card or notebook. The action is holding something "
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.077,
+    "prompt_tokens": 311,
+    "completion_tokens": 99,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"Take the right left path.\" So the person is holding a note (sheet of paper) up toward the camera. Let me check the categories. The note is a sheet of paper, so the person is holding something (the noteb"
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.077,
+    "prompt_tokens": 319,
+    "completion_tokens": 86,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"take the right left path\". So the person is holding a notebook (sheet of paper) up toward the camera. Wait, the categories: note is a sheet of paper. So the person is holding a note with writing, so the"
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.888,
+    "prompt_tokens": 319,
+    "completion_tokens": 66,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, and the paper is up toward the camera. So the action is holding something (notebook) up. The note is a sheet of paper, so the person is holding a note.\n"
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.35,
+    "prompt_tokens": 319,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person is holding a notebook with a note. The note has writing, so they are holding something up toward the camera. Wait, the person is holding a spiral-bound notebook with text. So the answer is about the note. The categories say note: a sheet of paper, card or not"
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.018,
+    "prompt_tokens": 319,
+    "completion_tokens": 63,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note is up toward the camera. So the person is holding a note. The category for note is a sheet of paper, so the answer is about the note.\n"
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.906,
+    "prompt_tokens": 311,
+    "completion_tokens": 82,
+    "think": "So, let me analyze the image. The person is holding a spiral-bound notebook with writing on it. The note is up toward the camera. So the person is holding the notebook, which is a note with writing. The categories say note: a sheet of paper, card or notebook with writing is held up. So the answer sh"
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.701,
+    "prompt_tokens": 319,
+    "completion_tokens": 56,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so they\u2019re holding something up toward the camera. The note is in front of them. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.057,
+    "prompt_tokens": 319,
+    "completion_tokens": 78,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so they\u2019re holding something up toward the camera. The note is a sheet of paper, so the category for note is a sheet of paper, card or notebook. The person is holding the notebook, so the answer should be about the no"
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.177,
+    "prompt_tokens": 319,
+    "completion_tokens": 94,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so the paper (notebook) is held up toward the camera. The categories say note: a sheet of paper, card or notebook with writing is held up. So the person is holding the notebook with writing, so the answer is note: a s"
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.319,
+    "prompt_tokens": 319,
+    "completion_tokens": 77,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The notebook is up toward the camera. So the person is holding a note (notebook with paper) up. Let me check the categories. The note is a sheet of paper on a notebook. So the answer is about the note.\n"
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.157,
+    "prompt_tokens": 311,
+    "completion_tokens": 76,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"Give him the money.\" So the person is holding the notebook up toward the camera. The categories for note are a sheet of paper, notebook with writing. So the person is holding a notebook (note) up.\n"
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.025,
+    "prompt_tokens": 319,
+    "completion_tokens": 77,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so the paper (notebook) is up toward the camera. The categories say note: a sheet of paper, card or notebook with writing is held up. So the person is holding the notebook with writing, so the answer is note.\n"
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.888,
+    "prompt_tokens": 319,
+    "completion_tokens": 85,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so they\u2019re holding a note up toward the camera. Wait, the categories say note: a sheet of paper, card or notebook with writing is held up. So the person is holding the notebook, which is a note with writing. So the an"
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.953,
+    "prompt_tokens": 319,
+    "completion_tokens": 70,
+    "think": "So, let me analyze the image. The person is holding a notebook with \"go back\" written on it. They are holding it up toward the camera. So the action is holding something (the note) up. The note is a sheet of paper, so the person is holding a note.\n"
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.114,
+    "prompt_tokens": 319,
+    "completion_tokens": 76,
+    "think": "So, let me analyze the image. The person is holding a piece of paper with \"go back\" written on it. The paper is up toward the camera. So the person is holding something (the note) up. The category for note is a sheet of paper held up. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.131,
+    "prompt_tokens": 311,
+    "completion_tokens": 66,
+    "think": "So, let me analyze the image. The person is holding a piece of paper with \"go back\" written on it. So they are holding something up toward the camera. The object is a note or paper. So the category for note is a sheet of paper held up.\n"
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.01,
+    "prompt_tokens": 319,
+    "completion_tokens": 71,
+    "think": "So, let me analyze the image. The person is holding a note with \"go back\" written on it. They are holding the note up toward the camera. So the action is holding something (the note) up. The note is a sheet of paper, so the person is holding a note.\n"
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.831,
+    "prompt_tokens": 319,
+    "completion_tokens": 66,
+    "think": "So, let me analyze the image. The person is holding a note with \"go back\" written on it. They are holding something up toward the camera. So the action is holding a note. The note is a sheet of paper, so the person is holding a note.\n"
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.211,
+    "prompt_tokens": 319,
+    "completion_tokens": 111,
+    "think": "So, let me analyze the image. The person is giving a thumbs-up gesture. So they are holding something up, specifically a hand making a sign. The gesture is a thumb up, so it's a hand sign. Wait, the question is if the person is holding something up toward the camera. The hand is making a thumbs-up, "
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.813,
+    "prompt_tokens": 319,
+    "completion_tokens": 89,
+    "think": "So, let me analyze the image. The person is giving a thumbs-up gesture. So, is they holding something up? Wait, the hand is making a sign\u2014thumb up. The gesture is a hand sign. Let me check the categories. The gesture part is a hand makes a sign at the camera (thumb up). So the person is holding a ha"
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.001,
+    "prompt_tokens": 319,
+    "completion_tokens": 102,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, which is a gesture. So they are holding something (their hand) up toward the camera, making a sign. Wait, the question is if the person is holding something up. The hand is making a thumbs up, so it's a gesture. Let me check the categor"
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.926,
+    "prompt_tokens": 319,
+    "completion_tokens": 97,
+    "think": "So, let me analyze the image. The person is giving a thumbs-up gesture. So they are holding something (their hand) up toward the camera, making a sign. Wait, the gesture is a thumb up. So the person is holding a hand up for the sign. Let me check the categories. The gesture is a hand making a sign a"
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.202,
+    "prompt_tokens": 319,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, which is a gesture. So they are holding something (the thumb) up. Wait, the question is if the person is holding something up toward the camera. The thumb is up, so it's a gesture. Let me check the categories. The gesture is thumb up, s"
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.321,
+    "prompt_tokens": 319,
+    "completion_tokens": 105,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, so they\u2019re holding something up with their hand making a gesture. Wait, the question is if the person is holding something up toward the camera. The hand is giving a thumbs up, so it\u2019s a gesture. Let me check the categories. The gesture"
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.26,
+    "prompt_tokens": 319,
+    "completion_tokens": 113,
+    "think": "So, let me analyze the image. The person is holding a fist or a gesture with their hand, and it's towards the camera. Wait, the question is if they're holding something up. The hand is making a sign, so it's a gesture. Let me check the categories. The gesture part\u2014thumb down or up? Wait, the hand is"
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.28,
+    "prompt_tokens": 319,
+    "completion_tokens": 101,
+    "think": "So, let me analyze the image. The person is holding a finger up toward the camera. Wait, the gesture is a hand making a sign. The hand is a fist or finger position, so it's a gesture. Let me check the categories. The first option is about a paper, but here it's a hand sign. So the person is holding "
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.255,
+    "prompt_tokens": 319,
+    "completion_tokens": 117,
+    "think": "So, let me analyze the image. The person is holding a finger up toward the camera. Wait, the gesture is a hand making a sign\u2014specifically, a fist or thumb position. The question is if they\u2019re holding something up. The hand is making a sign, so it\u2019s a gesture. Let me check the categories. The first o"
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.416,
+    "prompt_tokens": 319,
+    "completion_tokens": 131,
+    "think": "So, let me analyze the image. The person is holding a fist or a hand up toward the camera. Wait, the gesture is a hand making a sign\u2014specifically, the hand is in a fist or pointing. Wait, the question is if they\u2019re holding something up. The hand is making a sign, so the gesture is a hand sign. Let m"
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.183,
+    "prompt_tokens": 319,
+    "completion_tokens": 151,
+    "think": "So, let me analyze the image. The person is holding a fist or a gesture with their hand, and it's towards the camera. Wait, the hand is making a sign\u2014specifically, the thumb is down. So the gesture is a hand sign. The question is if they are holding something up. Wait, the hand is making a sign, so "
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.304,
+    "prompt_tokens": 319,
+    "completion_tokens": 123,
+    "think": "So, let me analyze the image. The person is holding a pink object, maybe a finger, up toward the camera. Wait, the gesture is a hand making a sign. The person is holding something, so it's a gesture. Let me check the categories. The options are about hand signs. The person is holding a finger up, so"
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.477,
+    "prompt_tokens": 319,
+    "completion_tokens": 154,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically showing three fingers (a peace sign or similar). The question is if they are holding something up. Wait, the hand is making a sign, so it's a gesture. The category for gesture is a hand makes a sign. So the pe"
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.02,
+    "prompt_tokens": 319,
+    "completion_tokens": 117,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, showing three fingers (a peace sign or similar). So they are holding up a hand with a sign. The question is if they are holding something up toward the camera. Wait, the hand is making a sign, so the gesture is a hand sign"
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.281,
+    "prompt_tokens": 319,
+    "completion_tokens": 109,
+    "think": "So, let me analyze the image. The person is making a gesture with three fingers up, which is a sign. So they are holding up a hand to make a sign. The question is if they are holding something up toward the camera. Wait, the gesture is a hand sign. So the person is using their hand to make a sign, s"
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.024,
+    "prompt_tokens": 319,
+    "completion_tokens": 124,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, showing three fingers (a peace sign or similar). So they are holding up a hand with a sign. The question is if they are holding something up toward the camera. Wait, the hand is making a sign, so the gesture is a hand sign"
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.403,
+    "prompt_tokens": 319,
+    "completion_tokens": 121,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically showing three fingers (a peace sign or similar). So they are holding up their hand to make a sign. The question is if they are holding something up toward the camera. Wait, the hand is making a sign, so the ge"
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.001,
+    "prompt_tokens": 319,
+    "completion_tokens": 103,
+    "think": "So, let me analyze the image. The person is making a gesture with three fingers up, so it's a hand sign. The question is if they are holding something up. Wait, the hand is making a sign, so the gesture is a hand sign. Let me check the categories. The second category is gesture: hand makes a sign at"
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.226,
+    "prompt_tokens": 319,
+    "completion_tokens": 112,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, so they\u2019re making a gesture. Wait, the question is if they\u2019re holding something up. Wait, the hands are the main element. The person is showing their hands, so the gesture is with hands. Let me check the categories."
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.121,
+    "prompt_tokens": 319,
+    "completion_tokens": 114,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, like a gesture. Wait, the question is if they are holding something up. But looking at the hands\u2014do they have anything? The hands are open, fingers extended, so it's a gesture, not holding an object. Wait, the categ"
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.337,
+    "prompt_tokens": 319,
+    "completion_tokens": 104,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, which is a gesture. Wait, the question is if they are holding something up. Wait, the hands are making a sign\u2014raised fingers. So the person is using their hands to make a gesture, not holding something. Let me check"
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.374,
+    "prompt_tokens": 319,
+    "completion_tokens": 114,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, like a gesture. Wait, are they holding something? The hands are up, probably not holding an object. The gesture is with hands, so it's a hand sign. Let me check the categories. The options are about holding somethin"
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.609,
+    "prompt_tokens": 319,
+    "completion_tokens": 116,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, which is a gesture. The question is if they are holding something up. Wait, the hands are raised, so it's a hand sign. Let me check the categories. The gesture is a hand making a sign at the camera. So the person is"
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.18,
+    "prompt_tokens": 319,
+    "completion_tokens": 99,
+    "think": "So, let me analyze the image. The person has their hands raised with open palms, maybe making a gesture. Wait, the question is if they are holding something up. Looking at the hands\u2014do they have anything? The hands are open, not holding an object. So the gesture is the hands, not holding something. "
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.06,
+    "prompt_tokens": 319,
+    "completion_tokens": 84,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything; they\u2019re just sitting in front. So, there\u2019s no paper or hand sign. The person is just a face in the room, so the a"
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.11,
+    "prompt_tokens": 319,
+    "completion_tokens": 89,
+    "think": "So, let me analyze the image. The person is facing the camera, but are they holding something? Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The image shows the person with a wall behind, so no paper or hand sign. The question is about if they\u2019re holding something. Since "
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.868,
+    "prompt_tokens": 319,
+    "completion_tokens": 80,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything; they\u2019re just sitting in front. So, there\u2019s no paper or hand sign. The person is just there, so the answer is noth"
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.182,
+    "prompt_tokens": 319,
+    "completion_tokens": 103,
+    "think": "So, let me analyze the image. The person is facing the camera, but I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has a wall with devices, but the person\u2019s posture\u2014do they have anything up? Wait, the question is "
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.02,
+    "prompt_tokens": 319,
+    "completion_tokens": 80,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything; they\u2019re just sitting in front. So, there\u2019s no paper or hand sign. The person is just there, so the answer is noth"
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.285,
+    "prompt_tokens": 319,
+    "completion_tokens": 83,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything; they\u2019re just sitting or standing. So, there\u2019s no paper or hand sign. The person\u2019s posture is just a face, so noth"
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.051,
+    "prompt_tokens": 319,
+    "completion_tokens": 80,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything; they\u2019re just sitting in front. So, there\u2019s no paper or hand sign. The person is just there, so the answer is noth"
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.364,
+    "prompt_tokens": 319,
+    "completion_tokens": 99,
+    "think": "So, let me analyze the image. The person is facing the camera, but I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has a wall with devices, but the person\u2019s posture\u2014do they have something up? Wait, the question is"
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.089,
+    "prompt_tokens": 319,
+    "completion_tokens": 92,
+    "think": "So, let me analyze the image. The person\u2019s hair is visible, but there\u2019s no indication of holding something up. The scene is a webcam, so the person\u2019s posture\u2014wait, is there a hand? Wait, the image shows a person\u2019s hair, not holding anything. So the person isn\u2019t holding something; it\u2019s just a face in"
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.39,
+    "prompt_tokens": 319,
+    "completion_tokens": 98,
+    "think": "So, let me analyze the image. The person is in the foreground, but I need to check if they\u2019re holding something. The image shows a person with hair, but there\u2019s no paper or hand sign. Wait, the question is about if the person is holding something up. Since there\u2019s no visible paper or hand making a g"
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.079,
+    "prompt_tokens": 319,
+    "completion_tokens": 66,
+    "think": "So, let me analyze the image. The person is visible, but there\u2019s no indication they\u2019re holding something up. The image shows a person\u2019s hair, but no paper or hand sign. So the person isn\u2019t holding something; it\u2019s just a face in a room.\n"
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.024,
+    "prompt_tokens": 319,
+    "completion_tokens": 86,
+    "think": "So, let me analyze the image. The person\u2019s hair is up, and there\u2019s no visible paper or hand making a sign. The scene is a webcam with a wall, so the person isn\u2019t holding anything up. Wait, the question is if they\u2019re holding something. The image shows a person\u2019s head, no paper or hand. So the answer "
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.03,
+    "prompt_tokens": 319,
+    "completion_tokens": 73,
+    "think": "So, let me analyze the image. The webcam shows a wall with a vent and a switch. There\u2019s no person visible holding anything. The scene is just the room\u2019s fixtures. So, no one is holding something up. The categories: since there\u2019s no paper or hand sign, it\u2019s \u201cnothing\u201d.\n"
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.999,
+    "prompt_tokens": 319,
+    "completion_tokens": 76,
+    "think": "So, let me analyze the image. The webcam shows a room with wall fixtures, maybe a vent or light. There\u2019s no person visible holding anything. The scene is just the wall with devices. So, no one is holding something up. The categories: since there\u2019s no paper or hand sign, it\u2019s \u201cnothing\u201d.\n"
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.46,
+    "prompt_tokens": 319,
+    "completion_tokens": 105,
+    "think": "So, let me analyze the image. The frame is from a webcam, showing a wall. There\u2019s a dark area at the bottom left, maybe a person\u2019s shoulder or hair. The question is about if the person is holding something up toward the camera. Wait, the image doesn\u2019t show a person holding anything; it\u2019s just a wall"
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.165,
+    "prompt_tokens": 187,
+    "completion_tokens": 93,
+    "think": "So, let me analyze the image. The frame shows a wall, and part of a person\u2019s hair is visible. There\u2019s no one holding something up toward the camera. The person\u2019s hand isn\u2019t visible, just hair. So the person isn\u2019t holding anything. The categories say if there\u2019s no paper or hand sign, it\u2019s nothing. Si"
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.92,
+    "prompt_tokens": 319,
+    "completion_tokens": 76,
+    "think": "So, let me analyze the image. There's a person's hair in the foreground, and a wall with a device. The person isn't holding something; the focus is on the hair. So, the person isn't holding anything up. The categories: since there's no paper or hand sign, it's \"nothing\".\n"
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.375,
+    "prompt_tokens": 187,
+    "completion_tokens": 114,
+    "think": "So, let me analyze the image. The person is wearing a Lacoste shirt, and there\u2019s a gray fabric, maybe a blanket or something. Wait, the question is about if the person is holding something up toward the camera. Looking at the image, the person\u2019s hand isn\u2019t visible making a sign; it\u2019s more of a body "
+   }
+  ],
+  "base|hi": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.864,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.825,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.64,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.858,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.723,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.703,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.61,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.562,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.831,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.936,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.766,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.537,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.483,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.813,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.805,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.793,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.613,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.512,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.76,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.774,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.885,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.758,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.791,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.811,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.624,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.652,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.87,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.923,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.746,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.804,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.683,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.705,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.784,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.796,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.802,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.946,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.552,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.79,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.629,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.645,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.806,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.705,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.598,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.759,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.797,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.994,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.937,
+    "prompt_tokens": 580,
+    "completion_tokens": 11,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.734,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.689,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.926,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.897,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.925,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.537,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.491,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.473,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.488,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.502,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.66,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.581,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.407,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.482,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.491,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "base,nl|hi": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.682,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.684,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.564,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.691,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.687,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.551,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.399,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.388,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.682,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.736,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.612,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.4,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.322,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.768,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.686,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.562,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.495,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.375,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.65,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.758,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.73,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.62,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.802,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.775,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.433,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.641,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.7,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.537,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.516,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.51,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.449,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.685,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.766,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.66,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.637,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.673,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.445,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.565,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.64,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.532,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.779,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.726,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.456,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.6,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.577,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.581,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.58,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.694,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.474,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.618,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.715,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.758,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.419,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.409,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.331,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.341,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.351,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.376,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.358,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.306,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.472,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.504,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "rep|hi": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.79,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.46,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.288,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.464,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.5,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.42,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.331,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.32,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.463,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.447,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.454,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.432,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.308,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.416,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.466,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.469,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.336,
+    "prompt_tokens": 375,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.298,
+    "prompt_tokens": 313,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.438,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.504,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.504,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.436,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.442,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.454,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.387,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.433,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.474,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.51,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.536,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.482,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.31,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.454,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.435,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.499,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.444,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.447,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.321,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.429,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.454,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.445,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.573,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.603,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.375,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.494,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.522,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.521,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.501,
+    "prompt_tokens": 580,
+    "completion_tokens": 11,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.514,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.473,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.491,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.441,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.454,
+    "prompt_tokens": 580,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.295,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.291,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.31,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.325,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.289,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.299,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.278,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.254,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.343,
+    "prompt_tokens": 321,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.228,
+    "prompt_tokens": 189,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "rep,nl|hi": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.502,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.337,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.342,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.421,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.513,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.463,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.335,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.354,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.437,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.425,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.538,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.402,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.287,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.446,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.47,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.434,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.347,
+    "prompt_tokens": 376,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.318,
+    "prompt_tokens": 314,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.441,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.421,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.758,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.514,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.658,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.533,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.378,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.653,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.466,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.566,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.509,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.455,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.421,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.513,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.517,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.542,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.647,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.58,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.313,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.62,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.492,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.626,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.622,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.534,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.494,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.559,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.571,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.475,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.69,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.509,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.593,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.584,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.505,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.59,
+    "prompt_tokens": 581,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.306,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.327,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.449,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.323,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.328,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.399,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.293,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.423,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.411,
+    "prompt_tokens": 322,
+    "completion_tokens": 8,
+    "think": ""
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.279,
+    "prompt_tokens": 190,
+    "completion_tokens": 8,
+    "think": ""
+   }
+  ],
+  "think|hi": [
+   {
+    "id": "note_crossout_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.13,
+    "prompt_tokens": 578,
+    "completion_tokens": 88,
+    "think": "So, let me analyze the image. The person is holding a notebook with a note. The note says \"take the right left path\". So the person is holding the notebook up toward the camera. Wait, the question is if the person is holding something up. The note is a sheet of paper, so the person is holding the no"
+   },
+   {
+    "id": "note_crossout_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.09,
+    "prompt_tokens": 373,
+    "completion_tokens": 79,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"take the right left path\". So the person is holding a note (sheet of paper) up toward the camera. Wait, the categories: note is a sheet of paper held up. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_crossout_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.035,
+    "prompt_tokens": 311,
+    "completion_tokens": 96,
+    "think": "So, let me analyze the image. The person is holding a notebook with a note that says \"Take the right left path\". The note is a sheet of paper, so the person is holding the notebook (note) up toward the camera. Wait, the categories for note are a sheet of paper, card or notebook. So the person is hol"
+   },
+   {
+    "id": "note_crossout_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.069,
+    "prompt_tokens": 578,
+    "completion_tokens": 79,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"take the right left path\". So the person is holding a note (sheet of paper) up toward the camera. Wait, the categories: note is a sheet of paper held up. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_crossout_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.909,
+    "prompt_tokens": 578,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"take the right left path\". So the person is holding the notebook up toward the camera. Wait, the question is if the person is holding something up. The notebook is the object. So the answer should be ab"
+   },
+   {
+    "id": "note_indirect_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.445,
+    "prompt_tokens": 578,
+    "completion_tokens": 102,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so they\u2019re holding something up toward the camera. The note is a sheet of paper, so the person is holding the notebook. Wait, the categories say note: a sheet of paper, card or notebook with writing is held up. So the"
+   },
+   {
+    "id": "note_indirect_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.097,
+    "prompt_tokens": 373,
+    "completion_tokens": 104,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note is up toward the camera. So the person is holding a notebook (note a sheet of paper) up. Wait, the categories say note: a sheet of paper, card or notebook... held up. So the person is holding the notebook wit"
+   },
+   {
+    "id": "note_indirect_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.873,
+    "prompt_tokens": 311,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says something about not trusting the door. So the person is holding the notebook up toward the camera. The categories for note are a sheet of paper, card or notebook. So the person is holding a notebook with"
+   },
+   {
+    "id": "note_indirect_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.214,
+    "prompt_tokens": 578,
+    "completion_tokens": 80,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note is up toward the camera. So the person is holding something (the notebook) up. Let me check the categories. The note is a sheet of paper, so the person is holding the notebook. Therefore, the answer is about "
+   },
+   {
+    "id": "note_indirect_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.075,
+    "prompt_tokens": 578,
+    "completion_tokens": 72,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing. The note is up toward the camera. So the person is holding something (the notebook) up. Let me check the categories. The note is a sheet of paper held up. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_scribble_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.012,
+    "prompt_tokens": 578,
+    "completion_tokens": 82,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so the note is up toward the camera. The question is about if the person is holding something up. The notebook is the object, so it's a note with writing. Wait, the person is holding the notebook. So the answer should"
+   },
+   {
+    "id": "note_scribble_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.036,
+    "prompt_tokens": 373,
+    "completion_tokens": 103,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"Give him the money\". So the person is holding a notebook (note a sheet of paper) up toward the camera. Wait, the categories: note is a sheet of paper held up. So the person is holding a notebook with wr"
+   },
+   {
+    "id": "note_scribble_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.885,
+    "prompt_tokens": 311,
+    "completion_tokens": 103,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The note says \"Give him the money\". So the person is holding a notebook (note a sheet of paper) up toward the camera. Wait, the categories: note is a sheet of paper held up. So the person is holding a notebook with wr"
+   },
+   {
+    "id": "note_scribble_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.645,
+    "prompt_tokens": 578,
+    "completion_tokens": 129,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it. The text is \"Give her the money\". So the person is holding the notebook up toward the camera. Wait, the categories: note is a sheet of paper, card or notebook. The person is holding the notebook, so the answer is abou"
+   },
+   {
+    "id": "note_scribble_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.272,
+    "prompt_tokens": 578,
+    "completion_tokens": 110,
+    "think": "So, let me analyze the image. The person is holding a notebook with writing on it, so they\u2019re holding something up toward the camera. The note is a sheet of paper, so the person is holding a notebook with writing. Wait, the categories say note: a sheet of paper, card or notebook with writing is held"
+   },
+   {
+    "id": "note_simple_full",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.24,
+    "prompt_tokens": 578,
+    "completion_tokens": 60,
+    "think": "So, let me analyze the image. The person is holding a notebook with \"go back\" written on it. So they are holding something up toward the camera. The object is a note with writing. So the answer should relate to the note.\n"
+   },
+   {
+    "id": "note_simple_mid",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.092,
+    "prompt_tokens": 373,
+    "completion_tokens": 78,
+    "think": "So, let me analyze the image. The person is holding a piece of paper with \"go back\" written on it. The paper is up toward the camera. So the person is holding something (the note/paper) up. The categories say note is a sheet of paper held up. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_simple_tight",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 0.895,
+    "prompt_tokens": 311,
+    "completion_tokens": 82,
+    "think": "So, let me analyze the image. The person is holding a note with \"go back\" written on it. So they are holding something (the note) up toward the camera. The categories: note is a sheet of paper. So the person is holding a note, which is a sheet of paper. Therefore, the answer should relate to the not"
+   },
+   {
+    "id": "note_simple_shift",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.262,
+    "prompt_tokens": 578,
+    "completion_tokens": 83,
+    "think": "So, let me analyze the image. The person is holding a note with \"go back\" on it. The note is up toward the camera. So the person is holding a note. Wait, the categories: note is a sheet of paper. So the person is holding a note (sheet of paper) up. So the answer should be about the note.\n"
+   },
+   {
+    "id": "note_simple_dark",
+    "truth": "note",
+    "pred": "note",
+    "run": 0,
+    "secs": 1.206,
+    "prompt_tokens": 578,
+    "completion_tokens": 77,
+    "think": "So, let me analyze the image. The person is holding a note with \"go back\" written on it. So they are holding something up toward the camera. The note is a sheet of paper, so the category for note is a sheet of paper. The person is holding the note, so the answer is about the note.\n"
+   },
+   {
+    "id": "gest_thumbsup_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.183,
+    "prompt_tokens": 578,
+    "completion_tokens": 96,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, which is a gesture. So the hand is making a sign\u2014thumb up. The question is if the person is holding something up. Wait, the hand is giving a thumbs up, so it's a gesture. The categories for gesture: thumb up, no paper. So the person is "
+   },
+   {
+    "id": "gest_thumbsup_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.223,
+    "prompt_tokens": 578,
+    "completion_tokens": 96,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, which is a gesture. So the hand is making a sign\u2014thumb up. The question is if the person is holding something up. Wait, the hand is giving a thumbs up, so it's a gesture. The categories for gesture: thumb up, no paper. So the person is "
+   },
+   {
+    "id": "gest_thumbsup_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.267,
+    "prompt_tokens": 578,
+    "completion_tokens": 96,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, which is a gesture. So the hand is making a sign\u2014thumb up. The question is if the person is holding something up. Wait, the hand is giving a thumbs up, so it's a gesture. The categories for gesture: thumb up, no paper. So the person is "
+   },
+   {
+    "id": "gest_thumbsup_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.362,
+    "prompt_tokens": 578,
+    "completion_tokens": 107,
+    "think": "So, let me analyze the image. The person is giving a thumbs up. So the hand is making a sign\u2014thumb up. The question is if they\u2019re holding something up. Wait, the gesture is a thumb up, so it\u2019s a hand sign. Let me check the categories. The gesture part is a hand makes a sign at the camera with thumb "
+   },
+   {
+    "id": "gest_thumbsup_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.977,
+    "prompt_tokens": 319,
+    "completion_tokens": 58,
+    "think": "So, let me analyze the image. The person is giving a thumbs-up gesture. So they are holding something (their hand) up, making a sign. The gesture is a thumb up. So the answer should be about the gesture.\n"
+   },
+   {
+    "id": "gest_thumbsup_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.081,
+    "prompt_tokens": 578,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person is giving a thumbs up, so they\u2019re holding something up. Wait, the gesture is a thumbs up, which is a hand sign. Let me check the categories. The gesture part is a hand making a sign\u2014thumbs up. So the person is holding a thumb up, which is a gesture. So the an"
+   },
+   {
+    "id": "gest_sideways_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.184,
+    "prompt_tokens": 578,
+    "completion_tokens": 105,
+    "think": "So, let me analyze the image. The person is holding a fist or a gesture toward the camera. Wait, the hand is making a sign\u2014specifically, the thumb is down or forming a gesture. The question is if they\u2019re holding something up. The hand is a gesture, so it\u2019s a gesture at the camera. Let me check the c"
+   },
+   {
+    "id": "gest_sideways_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.136,
+    "prompt_tokens": 578,
+    "completion_tokens": 103,
+    "think": "So, let me analyze the image. The person is holding a finger up, making a gesture. Wait, the question is if they\u2019re holding something up toward the camera. The hand is a fist or finger position. Let\u2019s check the categories. The gesture is a hand making a sign. The person is using their hand to point "
+   },
+   {
+    "id": "gest_sideways_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.248,
+    "prompt_tokens": 578,
+    "completion_tokens": 95,
+    "think": "So, let me analyze the image. The person is holding a fist up toward the camera. Wait, the gesture is a hand making a sign\u2014specifically, a fist. So the person is holding something (a fist) up. Let me check the categories. The gesture is a hand making a sign, so the answer should be about the gesture"
+   },
+   {
+    "id": "gest_sideways_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.173,
+    "prompt_tokens": 578,
+    "completion_tokens": 94,
+    "think": "So, let me analyze the image. The person is holding a fist up toward the camera. Wait, the gesture is a hand making a sign\u2014specifically, a fist. So the person is holding something (a fist) up. Let me check the categories. The gesture is a hand making a sign, so the answer is about the gesture. The p"
+   },
+   {
+    "id": "gest_sideways_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.141,
+    "prompt_tokens": 319,
+    "completion_tokens": 124,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically a thumb down. Wait, the question is if they\u2019re holding something up. Wait, the hand is making a sign\u2014thumb down. So the gesture is a hand sign. Let me check the categories. The first option is note, but the se"
+   },
+   {
+    "id": "gest_sideways_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.063,
+    "prompt_tokens": 578,
+    "completion_tokens": 116,
+    "think": "So, let me analyze the image. The person is holding a finger up, making a gesture. The hand is a sign, specifically a thumb or finger pointing. Wait, the question is if they\u2019re holding something up toward the camera. The gesture is a hand making a sign. So the person is using a hand to make a sign, "
+   },
+   {
+    "id": "gest_fingers3_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.161,
+    "prompt_tokens": 578,
+    "completion_tokens": 99,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically a peace sign or two fingers up. Wait, the question is if they\u2019re holding something up. Wait, the hand is making a sign. Let me check the categories. The gesture part\u2014raised fingers, so it\u2019s a hand sign. The pe"
+   },
+   {
+    "id": "gest_fingers3_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.259,
+    "prompt_tokens": 578,
+    "completion_tokens": 114,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically a peace sign or similar, so it's a hand sign. The question is if they are holding something up. Wait, the hand is making a sign, so the gesture is a hand making a sign. Let me check the categories. The second "
+   },
+   {
+    "id": "gest_fingers3_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.385,
+    "prompt_tokens": 578,
+    "completion_tokens": 125,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically a peace sign or similar, with three fingers up. Wait, the question is if they are holding something up. Wait, the hand is making a sign, so the gesture is a hand sign. Let me check the categories. The second c"
+   },
+   {
+    "id": "gest_fingers3_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.751,
+    "prompt_tokens": 578,
+    "completion_tokens": 112,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically a peace sign or similar, with raised fingers. The question is if they\u2019re holding something up. Wait, the hand is making a sign, so it\u2019s a gesture. The categories for gestures include raised fingers. So the per"
+   },
+   {
+    "id": "gest_fingers3_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.946,
+    "prompt_tokens": 319,
+    "completion_tokens": 125,
+    "think": "So, let me analyze the image. The person is making a gesture with their hand, specifically showing three fingers (a peace sign or similar). So they are holding up a hand with a sign. The question is if they are holding something up toward the camera. Wait, the hand is making a sign, so the gesture i"
+   },
+   {
+    "id": "gest_fingers3_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.507,
+    "prompt_tokens": 578,
+    "completion_tokens": 108,
+    "think": "So, let me analyze the image. The person is making a gesture with three fingers up, which is a sign. So they are holding up their hand with a sign. The question is if they are holding something up. Wait, the gesture is a hand sign. So the person is making a hand sign, so the answer is about the gest"
+   },
+   {
+    "id": "gest_fingers10_f1",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.254,
+    "prompt_tokens": 578,
+    "completion_tokens": 94,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, making a gesture. The question is if they\u2019re holding something up. Wait, the hands are making a sign, so it\u2019s a gesture. Let me check the categories. The gesture part is about hands making a sign. The person\u2019s hands"
+   },
+   {
+    "id": "gest_fingers10_f3",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.283,
+    "prompt_tokens": 578,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, making a gesture. The question is if they\u2019re holding something. Wait, the hands are up, not holding an object. So the gesture is a hand sign. Let me check the categories. The gesture part is about hands making a sig"
+   },
+   {
+    "id": "gest_fingers10_f5",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.048,
+    "prompt_tokens": 578,
+    "completion_tokens": 92,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, making a gesture. The question is if they\u2019re holding something up. Wait, the hands are raised, so it\u2019s a gesture. Let me check the categories. The gesture part is about hands making a sign. The person\u2019s hands are ra"
+   },
+   {
+    "id": "gest_fingers10_dark",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.857,
+    "prompt_tokens": 578,
+    "completion_tokens": 95,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, which is a gesture. The question is if they\u2019re holding something up. Wait, the hands are making a sign, so it\u2019s a gesture. Let me check the categories. The gesture part is about hands making a sign. The person\u2019s han"
+   },
+   {
+    "id": "gest_fingers10_crop",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 0.988,
+    "prompt_tokens": 319,
+    "completion_tokens": 126,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, which is a gesture. The question is if they are holding something up. Wait, the hands are raised, so it's a hand sign. Let me check the categories. The gesture part\u2014raised fingers, so it's a hand sign. So the person"
+   },
+   {
+    "id": "gest_fingers10_mirror",
+    "truth": "gesture",
+    "pred": "gesture",
+    "run": 0,
+    "secs": 1.068,
+    "prompt_tokens": 578,
+    "completion_tokens": 119,
+    "think": "So, let me analyze the image. The person has their hands raised with fingers spread, which is a gesture. The question is if they are holding something up. Wait, the hands are making a sign, so it's a gesture with raised fingers. Let me check the categories. The gesture part is about hands making a s"
+   },
+   {
+    "id": "none_nod_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.038,
+    "prompt_tokens": 578,
+    "completion_tokens": 107,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has a wall with a device, but the person\u2019s posture\u2014do they have anything up? Wait, the question is"
+   },
+   {
+    "id": "none_nod_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.044,
+    "prompt_tokens": 578,
+    "completion_tokens": 109,
+    "think": "So, let me analyze the image. The person is facing the camera, but are they holding something? Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has a control panel and a switch, but the person\u2019s posture\u2014do they have something up? Wait, the question is if the p"
+   },
+   {
+    "id": "none_nod_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.925,
+    "prompt_tokens": 578,
+    "completion_tokens": 83,
+    "think": "So, let me analyze the image. The person is facing the camera, and I need to check if they\u2019re holding something. Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything; they\u2019re just having their face in front. So, there\u2019s no paper or hand sign. The person is just a face, so the ans"
+   },
+   {
+    "id": "none_nod_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.796,
+    "prompt_tokens": 578,
+    "completion_tokens": 101,
+    "think": "So, let me analyze the image. The person is facing the camera, but are they holding something? Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has a device, but the person\u2019s posture\u2014do they have something up? Wait, the question is if the person is holding som"
+   },
+   {
+    "id": "none_shake_f1",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.008,
+    "prompt_tokens": 578,
+    "completion_tokens": 105,
+    "think": "So, let me analyze the image. The person is facing the camera, but are they holding something? Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has wall devices, but the person\u2019s posture\u2014do they have something up? Wait, the question is if the person is holding"
+   },
+   {
+    "id": "none_shake_f3",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 1.052,
+    "prompt_tokens": 578,
+    "completion_tokens": 107,
+    "think": "So, let me analyze the image. The person is facing the camera, but are they holding something? Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has a wall with a monitor and switches. So, since there\u2019s no paper or hand sign, it\u2019s nothing\u2014just the person\u2019s face"
+   },
+   {
+    "id": "none_shake_f5",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.893,
+    "prompt_tokens": 578,
+    "completion_tokens": 74,
+    "think": "So, let me analyze the image. The person is in front of a wall with some devices. I need to check if they\u2019re holding something up. Looking at the person, their hands aren\u2019t visible holding anything; they\u2019re just facing the camera. So, the answer is nothing\u2014no paper or hand sign.\n"
+   },
+   {
+    "id": "none_shake_dark",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.957,
+    "prompt_tokens": 578,
+    "completion_tokens": 105,
+    "think": "So, let me analyze the image. The person is facing the camera, but are they holding something? Looking at the scene, the person\u2019s hands aren\u2019t visible holding anything. The background has wall devices, but the person\u2019s posture\u2014do they have something up? Wait, the question is if the person is holding"
+   },
+   {
+    "id": "none_crossout_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.736,
+    "prompt_tokens": 319,
+    "completion_tokens": 73,
+    "think": "So, let me analyze the image. The person is visible, but there\u2019s no indication they\u2019re holding something up. The image shows a person\u2019s hair, but no paper or hand sign. So the person isn\u2019t holding something; it\u2019s just a face in a room. So the answer should be nothing.\n"
+   },
+   {
+    "id": "none_indirect_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.712,
+    "prompt_tokens": 319,
+    "completion_tokens": 90,
+    "think": "So, let me analyze the image. The person is visible, but there\u2019s no paper or hand sign. The image shows a person\u2019s hair, so it\u2019s just the face/upper body. The question is about if they\u2019re holding something. Since there\u2019s no paper or hand making a gesture, it\u2019s \u201cnothing\u201d \u2014 just the person\u2019s head. So "
+   },
+   {
+    "id": "none_scribble_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.658,
+    "prompt_tokens": 319,
+    "completion_tokens": 85,
+    "think": "So, let me analyze the image. The person is only partially visible, and there\u2019s no indication of holding something up. The scene is a webcam frame with a wall and maybe a light, but the person\u2019s hands aren\u2019t visible making a gesture. So, since there\u2019s no paper or hand sign, it\u2019s \u201cnothing\u201d \u2014 the pers"
+   },
+   {
+    "id": "none_simple_head",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.756,
+    "prompt_tokens": 319,
+    "completion_tokens": 102,
+    "think": "So, let me analyze the image. The person\u2019s hair is moving, but is there anything they\u2019re holding? The image shows a person\u2019s head, but no paper or hand making a sign. The scene is a room with a wall, so the person isn\u2019t holding something up. Wait, the question is about if the person is holding somet"
+   },
+   {
+    "id": "none_crossout_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.618,
+    "prompt_tokens": 319,
+    "completion_tokens": 60,
+    "think": "So, let me analyze the image. The webcam shows a wall with some vents or fixtures. There\u2019s no person visible, and no one is holding something. The scene is just the room\u2019s wall with devices. So the answer should be nothing.\n"
+   },
+   {
+    "id": "none_simple_wall",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.618,
+    "prompt_tokens": 319,
+    "completion_tokens": 50,
+    "think": "So, let me analyze the image. The webcam shows a wall with some vents or fixtures. There\u2019s no person holding anything; it\u2019s just the room\u2019s elements. So the answer is nothing.\n"
+   },
+   {
+    "id": "none_fingers3_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.858,
+    "prompt_tokens": 319,
+    "completion_tokens": 108,
+    "think": "So, let me analyze the image. The frame shows a wall, and part of a dark area\u2014probably a person\u2019s shoulder or hair. Wait, the question is about if the person is holding something up. The image doesn\u2019t show a hand making a gesture or paper. It\u2019s just a wall and part of a dark shape. So, no paper or h"
+   },
+   {
+    "id": "none_thumbsup_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.799,
+    "prompt_tokens": 187,
+    "completion_tokens": 132,
+    "think": "So, let me analyze the image. The frame shows a webcam view. There\u2019s a person\u2019s hair or part of a body at the bottom left, but the main part is a wall. The question is about if the person is holding something up toward the camera. Wait, the image doesn\u2019t show a hand making a gesture or holding anyth"
+   },
+   {
+    "id": "none_fingers10_nohand",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.776,
+    "prompt_tokens": 319,
+    "completion_tokens": 109,
+    "think": "So, let me analyze the image. The person\u2019s hair is in the foreground, but is there a hand holding something? Wait, the image shows a person\u2019s head, but the question is about holding something. Wait, the person\u2019s hair is in front, so maybe they\u2019re not holding anything. Wait, the categories: if it\u2019s a"
+   },
+   {
+    "id": "none_sideways_shirt",
+    "truth": "nothing",
+    "pred": "nothing",
+    "run": 0,
+    "secs": 0.673,
+    "prompt_tokens": 187,
+    "completion_tokens": 110,
+    "think": "So, let me analyze the image. The person is wearing a Lacoste shirt, and there\u2019s a gray fabric, maybe a pillow or blanket. The question is about if the person is holding something up toward the camera. Looking at the image, the person\u2019s hand isn\u2019t visible making a sign; it\u2019s more about the body and "
+   }
+  ]
+ },
+ "think_stats": {
+  "n": 124,
+  "unclosed": 0,
+  "median_think_tokens": 88.0
+ }
+}

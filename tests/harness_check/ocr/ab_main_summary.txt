@@ -1,0 +1,63 @@
+cond  variant    n  meanCER  exact CER real  CER syn xout kept wall med prompt_ms  pred_ms pred_n len-stop
+d04   jpeg      48    0.195  29/48    0.288    0.068    9/11        573       403       73    7.5        0
+d04   nl        48    0.191  29/48    0.281    0.068    9/11        683       410       72    7.6        0
+d04   ours      48    0.191  29/48    0.281    0.068    9/11        714       439       56    7.6        0
+d04   sdk       48    0.191  29/48    0.281    0.068    9/11        743       428       66    7.6        0
+d08   jpeg      48    0.472  18/48    0.747    0.091    4/11        334       176       30    5.9        0
+d08   nl        48    0.488  16/48    0.768    0.102    4/11        338       162       44    6.4        0
+d08   ours      48    0.485  17/48    0.762    0.102    4/11        428       186       51    6.0        0
+d08   sdk       48    0.485  17/48    0.762    0.102    4/11        390       179       43    6.0        0
+raw   jpeg      48    0.103  33/48    0.130    0.068   10/11        591       427       63    8.0        0
+raw   nl        48    0.100  33/48    0.126    0.068   10/11        595       371       73    8.0        0
+raw   ours      48    0.100  33/48    0.126    0.068   10/11        692       414       77    8.0        0
+raw   sdk       48    0.100  33/48    0.126    0.068   10/11        671       413       74    8.0        0
+
+Paired vs 'ours' (same image, same cond): identical output / better CER / worse CER
+  d04 jpeg    same=39 better=2 worse=3
+      + frame/indirect_full                      ours="don't notice you don't\nwithin the flickering " -> "don't rush too fast\nwithin the flickering lig"
+      - frame/indirect_dark                      ours='to the track.' -> 'bullet pen'
+      - frame/scribble_full                      ours='Good Guy He' -> 'Colorful'
+      + frame/scribble_dark                      ours='N' -> 'WEDNESDAY'
+      - frame/crossout_full                      ours='I like my work a' -> 'You will know'
+  d04 nl      same=42 better=1 worse=1
+      + frame/scribble_dark                      ours='N' -> 'Friday'
+      - frame/crossout_full                      ours='I like my work a' -> 'I like this world'
+  d04 sdk     same=48 better=0 worse=0
+  d08 jpeg    same=29 better=8 worse=4
+      + frame/simple_mid                         ours='Dbox' -> 'Dogbook'
+      + photo/indirect                           ours='n' -> 'spiral'
+      + frame/indirect_tight                     ours="don't notice the day\nyou find the frowning li" -> "don't notice the day\nyou find the flipping li"
+      + frame/indirect_shift                     ours='周' -> 'Notebook'
+      - frame/scribble_full                      ours='Note' -> '。'
+      - frame/scribble_mid                       ours='GIVE' -> 'Lesson'
+      + photo/crossout                           ours='的' -> 'NO SMOKING'
+      + crop/crossout                            ours='take the target off' -> 'take the stage'
+      + frame/crossout_mid                       ours='Let freedom ring' -> 'I am not a'
+      - frame/crossout_tight                     ours='How to solve' -> 'I use for everything'
+      - frame/crossout_shift                     ours='Note' -> '小红书'
+      + syn/messy/KR-4X                          ours='KP-4X' -> 'KR-4X'
+  d08 nl      same=34 better=3 worse=4
+      + photo/indirect                           ours='n' -> 'sip'
+      + frame/indirect_mid                       ours='I am not a robot' -> 'Saying bye to the\nnew year is\na good thing\nbu'
+      - frame/indirect_tight                     ours="don't notice the day\nyou find the frowning li" -> "I don't know how day\nyou find the following l"
+      - crop/scribble                            ours='Give him the\nmoney' -> 'Give me the\nmoney'
+      + frame/scribble_tight                     ours='Cafe Mocha' -> 'Cafe Mx\n从MX'
+      - frame/scribble_shift                     ours='Notebook' -> 'Note'
+      - frame/crossout_shift                     ours='Note' -> '周'
+  d08 sdk     same=48 better=0 worse=0
+  raw jpeg    same=45 better=0 worse=1
+      - frame/crossout_shift                     ours='Take the right left\npath' -> 'Take the right left\npain'
+  raw nl      same=47 better=0 worse=0
+  raw sdk     same=48 better=0 worse=0
+
+Outputs that our cleanup and the SDK's text cleanup treat differently: 4 of 576
+    '\\( \\frac{1}{2} \\)'
+    '\\( \\frac{1}{2} \\)'
+    '\\( \\frac{1}{2} \\)'
+    '\\( \\frac{1}{2} \\)'
+
+Raw outputs containing markdown/latex/code markers: 4
+    frame/simple_full d08 nl '\\( \\frac{1}{2} \\)'
+    frame/simple_shift d08 sdk '\\( \\frac{1}{2} \\)'
+    frame/simple_shift d08 nl '\\( \\frac{1}{2} \\)'
+    frame/simple_shift d08 ours '\\( \\frac{1}{2} \\)'

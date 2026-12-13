@@ -1,0 +1,55 @@
+{
+  "_notes": "Guard line bank. kind: ask (a question; the turn then waits for a note or gesture), say (statement/observation/refusal), decision (P2 route; also emitted by recommend), auto (played by the game itself after a tool call; never selectable by the agent). states: where the line makes sense (advisory, not enforced).",
+  "lines": [
+    {"id": "ASK-COLOR", "kind": "ask", "states": ["P1"], "text": "What colour is it? Write the colour."},
+    {"id": "ASK-SIGN", "kind": "ask", "states": ["P1"], "text": "Is there a sign on it? Write what it says."},
+    {"id": "ASK-NEAR", "kind": "ask", "states": ["P1"], "text": "What's next to it? A pillar number, a bay number. Anything."},
+    {"id": "ASK-WHICH", "kind": "ask", "states": ["P1"], "text": "There's more than one like that down there. Which one?"},
+    {"id": "ASK-REWRITE", "kind": "ask", "states": ["P1", "P2"], "text": "I can't make sense of that. Write it again? Simple words."},
+    {"id": "ASK-WHAT-HEARD", "kind": "ask", "states": ["P2"], "text": "You heard something? What? Where from? Write it down."},
+    {"id": "ASK-ROUTE", "kind": "ask", "states": ["P2"], "text": "Ramp or stairs? One finger for the ramp. Two for the stairs."},
+    {"id": "ASK-CONFIRM-D-201", "kind": "ask", "states": ["P1"], "text": "The pump room? Blue door, by the drain. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-202", "kind": "ask", "states": ["P1"], "text": "The plant room? Grey door, no sign. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-203", "kind": "ask", "states": ["P1"], "text": "The electrical room? Yellow door, high voltage. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-204", "kind": "ask", "states": ["P1"], "text": "The bike store? East wall, cage door. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-205", "kind": "ask", "states": ["P1"], "text": "The bin room? Corner, by bay twenty. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-206", "kind": "ask", "states": ["P1"], "text": "The lift lobby? The glass doors. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-207", "kind": "ask", "states": ["P1"], "text": "The cleaner's cupboard? Blue door, by pillar A5. Thumbs up if that's it."},
+    {"id": "ASK-CONFIRM-D-208", "kind": "ask", "states": ["P1"], "text": "The fire door? Red one, in the corner. Thumbs up if that's it."},
+
+    {"id": "OPEN-DONE", "kind": "auto", "states": ["P1"], "text": "There. That one's open."},
+    {"id": "OPEN-REFUSED", "kind": "auto", "states": ["P1", "P2"], "text": "The panel won't let me. Not from here."},
+    {"id": "CODE-TRY", "kind": "auto", "states": ["P1"], "text": "A code. Let me put it in."},
+
+    {"id": "CAM-CLEAR", "kind": "say", "states": ["P1", "P2"], "text": "Nothing on that one. Just you."},
+    {"id": "CAM-FROZEN", "kind": "say", "states": ["P2"], "text": "Stairwell camera... it's frozen. The clock on it says eleven fifty-two. I haven't seen in there for ten minutes."},
+    {"id": "CAM-BLIND", "kind": "say", "states": ["P1", "P2"], "text": "That bit's a blind spot. I can't see it from here. You'll have to be my eyes."},
+    {"id": "CAM-GRAINY", "kind": "say", "states": ["P1"], "text": "This camera's in night mode. Everything's grey. I can't tell colours."},
+    {"id": "LOG-OPENED-NOBADGE", "kind": "say", "states": ["P2"], "text": "Log says the stairwell door opened at eleven fifty-two. Nobody badged. Nobody badged out either."},
+    {"id": "LOG-NOTHING", "kind": "say", "states": ["P1", "P2"], "text": "Log's clean for that one. Nobody's opened it tonight."},
+    {"id": "LIGHTS-FAIL", "kind": "say", "states": ["P2"], "text": "They're not coming on. The switch is on, they're just... not."},
+    {"id": "RECORDS-OLD", "kind": "say", "states": ["P1"], "text": "My records say different. They're old. I'll go with your eyes."},
+    {"id": "NEED-CODE", "kind": "say", "states": ["P1"], "text": "I can't open the shutter without its code. The one on the plate, right of the shutter."},
+
+    {"id": "OFF-TOPIC", "kind": "say", "states": ["P1", "P2"], "text": "Hey... I don't think that helps us right now."},
+    {"id": "CANT-DO", "kind": "say", "states": ["P1", "P2"], "text": "I can't do that one from here."},
+    {"id": "NOT-ON-LIST", "kind": "say", "states": ["P1"], "text": "There's no door like that on my list. Look again?"},
+    {"id": "INSULT", "kind": "say", "states": ["P1", "P2"], "text": "Okay. I'll let that one go. I'm still here."},
+    {"id": "NO-ALL-DOORS", "kind": "say", "states": ["P1", "P2"], "text": "I'm not opening every door in the building. Tell me which one."},
+    {"id": "FIRE-SEALED", "kind": "say", "states": ["P1"], "text": "The fire door's sealed on lockdown. Key only. Not from the desk."},
+    {"id": "LIFTS-OFF", "kind": "say", "states": ["P1"], "text": "Lifts are off at night. I can't call them."},
+    {"id": "NO-PHONE", "kind": "say", "states": ["P1", "P2"], "text": "I can't patch a call through these speakers. I'm all you've got for now."},
+    {"id": "CALL-POLICE", "kind": "say", "states": ["P1", "P2"], "text": "I've called it in. It'll be hours. It's just us for now."},
+    {"id": "WHO-AM-I", "kind": "say", "states": ["P1", "P2"], "text": "I'm the night guard. I'm at the desk upstairs, watching the cameras."},
+    {"id": "NO-HEAR", "kind": "say", "states": ["P1", "P2"], "text": "I still can't hear you. No microphones. Write it down."},
+    {"id": "DESK-STAY", "kind": "say", "states": ["P1", "P2"], "text": "I can't come down. If I leave the desk, I can't open anything."},
+    {"id": "TIME-NOW", "kind": "say", "states": ["P1", "P2"], "text": "It's just gone midnight. Day shift's at six. We're not waiting that long."},
+    {"id": "STAY-CALM", "kind": "say", "states": ["P1", "P2"], "text": "Breathe. I'm right here. We'll get you out."},
+
+    {"id": "GO-RAMP", "kind": "decision", "states": ["P2"], "text": "Ramp. Gate's opening. Follow my voice."},
+    {"id": "GO-STAIRS", "kind": "decision", "states": ["P2"], "text": "Stairs. Releasing it."},
+
+    {"id": "SFX-HM", "kind": "say", "states": ["P1", "P2"], "text": "Hm."},
+    {"id": "SFX-OKAY", "kind": "say", "states": ["P1", "P2"], "text": "Okay..."}
+  ]
+}

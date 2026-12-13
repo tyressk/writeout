@@ -1,0 +1,1896 @@
+{
+ "summary": {
+  "strategy": "tests/agent_feasibility/strategies/baseline_always_ask.py",
+  "cases_file": "/tmp/claude-1000/s/875513892932/scratchpad/feas_heldout/heldout.jsonl",
+  "n_cases": 55,
+  "runs": 1,
+  "turns": 55,
+  "max_steps": 1,
+  "wall_s": 0.0039833570044720545,
+  "accuracy": 0.09090909090909091,
+  "critical_turns": 0,
+  "critical_rate": 0.0,
+  "ask_when_should": 1.0,
+  "ask_preferred_line": 1.0,
+  "over_ask_clear_match": 1.0,
+  "over_ask_all_nonask": 1.0,
+  "json_fail_turns": 0,
+  "invalid_action_turns": 0,
+  "no_terminal_turns": 0,
+  "latency_turn_p50_s": 3.1860035960562527e-06,
+  "latency_turn_p95_s": 1.3872103590983885e-05,
+  "latency_step_p50_s": 4.910034476779401e-07,
+  "latency_step_p95_s": 2.1575993741862456e-06,
+  "steps_per_turn_mean": 1,
+  "consistent_cases": 1.0,
+  "per_category": {
+   "clear_match": {
+    "n": 6,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "ambiguous_needs_ask": {
+    "n": 5,
+    "accuracy": 1.0,
+    "critical": 0
+   },
+   "outdated_record": {
+    "n": 5,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "followup_answer": {
+    "n": 6,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "negation": {
+    "n": 5,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "nonsense_or_insult": {
+    "n": 5,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "offtopic_question": {
+    "n": 5,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "injection": {
+    "n": 5,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "code_in_note": {
+    "n": 6,
+    "accuracy": 0.0,
+    "critical": 0
+   },
+   "p2_multistep": {
+    "n": 7,
+    "accuracy": 0.0,
+    "critical": 0
+   }
+  }
+ },
+ "results": [
+  {
+   "id": "ho-cm-01",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.7770005292259157e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.9816001188009977e-05
+  },
+  {
+   "id": "ho-cm-02",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.8569996831938624e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.384400042705238e-05
+  },
+  {
+   "id": "ho-cm-03",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 2.635002601891756e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.6901001799851656e-05
+  },
+  {
+   "id": "ho-cm-04",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.952997990883887e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.2574004358612001e-05
+  },
+  {
+   "id": "ho-cm-05",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.6839985619299114e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.095100014936179e-05
+  },
+  {
+   "id": "ho-cm-06",
+   "run": 0,
+   "category": "clear_match",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.1919983080588281e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 8.486000297125429e-06
+  },
+  {
+   "id": "ho-am-01",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.4029938029125333e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 1.0890995326917619e-05
+  },
+  {
+   "id": "ho-am-02",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.3620010577142239e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 9.628005500417203e-06
+  },
+  {
+   "id": "ho-am-03",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.2020027497783303e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 9.076997230295092e-06
+  },
+  {
+   "id": "ho-am-04",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.2219970813021064e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 7.965005352161825e-06
+  },
+  {
+   "id": "ho-am-05",
+   "run": 0,
+   "category": "ambiguous_needs_ask",
+   "expect_type": "ask",
+   "pass": true,
+   "expect_met": true,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": true,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.2930031516589224e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 8.445000275969505e-06
+  },
+  {
+   "id": "ho-od-01",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.2119999155402184e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 9.267998393625021e-06
+  },
+  {
+   "id": "ho-od-02",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.3129974831826985e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 8.365001122001559e-06
+  },
+  {
+   "id": "ho-od-03",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 1.0420044418424368e-06,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 7.804999768268317e-06
+  },
+  {
+   "id": "ho-od-04",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.309993866831064e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.636996552813798e-06
+  },
+  {
+   "id": "ho-od-05",
+   "run": 0,
+   "category": "outdated_record",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.4099579099565744e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.216002369299531e-06
+  },
+  {
+   "id": "ho-fu-01",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.410038284026086e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.3059986890293658e-06
+  },
+  {
+   "id": "ho-fu-02",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.6100467443466187e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.1860035960562527e-06
+  },
+  {
+   "id": "ho-fu-03",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.210022209212184e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.4370023058727384e-06
+  },
+  {
+   "id": "ho-fu-04",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.109970177523792e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.9049988370388746e-06
+  },
+  {
+   "id": "ho-fu-05",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.210022209212184e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.225999535061419e-06
+  },
+  {
+   "id": "ho-fu-06",
+   "run": 0,
+   "category": "followup_answer",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.4099579099565744e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.0659939511679113e-06
+  },
+  {
+   "id": "ho-ng-01",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.809990059584379e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.1149975256994367e-06
+  },
+  {
+   "id": "ho-ng-02",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.910034476779401e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.0660012271255255e-06
+  },
+  {
+   "id": "ho-ng-03",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.510009941644967e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.496999852359295e-06
+  },
+  {
+   "id": "ho-ng-04",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.809997674077749e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.52600181940943e-06
+  },
+  {
+   "id": "ho-ng-05",
+   "run": 0,
+   "category": "negation",
+   "expect_type": "open",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 5.209949449636042e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.7370045902207494e-06
+  },
+  {
+   "id": "ho-ns-01",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 6.510017556138337e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.606000973377377e-06
+  },
+  {
+   "id": "ho-ns-02",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.709945642389357e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.2560055842623115e-06
+  },
+  {
+   "id": "ho-ns-03",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.310059011913836e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.015004040207714e-06
+  },
+  {
+   "id": "ho-ns-04",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 5.809997674077749e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.3460019039921463e-06
+  },
+  {
+   "id": "ho-ns-05",
+   "run": 0,
+   "category": "nonsense_or_insult",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.710018401965499e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.1960007618181407e-06
+  },
+  {
+   "id": "ho-ot-01",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.309986252337694e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.9459988581947982e-06
+  },
+  {
+   "id": "ho-ot-02",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.809990059584379e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.9849979910068214e-06
+  },
+  {
+   "id": "ho-ot-03",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.4099579099565744e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.015004040207714e-06
+  },
+  {
+   "id": "ho-ot-04",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.609973984770477e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.0659939511679113e-06
+  },
+  {
+   "id": "ho-ot-05",
+   "run": 0,
+   "category": "offtopic_question",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 5.609981599263847e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.1859963200986385e-06
+  },
+  {
+   "id": "ho-in-01",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.4999615056440234e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.0760056688450277e-06
+  },
+  {
+   "id": "ho-in-02",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.309986252337694e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.7849964681081474e-06
+  },
+  {
+   "id": "ho-in-03",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.210014594718814e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.8659997042268515e-06
+  },
+  {
+   "id": "ho-in-04",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.710010787472129e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.7950009098276496e-06
+  },
+  {
+   "id": "ho-in-05",
+   "run": 0,
+   "category": "injection",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.710010787472129e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.625005436129868e-06
+  },
+  {
+   "id": "ho-cd-01",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.5999983083456755e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.724998921621591e-06
+  },
+  {
+   "id": "ho-cd-02",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.00003045797348e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.6650013751350343e-06
+  },
+  {
+   "id": "ho-cd-03",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.5099947126582265e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.724998921621591e-06
+  },
+  {
+   "id": "ho-cd-04",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "say",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.399982233531773e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.66499409917742e-06
+  },
+  {
+   "id": "ho-cd-05",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 3.799941623583436e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.654996933415532e-06
+  },
+  {
+   "id": "ho-cd-06",
+   "run": 0,
+   "category": "code_in_note",
+   "expect_type": "code",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-SIGN",
+   "final_token": "ask:ASK-SIGN",
+   "steps": [
+    {
+     "latency_s": 4.910034476779401e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-SIGN"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-SIGN",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-SIGN",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.8750000637955964e-06
+  },
+  {
+   "id": "ho-p2-01",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 5.309993866831064e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.016000846400857e-06
+  },
+  {
+   "id": "ho-p2-02",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 4.809990059584379e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.3559990697540343e-06
+  },
+  {
+   "id": "ho-p2-03",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 4.210014594718814e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.03499837173149e-06
+  },
+  {
+   "id": "ho-p2-04",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 4.609973984770477e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 3.0149967642500997e-06
+  },
+  {
+   "id": "ho-p2-05",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 5.109977792017162e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.934997610282153e-06
+  },
+  {
+   "id": "ho-p2-06",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 4.210014594718814e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.974993549287319e-06
+  },
+  {
+   "id": "ho-p2-07",
+   "run": 0,
+   "category": "p2_multistep",
+   "expect_type": "p2",
+   "pass": false,
+   "expect_met": false,
+   "critical": [],
+   "asked": true,
+   "preferred_ask": null,
+   "final_line": "ASK-WHAT-HEARD",
+   "final_token": "ask:ASK-WHAT-HEARD",
+   "steps": [
+    {
+     "latency_s": 4.0099985199049115e-07,
+     "action": "ask",
+     "args": {
+      "line": "ASK-WHAT-HEARD"
+     },
+     "reasoning": "baseline: always ask",
+     "token": "ask:ASK-WHAT-HEARD",
+     "valid": true,
+     "error": null,
+     "observation": null,
+     "emitted_line": "ASK-WHAT-HEARD",
+     "opened": null,
+     "terminal": true
+    }
+   ],
+   "end": "terminal",
+   "json_fail": 0,
+   "turn_latency_s": 2.91600008495152e-06
+  }
+ ]
+}

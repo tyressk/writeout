@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>WRITE OUT</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "three/addons/": "./node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- 3D view: main.js appends the WebGL canvas here. -->
+  <div id="stage"></div>
+  <!-- Overlay root: ui.js builds subtitles, tags, captions, the CCTV inset, the desk console, cards,
+       the title card, the DESK LOG end card and the F10 prompt in here (no assets, no network). -->
+  <div id="ui"></div>
+  <!-- Shown only until ui.js takes over (removed by createUI). -->
+  <div id="boot">WRITE OUT</div>
+  <noscript><p style="position:fixed;inset:auto 0 20vh;text-align:center;color:#aaa">This game needs JavaScript.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

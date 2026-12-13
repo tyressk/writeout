@@ -1,0 +1,23 @@
+CER by input kind (variant ours; crossout scored tolerant of the struck word)
+kind               raw  size448_only    fx08_at960           d04           d08
+crop             0.000         0.000         0.000         0.000         0.127
+photo            0.258         0.258         0.310         0.310         0.955
+frame            0.041         0.063         0.305         0.275         0.840
+syn              0.006         0.006         0.012         0.006         0.050
+synx             0.000         0.000         0.000         0.000         0.000
+raw photo/simple 'go back'
+raw crop/simple 'go back'
+raw photo/indirect "don't trust the door"
+raw crop/indirect "don't trust the door\nwith the flickering light,\ntake the sec"
+raw photo/scribble 'Give him the'
+raw crop/scribble 'Give him the\nmoney'
+raw photo/crossout 'Take the right left\npath'
+raw crop/crossout 'Take the right left\npath'
+d08 photo/simple 'THE'
+d08 crop/simple 'go back'
+d08 photo/indirect 'n'
+d08 crop/indirect "don't trust the door\nwith the fiddling fight,\ntake the secon"
+d08 photo/scribble 'Notebook'
+d08 crop/scribble 'Give him the\nmoney'
+d08 photo/crossout '的'
+d08 crop/crossout 'take the target off'

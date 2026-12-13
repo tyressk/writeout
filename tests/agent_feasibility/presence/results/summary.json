@@ -1,0 +1,202 @@
+{
+ "V1_hi": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.4545,
+  "p90_s": 0.709,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V1_lo": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.3315,
+  "p90_s": 0.585,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V1g_hi": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.4575,
+  "p90_s": 0.507,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V1g_lo": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.35,
+  "p90_s": 0.408,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V2_hi": {
+  "acc": 0.9838709677419355,
+  "n": 62,
+  "median_s": 0.529,
+  "p90_s": 0.612,
+  "confusion": {
+   "nothing->nothing": 17,
+   "nothing->note": 1,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V2_lo": {
+  "acc": 0.9838709677419355,
+  "n": 62,
+  "median_s": 0.475,
+  "p90_s": 0.6,
+  "confusion": {
+   "nothing->nothing": 17,
+   "nothing->note": 1,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V3_hi": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.75,
+  "p90_s": 0.942,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V3_lo": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.434,
+  "p90_s": 0.51,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V4_hi": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.5635,
+  "p90_s": 0.748,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ },
+ "V4_lo": {
+  "acc": 1.0,
+  "n": 62,
+  "median_s": 0.484,
+  "p90_s": 0.689,
+  "confusion": {
+   "nothing->nothing": 18,
+   "nothing->note": 0,
+   "nothing->gesture": 0,
+   "nothing->PARSE_ERROR": 0,
+   "note->nothing": 0,
+   "note->note": 20,
+   "note->gesture": 0,
+   "note->PARSE_ERROR": 0,
+   "gesture->nothing": 0,
+   "gesture->note": 0,
+   "gesture->gesture": 24,
+   "gesture->PARSE_ERROR": 0
+  }
+ }
+}

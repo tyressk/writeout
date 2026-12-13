@@ -1,0 +1,2570 @@
+{
+ "samp#0": {
+  "summary": {
+   "frames": {
+    "acc": "77/84",
+    "real": "71/72",
+    "per_set": {
+     "thumbsup": 6,
+     "thumbsup~mirror": 6,
+     "sideways": 6,
+     "sideways~mirror": 6,
+     "thumbsdown_syn": 6,
+     "thumbsdown_syn~mirror": 0,
+     "nod": 6,
+     "nod~mirror": 6,
+     "shake": 6,
+     "shake~mirror": 6,
+     "fingers3": 6,
+     "fingers3~mirror": 6,
+     "fingers10": 6,
+     "fingers10~mirror": 5
+    }
+   },
+   "burst": {
+    "acc": "62/84",
+    "real": "59/72",
+    "per_set": {
+     "thumbsup": 4,
+     "thumbsup~mirror": 4,
+     "sideways": 6,
+     "sideways~mirror": 5,
+     "thumbsdown_syn": 3,
+     "thumbsdown_syn~mirror": 0,
+     "nod": 6,
+     "nod~mirror": 6,
+     "shake": 6,
+     "shake~mirror": 6,
+     "fingers3": 4,
+     "fingers3~mirror": 5,
+     "fingers10": 4,
+     "fingers10~mirror": 3
+    }
+   },
+   "lat_frame_median": 0.806,
+   "lat_burst3_median": 1.701
+  },
+  "raw": {
+   "frames": {
+    "thumbsup": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand.",
+      "secs": 0.538703883998096,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand.",
+      "secs": 0.4512432510018698,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand",
+      "secs": 0.47906484899431234,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 2,
+      "desc": "The person is giving a thumbs-up with their right hand, index and middle fingers extended upward.",
+      "secs": 0.6387222160046804,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, with the thumb extended upward and the index, middle, and ring f",
+      "secs": 0.9970893639983842,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand",
+      "secs": 0.40168024900049204,
+      "think": ""
+     }
+    ],
+    "thumbsup~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up gesture with their right hand",
+      "secs": 0.539817837998271,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand. Their thumb is extended upward, and the index, middle, ring, and",
+      "secs": 0.6339947169981315,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up gesture with their right hand, making the thumb visible and raised.",
+      "secs": 0.5234072860039305,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up gesture with their right hand, which is in the foreground of the webcam frame.",
+      "secs": 0.6022635199988144,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, positioned in front of their face.",
+      "secs": 0.45822776300337864,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, which is in the foreground of the frame. ",
+      "secs": 0.8522440239976277,
+      "think": ""
+     }
+    ],
+    "sideways": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 2,
+      "desc": "The person is making a fist with their right hand, pressing their index and middle fingers together in front of their fa",
+      "secs": 0.9322057870012941,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 1,
+      "desc": "The person's right hand is raised in front of their face, with the palm facing forward and fingers extended, forming a t",
+      "secs": 0.9699813530023675,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "The person is holding up a pink, elongated object (possibly a finger or toy) between their fingers, with the thumb and i",
+      "secs": 0.8960641350058722,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 1,
+      "desc": "The person is holding a pink, curved object (possibly a finger or a toy) in front of their face, with their right hand p",
+      "secs": 0.6773337020058534,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "The person is holding up a pink, curved object (possibly a toy or finger) in front of their face, with their thumb and i",
+      "secs": 1.118060685999808,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 2,
+      "desc": "The person is holding a pink, oval-shaped object (possibly a toy or piece of fabric) between their index and middle fing",
+      "secs": 0.824627504000091,
+      "think": ""
+     }
+    ],
+    "sideways~mirror": [
+     {
+      "gesture": "pointing_left",
+      "fingers": 1,
+      "desc": "The person is making a gesture with their right hand, pointing directly at the camera with the index finger extended.",
+      "secs": 0.8917479219962843,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is making a gesture with their right hand, extending their thumb forward and the other fingers curled inward,",
+      "secs": 1.0026675879998947,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is holding up their right hand with the thumb extended forward, making a 'number two' or similar gesture,",
+      "secs": 0.9388615580028272,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 1,
+      "desc": "The person is making a gesture with their right hand, extending their index finger outward while the other fingers are c",
+      "secs": 0.8754698729972006,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 2,
+      "desc": "The person is holding up their right hand, with the thumb and index finger extended forward, making a thumbs-up gesture.",
+      "secs": 0.8108491789971595,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is holding their right hand up, with the index finger extended and slightly forward, in a thumbs-down or gest",
+      "secs": 0.777242998003203,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn": [
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "A hand is shown making a thumbs-up or pointing-down gesture with the thumb extended downward.",
+      "secs": 0.8072660590041778,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person's hand is giving a thumbs-down gesture.",
+      "secs": 0.5433731879966217,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person\u2019s hand is giving a thumbs-up gesture.",
+      "secs": 0.5897898049952346,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "A hand is visible giving a thumbs-down gesture.",
+      "secs": 0.5572056879973388,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person's hand is visible in the inset, making a thumb-down gesture.",
+      "secs": 0.5243273930027499,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person's hand is giving a thumbs-down gesture.",
+      "secs": 0.6173618800021359,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's right hand is visible in the inset; it is making a thumbs-up gesture.",
+      "secs": 0.6447230339981616,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "the person's right hand is visible in the inset, giving a thumbs-up",
+      "secs": 0.5714876320053008,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's hand is visible in the inset image, giving a thumbs-up gesture.",
+      "secs": 0.5786626859990065,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up gesture with their right hand.",
+      "secs": 0.47842536000098335,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's hand is giving a thumbs-up gesture.",
+      "secs": 0.5096810200047912,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's right hand is visible in the inset; it is giving a thumbs-up gesture.",
+      "secs": 0.5404797380033415,
+      "think": ""
+     }
+    ],
+    "nod": [
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be seated or facing forward with no hands in view.",
+      "secs": 0.9212673709989758,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at chest level with no hands shown.",
+      "secs": 0.4672597540047718,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "Hands are not visible in the frame; person is facing forward with a neutral posture.",
+      "secs": 0.6141170029950445,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the webcam frame. The image shows the person's face and upper torso, but no hands ",
+      "secs": 1.1860766310055624,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; the image only shows the person's face and upper torso, with a wall and",
+      "secs": 0.9398695339987171,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person is looking directly at the camera; their hands are not visible in the frame.",
+      "secs": 0.9071831710025435,
+      "think": ""
+     }
+    ],
+    "nod~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; the image only shows the person from the chest up, facing forward.",
+      "secs": 0.6729916549957125,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible; they appear to be at the bottom of the frame with no hands shown.",
+      "secs": 0.5711083360001794,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame.",
+      "secs": 0.5770956650012522,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the image; they appear to be at their chest or level, with no hands in view.",
+      "secs": 0.988102176997927,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "no hands visible; person is facing forward with arms likely at sides or down",
+      "secs": 0.5378969199955463,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "No hands visible in the frame.",
+      "secs": 0.7118167169974186,
+      "think": ""
+     }
+    ],
+    "shake": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at a natural, neutral position, likely holding the we",
+      "secs": 0.6827876050010673,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the webcam frame.",
+      "secs": 0.7506679040016024,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame. The image focuses on the face and upper torso, with the background show",
+      "secs": 1.2468044060005923,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "person's hands are not visible in the frame; the image shows the person's face and upper torso against a wall with a con",
+      "secs": 0.7815766670028097,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at the bottom of the image, likely holding the camera",
+      "secs": 0.924572192998312,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "no hands are visible; the person is seated, facing forward, with hands likely at sides or out of frame",
+      "secs": 0.7176813839978422,
+      "think": ""
+     }
+    ],
+    "shake~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the webcam frame. They appear to be at their chest or shoulders, with no hands in ",
+      "secs": 0.9206200939952396,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at or near chest level, possibly holding the webcam o",
+      "secs": 0.5695408280007541,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s hands are not visible in the frame; they appear to be seated or at rest, with no hands in view.",
+      "secs": 0.4632631010026671,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person is sitting in front of a wall with a control panel and light switch; their hands are not visible, so they are",
+      "secs": 0.7138609039975563,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person is sitting in front of a wall with a device and a switch; their hands are not visible in the frame.",
+      "secs": 0.6982520050005405,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the webcam frame; they are likely at the bottom of the frame or out of view.",
+      "secs": 0.9058949760001269,
+      "think": ""
+     }
+    ],
+    "fingers3": [
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 2,
+      "desc": "The person is making a peace sign with their right hand, holding up two fingers (the middle and index) in a V-shape.",
+      "secs": 1.1803404169986607,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, showing three fingers extended upward.",
+      "secs": 0.7930487939956947,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a peace sign with their hand, showing three fingers (index, middle, and ring) raised.",
+      "secs": 1.8789354789987556,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, extending three fingers upward.",
+      "secs": 0.8131926399946678,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, extending three fingers upward.",
+      "secs": 1.26505191999604,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a peace sign with their right hand, with the index, middle, and ring fingers raised.",
+      "secs": 1.3300686579968897,
+      "think": ""
+     }
+    ],
+    "fingers3~mirror": [
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, showing three fingers upright.",
+      "secs": 0.7499884220014792,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, extending three fingers upward.",
+      "secs": 1.5035973190024379,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a gesture with their hand, specifically holding up three fingers.",
+      "secs": 0.8039993249985855,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a gesture with their right hand, holding up three fingers",
+      "secs": 0.8783770410009311,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, extending three fingers upward.",
+      "secs": 1.0567618040004163,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is holding up three fingers in front of them, with the other two fingers extended.",
+      "secs": 1.1021849890021258,
+      "think": ""
+     }
+    ],
+    "fingers10": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is facing the camera with both hands extended forward, palms outward, displaying fingers.",
+      "secs": 1.4795605580002302,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward, displaying all fingers open",
+      "secs": 0.9700278529999196,
+      "think": ""
+     },
+     {
+      "gesture": "shaking_head_no",
+      "fingers": 10,
+      "desc": "The person has both hands extended forward, palms facing slightly inward, with fingers spread open.",
+      "secs": 1.4963997080049012,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, with palms facing slightly outward and fingers spread.",
+      "secs": 1.4835952409994206,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is facing the camera with both hands raised in front of their face, palms outward, showing all fingers.",
+      "secs": 0.7999694480022299,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 10,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward, displaying five fingers on each hand.",
+      "secs": 0.9407773350030766,
+      "think": ""
+     }
+    ],
+    "fingers10~mirror": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 10,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward, displaying their fingers.",
+      "secs": 1.2410747930043726,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, palms facing slightly inward, with fingers spread.",
+      "secs": 1.053908276000584,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 10,
+      "desc": "The person is holding up both hands in front of their face with palms facing forward, showing all fingers extended.",
+      "secs": 2.0063159029959934,
+      "think": ""
+     },
+     {
+      "gesture": "shaking_head_no",
+      "fingers": 10,
+      "desc": "The person is holding up both hands forward, palms facing slightly inward, with fingers spread. Their palms are visible ",
+      "secs": 1.5166205220011761,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 4,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward and fingers spread. ",
+      "secs": 1.6237060630010092,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person holds up both hands forward, with palms facing slightly inward, fingers spread wide.",
+      "secs": 1.3520939540030668,
+      "think": ""
+     }
+    ]
+   },
+   "burst": {
+    "thumbsup": [
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "The person in all three frames maintains a similar pose: wearing glasses, with short dark hair, and giving a thumbs-up. ",
+      "secs": 1.4992516130005242,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's head remains mostly still, with slight movement; the hand (left) shows a consistent thumbs-up gesture acros",
+      "secs": 1.1182436410017544,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, with short dark hair. In each frame, their right han",
+      "secs": 2.269424171994615,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In all three frames, the person remains in the same position: facing forward, wearing glasses, with their right hand rai",
+      "secs": 2.6477650119995815,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "In the first frame, the person has a slight head tilt and is not giving a clear hand gesture. In the second frame, their",
+      "secs": 1.797525317997497,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person\u2019s head remains relatively static across the frames, with slight movement in hair position. Their hand \u2014 a thu",
+      "secs": 1.5486171660013497,
+      "think": ""
+     }
+    ],
+    "thumbsup~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person is stationary, wearing glasses, and giving a thumbs-up gesture with their right hand. Th",
+      "secs": 1.9142183360017953,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person remains mostly facing forward with a slight change in head position. In each frame, thei",
+      "secs": 2.130037379996793,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the sequence of three webcam frames, the person remains mostly stationary, with slight head movement. In each frame, ",
+      "secs": 2.448276088005514,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person\u2019s head remains relatively still across the frames, with slight movement in hair position. The hand (right) is",
+      "secs": 2.231521228000929,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "The person\u2019s head remains relatively steady in the three frames; slight movement is visible as the camera captures them.",
+      "secs": 2.186665538996749,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the first frame, the person is looking slightly to the left, wearing glasses, with a hand giving a thumbs-up near the",
+      "secs": 1.4565612779988442,
+      "think": ""
+     }
+    ],
+    "sideways": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 2,
+      "desc": "Across the three frames, the person remains lying down with a pillow behind their head. Their hand moves in the foregrou",
+      "secs": 1.708469356999558,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 2,
+      "desc": "The person is lying in a bed, wearing a Lacoste t-shirt. Across the three frames, their head is slightly shifted, and th",
+      "secs": 1.930369993999193,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 1,
+      "desc": "In the three frames, the person is lying down, wearing a Lacoste t-shirt, with their head resting on a pillow. In each f",
+      "secs": 1.6796431440016022,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 2,
+      "desc": "In the three frames, the person is lying down, wearing a Lacoste t-shirt. In each frame, they hold up a pink, oval-shape",
+      "secs": 1.8805431419968954,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 0,
+      "desc": "In the three frames, the person is lying down, wearing a Lacoste t-shirt. In each frame, they raise their right hand wit",
+      "secs": 2.1817008490033913,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 0,
+      "desc": "In the three frames, the person is lying down, wearing a Lacoste shirt, and holding up a pink-fingered object (likely a ",
+      "secs": 1.5278170390010928,
+      "think": ""
+     }
+    ],
+    "sideways~mirror": [
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In all three frames, the person is lying down, wearing a Lacoste shirt, with a pillow behind their head. In each frame, ",
+      "secs": 2.1384201330001815,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "The person remains seated or reclining in the same position across the frames; their head is slightly shifted, and their",
+      "secs": 1.9986568970052758,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 0,
+      "desc": "In the three frames, the person remains seated in the same position, wearing a Lacoste shirt, with a pillow behind their",
+      "secs": 1.9788212679995922,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In all three frames, the person is lying down, wearing a Lacoste shirt, with their head resting on a pillow. They are ma",
+      "secs": 1.8980749580005067,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In all three frames, the person is lying down, wearing a Lacoste shirt, with a pillow behind their head. They are making",
+      "secs": 1.794052596000256,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 0,
+      "desc": "The person is lying in a bed, wearing a Lacoste t-shirt. Across the three frames, they are making a gesture with their r",
+      "secs": 2.0064695089968154,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn": [
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "In the first frame, the person is shown with a thumbs-down gesture partially visible in an inset. The main subject (pers",
+      "secs": 1.8155068559935899,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person is mostly facing forward with glasses and a black shirt, while an inset close-up shows a",
+      "secs": 1.5227789970012964,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the sequence of webcam frames (0.35s apart), the person is in a static position: wearing glasses and a dark shirt, wi",
+      "secs": 1.6578038519946858,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is in a consistent position across frames: wearing glasses, facing forward, with a thumb near their face. The",
+      "secs": 2.0276812440060894,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person is in a webcam sequence: first frame shows part of a device and wall; second frame has the same but slightly ",
+      "secs": 1.70081561999541,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person is in a webcam frame, wearing glasses and looking toward the camera. In the first frame, a hand gives a thumb",
+      "secs": 1.5406309619938838,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person remains mostly stationary, with their head slightly shifting. In the first frame, they w",
+      "secs": 1.5058558660020935,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In the first frame, the person is looking slightly downward, wearing glasses, with a neutral expression. The inset shows",
+      "secs": 1.6815022069931729,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is in a webcam frame, wearing glasses, with a neutral or slightly serious expression. In the second and third",
+      "secs": 1.1787583719997201,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "The person's head remains relatively static across the frames, with slight adjustments in position. The hand in the inse",
+      "secs": 1.2924120039970148,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person remains stationary in the main frame, wearing glasses and a dark shirt. The inset frame shows a close-up of a",
+      "secs": 1.189078213996254,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "In the three frames: the person is in a consistent pose\u2014wearing glasses, looking slightly downward, with their right han",
+      "secs": 1.7822731909982394,
+      "think": ""
+     }
+    ],
+    "nod": [
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person's head remains mostly stationary across the frames, with slight movements such as a slight turn of the hair a",
+      "secs": 1.7335535930033075,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person is facing forward, wearing glasses and a black shirt. Their head is slightly tilted or r",
+      "secs": 1.495082123998145,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s head remains relatively still across the three frames. In the first and second frames, the hair is slightly",
+      "secs": 1.496714722001343,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person's head remains mostly stationary across the frames, with slight movement\u2014specifically, the hair slightly lift",
+      "secs": 1.7020578809970175,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains mostly still, with slight head movement: in the first frame, hair is slig",
+      "secs": 1.1980254390000482,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person's head remains mostly still, with slight movements: in the first frame, hair is slightly",
+      "secs": 1.47130228500464,
+      "think": ""
+     }
+    ],
+    "nod~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains relatively static\u2014no significant head movement. The hands are not visible",
+      "secs": 1.2127401960024145,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s head is slightly shifted between frames: in the first frame, hair is slightly more spread; in the second, h",
+      "secs": 1.6315907949974644,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains mostly stationary, with slight adjustments in head position or expression",
+      "secs": 1.7149237240009825,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "Across the three frames, the person\u2019s head remains relatively steady, with slight head movement or expression change. Ha",
+      "secs": 1.7783316730055958,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s head remains relatively still; there is a slight shift in gaze and expression between frames, with no visib",
+      "secs": 1.8473616299961577,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains relatively still, with slight movement of hair and glasses. The hands are",
+      "secs": 1.64768491799623,
+      "think": ""
+     }
+    ],
+    "shake": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains relatively steady, with slight movement or expression change. Hands are n",
+      "secs": 1.1355015430017374,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person remains facing forward with a relatively unchanged head position. There is slight head m",
+      "secs": 1.6394957320007961,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person remains seated with minimal head movement. From first to second frame, there is slight h",
+      "secs": 1.9458426359997247,
+      "think": ""
+     },
+     {
+      "gesture": "covering_face",
+      "fingers": 0,
+      "desc": "The person\u2019s head remains mostly still; slight movement or adjustment of hair/eyes is visible across frames. Hands are n",
+      "secs": 1.368663703004131,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "Across the three webcam frames, the person\u2019s head remains relatively still, with minor slight movement \u2014 likely due to w",
+      "secs": 1.4073843580044922,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person\u2019s head remains relatively steady in position, with no significant head movement. The per",
+      "secs": 1.9410508069995558,
+      "think": ""
+     }
+    ],
+    "shake~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person remains facing forward with their head slightly adjusted or stationary. Their hair is sl",
+      "secs": 1.8589574029974756,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three webcam frames, the person remains stationary: head position is consistent, glasses are clear, and hands are",
+      "secs": 1.3620769970002584,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains relatively static, with slight natural movement of hair and a very minima",
+      "secs": 1.7008255710024969,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, and appears to be stationary. Their head is slightly",
+      "secs": 1.7678614979959093,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person is sitting facing forward, wearing glasses and a dark shirt. Their head is slightly shif",
+      "secs": 1.6824525320043904,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's head is slightly turned or shifts position slightly between frames, but no significant movement in hands. I",
+      "secs": 1.394884084998921,
+      "think": ""
+     }
+    ],
+    "fingers3": [
+     {
+      "gesture": "none",
+      "fingers": 3,
+      "desc": "The person's head remains stationary, and their hand changes from making one finger slightly bent to forming a peace sig",
+      "secs": 1.321965420997003,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is facing the camera, making a gesture with their hand. Their head remains relatively still, and the hand pos",
+      "secs": 1.8927673290017992,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "In the three webcam frames, the person remains stationary, with their head and hands positioned similarly. The hand gest",
+      "secs": 2.283178177996888,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "Across the three webcam frames (about 0.35 s apart), the person remains mostly stationary: their head is slightly angled",
+      "secs": 1.6531831309985137,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person\u2019s head is slightly angled in the first frame, then turns more forward in the second and third frames. Their h",
+      "secs": 1.4833769280012348,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "In the three frames, the person remains facing forward with a consistent expression. Their head is static; only their ha",
+      "secs": 2.1905225759983296,
+      "think": ""
+     }
+    ],
+    "fingers3~mirror": [
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is in three consecutive frames, showing slight movement: hair slightly repositioned, eyes slightly adjusted, ",
+      "secs": 1.6786083359984332,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 3,
+      "desc": "The person's head remains mostly stationary across the frames, with slight movement in hair position. Their hands remain",
+      "secs": 1.6850009510017117,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "Across the three frames, the person remains mostly stationary, wearing glasses and a dark shirt. In each frame, their he",
+      "secs": 1.7629304259971832,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 3,
+      "desc": "The person\u2019s head remains steady in the same position across all frames, with no movement. The hands remain unchanged \u2014 ",
+      "secs": 3.3775155550029012,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person\u2019s head remains relatively static across the three frames, with slight movement in hair position. The hand \u2014 s",
+      "secs": 1.7033983630026341,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is in three consecutive frames, showing slight changes. In each frame, their head is slightly adjusted, and t",
+      "secs": 2.1127510049991542,
+      "think": ""
+     }
+    ],
+    "fingers10": [
+     {
+      "gesture": "none",
+      "fingers": 5,
+      "desc": "The person remains in the same position: facing forward, with hands raised in front of their face. Their head is slightl",
+      "secs": 2.8783228140018764,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 10,
+      "desc": "In all three frames, the person is facing forward with their hands extended outward, palms up or slightly angled, formin",
+      "secs": 2.030913681999664,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 5,
+      "desc": "In the sequence of three frames, the person remains centered in the frame with their head and hands relatively stationar",
+      "secs": 2.840107286996499,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is facing forward, wearing glasses, with their hands raised in front of them. In each frame, they are showing",
+      "secs": 1.857426051996299,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, with their hands raised in front of their face. The ",
+      "secs": 1.3369810190051794,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person's head remains slightly forward and centered in all frames, with no significant movement. The hands are symme",
+      "secs": 1.3977259650055203,
+      "think": ""
+     }
+    ],
+    "fingers10~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 10,
+      "desc": "The person\u2019s head remains stationary, and their hands remain in the same position with palms forward. The gesture does n",
+      "secs": 1.2292107089961064,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 5,
+      "desc": "In the three frames, the person remains centered, with their head and hands stationary. The hands are raised in front of",
+      "secs": 1.4805483300006017,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 10,
+      "desc": "In the three frames, the person remains centered, with their head and hands stationary. In each frame, they extend both ",
+      "secs": 1.6459258319955552,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 5,
+      "desc": "The person remains in the same position with their head and hands. Their hands are extended forward, palms facing outwar",
+      "secs": 1.6764963530004025,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 10,
+      "desc": "In all three frames, the person is facing forward with both hands raised in front of their face, palms outward, showing ",
+      "secs": 1.6813157490032609,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 5,
+      "desc": "Across the three frames (0.35 s apart), the person remains facing forward with hands raised. In each frame, both hands a",
+      "secs": 2.083442486997228,
+      "think": ""
+     }
+    ]
+   }
+  }
+ },
+ "samp#1": {
+  "summary": {
+   "frames": {
+    "acc": "78/84",
+    "real": "72/72",
+    "per_set": {
+     "thumbsup": 6,
+     "thumbsup~mirror": 6,
+     "sideways": 6,
+     "sideways~mirror": 6,
+     "thumbsdown_syn": 6,
+     "thumbsdown_syn~mirror": 0,
+     "nod": 6,
+     "nod~mirror": 6,
+     "shake": 6,
+     "shake~mirror": 6,
+     "fingers3": 6,
+     "fingers3~mirror": 6,
+     "fingers10": 6,
+     "fingers10~mirror": 6
+    }
+   },
+   "burst": {
+    "acc": "69/84",
+    "real": "68/72",
+    "per_set": {
+     "thumbsup": 5,
+     "thumbsup~mirror": 4,
+     "sideways": 6,
+     "sideways~mirror": 6,
+     "thumbsdown_syn": 1,
+     "thumbsdown_syn~mirror": 0,
+     "nod": 6,
+     "nod~mirror": 6,
+     "shake": 6,
+     "shake~mirror": 6,
+     "fingers3": 6,
+     "fingers3~mirror": 6,
+     "fingers10": 6,
+     "fingers10~mirror": 5
+    }
+   },
+   "lat_frame_median": 0.975,
+   "lat_burst3_median": 1.569
+  },
+  "raw": {
+   "frames": {
+    "thumbsup": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand.",
+      "secs": 0.9630216709992965,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand.",
+      "secs": 0.8429361810049159,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand",
+      "secs": 0.7101358560030349,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, as if indicating approval or positivity.",
+      "secs": 0.8799158800029545,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand.",
+      "secs": 0.6976361740016728,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, index finger extended upward.",
+      "secs": 1.5168235730016022,
+      "think": ""
+     }
+    ],
+    "thumbsup~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, positioned in front of their face. Their thumb is extended upwar",
+      "secs": 1.6314426280005137,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, which is in the foreground.",
+      "secs": 0.7180821580041084,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand, positioned in front of their face. The thumb is extended upward,",
+      "secs": 1.4784084299972164,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand",
+      "secs": 1.134400845003256,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up gesture with their right hand, positioned in front of their face.",
+      "secs": 1.2682484089964419,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is giving a thumbs-up with their right hand.",
+      "secs": 0.9134065980033483,
+      "think": ""
+     }
+    ],
+    "sideways": [
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "The person is holding up a pink object (likely a finger or toy) with their right hand, extending it in front of their fa",
+      "secs": 1.5182607550013927,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 0,
+      "desc": "The person is holding a pink object (possibly a finger or toy) in front of their face, with their right hand clenched in",
+      "secs": 1.1773498580005253,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "The person is holding up their right hand with the index and middle fingers extended, forming a V-shape or 'number two' ",
+      "secs": 0.8958867020046455,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "The person is holding up their right hand in a fist, forming a thumb and pinky, with the middle and ring fingers wrapped",
+      "secs": 1.652005617004761,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "The person is holding up a pink, elongated object (possibly a toy or finger) between their thumb and index finger, parti",
+      "secs": 1.3049552309967112,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is holding up a finger in front of their face, with the palm facing outward, creating a visual effect.",
+      "secs": 1.09479865499452,
+      "think": ""
+     }
+    ],
+    "sideways~mirror": [
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person is making a gesture with their right hand, thumb extended forward and fingers curled inward, as if showing a ",
+      "secs": 0.8343583059977391,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person is holding up their right hand, with the thumb extended forward and the fingers curled or closed, making a th",
+      "secs": 0.9779010610000114,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 1,
+      "desc": "The person is holding up their right hand, extending their index finger forward in a thumbs-up or pointing gesture.",
+      "secs": 1.184413963004772,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is holding up their hand with the thumb extended forward, making a gesture.",
+      "secs": 1.1437615209943033,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is holding up their right hand with the thumb extended and the fingers curled, forming a thumb-down or thumbs",
+      "secs": 1.9616175689952797,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person is holding up their right hand, with the index finger extended forward in front of their face. The other fing",
+      "secs": 0.8909689370048,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's hand is visible in a close-up, giving a thumbs-up gesture.",
+      "secs": 0.689891105001152,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 0,
+      "desc": "thumb down; hand is close to face",
+      "secs": 0.9250675250004861,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person\u2019s hand is visible in the inset, giving a thumbs-down gesture.",
+      "secs": 0.6379545329982648,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person\u2019s hand is visible in the inset, making a gesture with fingers extended toward the camera.",
+      "secs": 0.7862551459984388,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "The person's hand is giving a thumbs-down gesture.",
+      "secs": 0.7833180660018115,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "One hand is visible in the inset; it\u2019s making a thumbs-down or similar gesture with the thumb extended downward.",
+      "secs": 0.7765893960022368,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "A hand is giving a thumbs-up gesture, with the thumb extended upward and the other fingers folded or down.",
+      "secs": 0.8103926440016949,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's hand is giving a thumbs-up gesture.",
+      "secs": 1.0945850099960808,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's right hand is visible in the inset, giving a thumbs-up gesture.",
+      "secs": 0.6816051920031896,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 2,
+      "desc": "The person's hand is extended with the thumb and index finger raised, giving a thumbs-up gesture.",
+      "secs": 0.8690658490013448,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's hand is giving a thumbs-up gesture.",
+      "secs": 1.0414428709991626,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "A hand is giving a thumbs-up gesture",
+      "secs": 0.5837153519969434,
+      "think": ""
+     }
+    ],
+    "nod": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at rest, likely not holding anything.",
+      "secs": 0.7002621020001243,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person appears to be sitting in front of a wall with a control panel and light switch above. Their hands are not vis",
+      "secs": 1.412637902001734,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at chest level or out of view.",
+      "secs": 1.3304081960013718,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person has their hands not visible in the frame; they appear to be sitting with no hands in view.",
+      "secs": 0.8306272990012076,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person\u2019s hands are not visible in the frame; they appear to be at waist level, likely holding the camera or device f",
+      "secs": 1.0318183830022463,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame.",
+      "secs": 0.9472454400020069,
+      "think": ""
+     }
+    ],
+    "nod~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at the bottom of the image, likely resting or out of ",
+      "secs": 1.3455619219967048,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be seated or at rest with no hands shown.",
+      "secs": 1.3693920229998184,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s hands are not visible; they appear to be at chest level with no hand movement.",
+      "secs": 0.7780802950001089,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; the image shows only the upper body and face. No hand gestures are pres",
+      "secs": 1.5003600860000006,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s hands are not visible in the frame; they appear to be at chest level or out of view. Since hands are not sh",
+      "secs": 0.6871125489997212,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s hands are not visible in the frame; they appear to be at chest level with arms likely resting or down.",
+      "secs": 1.1460586589964805,
+      "think": ""
+     }
+    ],
+    "shake": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person has their hands not visible in the frame. They appear to be facing forward with no hands shown.",
+      "secs": 0.9464797229957185,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "Hands are not visible; the person is facing forward with no hands in frame.",
+      "secs": 1.4440752849986893,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the image; they appear to be at or near chest level, likely not holding anything.",
+      "secs": 2.2535302420001244,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at rest or out of view. Since hands are not shown, no",
+      "secs": 1.0288612249933067,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person is sitting in front of a wall with a device and switch; hands are not visible. No hand gestures are present.",
+      "secs": 1.207812346998253,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s hands are not visible in the image; they are likely at their chest or out of frame.",
+      "secs": 1.1339900759994634,
+      "think": ""
+     }
+    ],
+    "shake~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person is facing forward, likely at a webcam, with no hands visible in the frame.",
+      "secs": 0.8913605289999396,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at chest level, likely holding the webcam or camera.",
+      "secs": 0.5597408940011519,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person is looking straight at the camera, with no visible hands in the frame. Their arms appear to be resting at the",
+      "secs": 1.4156087139999727,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame. They appear to be either at their chest or out of view. Since no hands ",
+      "secs": 1.286321613995824,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's hands are not visible in the frame; they appear to be at chest level or out of view.",
+      "secs": 0.803940143006912,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "No hands are visible in the frame. The person is sitting in front of a wall with a control panel and switch.",
+      "secs": 1.106560738000553,
+      "think": ""
+     }
+    ],
+    "fingers3": [
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, showing three fingers extended upward. Their other fingers ar",
+      "secs": 0.6893186769957538,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is making a gesture with their right hand, extending three fingers upward.",
+      "secs": 1.1467639469992719,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with three fingers raised, holding up the middle and index fingers, while the other ",
+      "secs": 0.9100517219994799,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, positioning three fingers upright and one finger bent or redu",
+      "secs": 0.9383407120039919,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, forming three distinct fingers upright. Their other fingers a",
+      "secs": 1.0413711740038707,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person is making a gesture with their right hand, extending three fingers upward.",
+      "secs": 0.6178412460067193,
+      "think": ""
+     }
+    ],
+    "fingers3~mirror": [
+     {
+      "gesture": "pointing_left",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, displaying three fingers upward.",
+      "secs": 0.6363462980007171,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 3,
+      "desc": "The person is making a gesture with their right hand, holding up three fingers.",
+      "secs": 1.8957588449993636,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, showing three fingers extended forward.",
+      "secs": 0.9947047329987981,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 3,
+      "desc": "The person is holding up their hand in front of the camera, with three fingers extended.",
+      "secs": 0.7675970970012713,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 3,
+      "desc": "The person is making a hand gesture with their right hand, extending three fingers upward.",
+      "secs": 0.7019153150031343,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person is holding up their hands in front of the camera, with three fingers extended. Their other fingers are curled",
+      "secs": 0.8806428609968862,
+      "think": ""
+     }
+    ],
+    "fingers10": [
+     {
+      "gesture": "pointing_left",
+      "fingers": 5,
+      "desc": "The person holds up both hands with palms facing forward, displaying fingers.",
+      "secs": 0.9715106939984253,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, palms facing slightly inward, with fingers spread.",
+      "secs": 1.0790037920014584,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward, displaying fingers spread.",
+      "secs": 0.8368108319991734,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is facing the camera, holding up both hands with palms forward. Their fingers are spread out.",
+      "secs": 1.0944047019947902,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 5,
+      "desc": "The person is holding up both hands in front of their face, with palms facing forward and fingers extended.",
+      "secs": 1.1822262339992449,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 10,
+      "desc": "The person is holding up both hands forward with palms facing slightly inward, showing five fingers on each hand.",
+      "secs": 0.8902195979972021,
+      "think": ""
+     }
+    ],
+    "fingers10~mirror": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, with palms facing slightly outward and fingers spread",
+      "secs": 0.9341643590014428,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 5,
+      "desc": "The person is facing the camera with both hands extended forward, palms outward, as if showing or gesturing.",
+      "secs": 0.9267158920047223,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 10,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward and fingers spread wide.",
+      "secs": 1.788242082002398,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person has both hands raised in front of their face, with palms facing forward and fingers spread out. The hands are",
+      "secs": 1.3679521219964954,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward and fingers extended. The thumbs are like",
+      "secs": 1.988172465004027,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is holding up both hands forward, with palms facing slightly inward and fingers spread. The hands are positio",
+      "secs": 1.5066688459992292,
+      "think": ""
+     }
+    ]
+   },
+   "burst": {
+    "thumbsup": [
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In the three webcam frames, the person is facing forward, wearing glasses. The hand is raised in a thumbs-up gesture. Ac",
+      "secs": 2.2304454629993415,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person\u2019s head remains relatively still, with slight movement of hair, and their hand gives a thumbs-up gesture. In e",
+      "secs": 1.6652586970012635,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person remains facing forward with a slight change in head position and expression. The hand mo",
+      "secs": 1.233645920001436,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person's head remains relatively still across the frames, with slight movement of hair and face. The hand (left hand",
+      "secs": 3.176363582002523,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, and giving a thumbs-up gesture with their right hand",
+      "secs": 1.5012966729991604,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, and giving a thumbs-up gesture with their right hand",
+      "secs": 1.6242559010061086,
+      "think": ""
+     }
+    ],
+    "thumbsup~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person remains facing forward in all frames; their head is steady, and the hand moves slightly. The gesture changes ",
+      "secs": 1.5995358699947246,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person remains centered in the frame, wearing glasses and a dark shirt. Across the time order, ",
+      "secs": 1.3666467479997664,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 0,
+      "desc": "In the three frames, the person remains mostly centered, with slight head movement and a hand gesture. Across the time o",
+      "secs": 1.564908202002698,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 4,
+      "desc": "The person remains in the same position, with their head and upper body unchanged across the frames. Their hand moves sl",
+      "secs": 1.5236499249949702,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person is facing forward, wearing glasses, and giving a thumbs-up. Their head is slightly adjus",
+      "secs": 1.6124655029998394,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In the three frames, the person\u2019s head remains relatively fixed in position, with slight movement of hair and glasses. T",
+      "secs": 1.5104378049945808,
+      "think": ""
+     }
+    ],
+    "sideways": [
+     {
+      "gesture": "pointing_left",
+      "fingers": 0,
+      "desc": "In the three frames, the person is lying down, wearing a Lacoste t-shirt. Across the time order, their hand moves: first",
+      "secs": 1.3341113019996556,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 0,
+      "desc": "The person is lying down, wearing a Lacoste t-shirt. Across the three frames, their head is slightly shifted, and they r",
+      "secs": 1.3850524350054911,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 1,
+      "desc": "In the first frame, the person is lying down with their hand forming a distinct shape in front of their face. In the sec",
+      "secs": 1.4128263389939093,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "In the three frames, the person is lying down with their head resting on a pillow. In each frame, they raise their right",
+      "secs": 2.3649601799988886,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 2,
+      "desc": "In the three frames, the person remains lying down with a pillow behind their head. Their hand moves in sequence: first,",
+      "secs": 2.3320969579945086,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 0,
+      "desc": "In the three frames, the person is lying down, wearing a Lacoste t-shirt, with their head resting on a pillow. In each f",
+      "secs": 2.232211606002238,
+      "think": ""
+     }
+    ],
+    "sideways~mirror": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 1,
+      "desc": "In the three webcam frames (0.35s apart), the person is lying down, wearing a Lacoste shirt, with a pillow behind their ",
+      "secs": 1.688505277998047,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 1,
+      "desc": "In all three frames, the person is lying down, wearing a Lacoste shirt, with a hand forming a gesture in front of their ",
+      "secs": 1.684007258998463,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 1,
+      "desc": "In the three frames, the person remains in the same position: lying down on a bed with a pillow, wearing a Lacoste t-shi",
+      "secs": 1.4475819729996147,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 1,
+      "desc": "In the first frame, the person is lying down, wearing a Lacoste shirt, with their head resting on a pillow. They are mak",
+      "secs": 1.5401622779972968,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person remains in the same position: lying down with a pillow behind their head, wearing a Lacoste t-shirt. Their fa",
+      "secs": 1.5048936320017674,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 1,
+      "desc": "In the first frame, the person is lying down, wearing a Lacoste shirt, with their right hand forming a fist near their f",
+      "secs": 1.2988350239975262,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the sequence of three frames: the person is facing forward, wearing glasses and a black shirt, with a split image on ",
+      "secs": 1.3832083529996453,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_down",
+      "fingers": 1,
+      "desc": "In the three frames, the person is seated facing forward, wearing glasses and a black shirt. In the first frame, their h",
+      "secs": 1.2413526820018888,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the first frame, the person\u2019s head is visible on the right, and the inset shows a hand giving a thumbs-up. In the sec",
+      "secs": 1.398179413001344,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "In the sequence of three frames, the main person remains relatively still, with only slight head movement. The inset clo",
+      "secs": 2.322412617999362,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 1,
+      "desc": "The person remains facing forward, with a slight shift in head position between frames. The inset image shows a hand mak",
+      "secs": 2.8551692180044483,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the sequence, the person remains in the same position\u2014head and glasses are stationary, while the inset image shows a ",
+      "secs": 1.5340790979971644,
+      "think": ""
+     }
+    ],
+    "thumbsdown_syn~mirror": [
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "The person remains in a similar position with glasses and a dark shirt; their head is slight. The inset image shows a ha",
+      "secs": 1.6370884379939525,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person is in a consistent position: wearing glasses and a dark shirt, with their head slightly ",
+      "secs": 1.872937747000833,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the first frame, the person is looking slightly to the right with glasses on. In the second frame, their head is turn",
+      "secs": 1.7936033320002025,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person remains mostly stationary, with slight head movement and a direct gaze. The inset image ",
+      "secs": 1.4567373410027358,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person is in a consistent position: wearing glasses and a dark shirt, seated against a wall. Th",
+      "secs": 1.6201845969990245,
+      "think": ""
+     },
+     {
+      "gesture": "thumbs_up",
+      "fingers": 1,
+      "desc": "In the three frames, the person is seated facing forward. The main frame shows them with glasses, partially covering the",
+      "secs": 1.4195164349948755,
+      "think": ""
+     }
+    ],
+    "nod": [
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person's head remains relatively still across the frames, with slight movements such as a shift in hair position. Th",
+      "secs": 2.801031522001722,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person remains relatively static across the frames, with only slight head movement. The head is slightly turned or a",
+      "secs": 2.476084821995755,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains mostly steady, with slight natural movement of hair and forehead. The per",
+      "secs": 2.3444305160010117,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person\u2019s head remains relatively still, with slight movements\u2014likely due to webcam framing or m",
+      "secs": 2.065101053995022,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's head remains relatively still; slight movement in hair is visible. In the first frame, hair is slightly tou",
+      "secs": 1.4178665520012146,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person is facing forward, wearing glasses and a black shirt. Their head is slightly moving or a",
+      "secs": 1.5596615030008252,
+      "think": ""
+     }
+    ],
+    "nod~mirror": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person is seated in the same position, facing forward. His head remains relatively steady, with",
+      "secs": 1.4129711749992566,
+      "think": ""
+     },
+     {
+      "gesture": "covering_face",
+      "fingers": 0,
+      "desc": "The person's head remains relatively still across the three frames, with slight movements such as a nod or adjustment of",
+      "secs": 2.0516932960017584,
+      "think": ""
+     },
+     {
+      "gesture": "waving",
+      "fingers": 0,
+      "desc": "The person remains facing forward with minimal head movement, slight adjustments in gaze or expression; hands are not vi",
+      "secs": 1.6073599369992735,
+      "think": ""
+     },
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person's head remains relatively still; slight movement in hair and head angle is visible across frames, with no han",
+      "secs": 1.1638131809959305,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's head remains mostly still; slight movement of hair and head position is visible across frames. Hands are no",
+      "secs": 1.89577322799596,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's head remains relatively still across the three frames. There is a slight shift in head position and angle, ",
+      "secs": 2.107297164002375,
+      "think": ""
+     }
+    ],
+    "shake": [
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person is seated facing forward, wearing glasses and a dark shirt. Their head is slightly tilte",
+      "secs": 1.508513122003933,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s head remains relatively stationary across the three frames; there is a slight movement or shift in gaze, bu",
+      "secs": 1.2684734889990068,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person remains stationary in the center of the frame across the three frames. There is no movement or change in head",
+      "secs": 1.7627434489986626,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In the three frames, the person remains in the same position: facing forward, wearing glasses, with no change in head or",
+      "secs": 1.257333955996728,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "In all three frames, the person is sitting facing forward, with no significant movement of their head or hands. The head",
+      "secs": 2.330087173002539,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s head remains relatively static across the three frames; there is minimal movement\u2014only slight adjustments i",
+      "secs": 2.1966010780015495,
+      "think": ""
+     }
+    ],
+    "shake~mirror": [
+     {
+      "gesture": "nodding_yes",
+      "fingers": 0,
+      "desc": "The person remains stationary in the center of the frame. In all three frames, their head is slightly adjusted or shifte",
+      "secs": 1.3038445139973192,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person\u2019s head is slightly shifted between frames: in the first, hair is slightly more back; in the second, head turn",
+      "secs": 1.2729316589975497,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's head is slightly tilted in the first frame, then it remains relatively still in the second and third frames",
+      "secs": 1.024926466998295,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "The person's head is slightly tilted slightly downward and forward in all three frames. The hair appears to be moving sl",
+      "secs": 1.393634348998603,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 0,
+      "desc": "Across the three frames, the person\u2019s head is slightly adjusted\u2014closer or changing angle slightly\u2014with no significant mo",
+      "secs": 1.2034038700003293,
+      "think": ""
+     },
+     {
+      "gesture": "covering_face",
+      "fingers": 0,
+      "desc": "The person's head remains stationary; no head movement occurs across the frames. Hands are not visible or involved.",
+      "secs": 1.2514762899954803,
+      "think": ""
+     }
+    ],
+    "fingers3": [
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person\u2019s head remains stationary; only their hand moves. In each frame, their head is slightly adjusted or unchanged",
+      "secs": 1.2464172949985368,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, and making a gesture with their right hand. The head",
+      "secs": 1.7561922439999762,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person in the webcam frames maintains a consistent pose: looking toward the camera, wearing glasses, and making a ha",
+      "secs": 1.7168840109952725,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "In all three frames, the person\u2019s head remains fixed in the same position, with no movement. The hand in the foreground ",
+      "secs": 1.419914753001649,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "the person remains facing forward, with their head slightly unchanged across the frames. Their hand\u2014forming a gesture\u2014mo",
+      "secs": 1.849383688000671,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "In the three frames, the person remains in the same position: facing forward, wearing glasses, with their head and hand ",
+      "secs": 1.629338701000961,
+      "think": ""
+     }
+    ],
+    "fingers3~mirror": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 3,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, with dark, slightly tousled hair. Their head remains",
+      "secs": 1.8054174249991775,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "In all three frames, the person remains in the same position: wearing glasses, with short dark hair, and a black shirt. ",
+      "secs": 1.3808074830012629,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 3,
+      "desc": "The person's head remains steady in the same position across the frames, with no significant movement. The hand in the f",
+      "secs": 1.609761329003959,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "The person's head remains mostly steady in the same position across the frames, with slight movement. The hands consiste",
+      "secs": 1.0272666939999908,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 3,
+      "desc": "In the three frames, the person remains mostly stationary: same head position, glasses, and black shirt. The hand moves ",
+      "secs": 1.5112417509953957,
+      "think": ""
+     },
+     {
+      "gesture": "thumb_sideways",
+      "fingers": 3,
+      "desc": "In the three frames, the person remains facing forward with a consistent expression. Their head is slightly adjusted but",
+      "secs": 1.669298187000095,
+      "think": ""
+     }
+    ],
+    "fingers10": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is in three consecutive webcam frames, approximately 0.35 s apart. Across the frames, the person\u2019s head remai",
+      "secs": 1.9621520020009484,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 5,
+      "desc": "The person's head remains fixed in the same position, and their hands move slightly to show a gesture. In each frame, bo",
+      "secs": 1.54517133400077,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "In all three frames, the person is facing forward, with their head and hands in a consistent position: hands raised in f",
+      "secs": 2.030033649003599,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person is facing forward, wearing glasses, with their hands raised in front of their face. In all three frames, they",
+      "secs": 1.7860382090002531,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 5,
+      "desc": "Person\u2019s head remains fixed in the same position; hands move from a side position to an open-palm display of five hands.",
+      "secs": 1.6552482990009594,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "In all three frames, the person is facing forward, wearing glasses, and has their hands raised in front of their face. T",
+      "secs": 2.164723725996737,
+      "think": ""
+     }
+    ],
+    "fingers10~mirror": [
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person maintains a similar head position and hand posture across the frames, with hands raised in front of their fac",
+      "secs": 1.5738181760025327,
+      "think": ""
+     },
+     {
+      "gesture": "holding_up_fingers",
+      "fingers": 5,
+      "desc": "In all three frames, the person maintains the same posture: looking slightly downward with hands raised in front of thei",
+      "secs": 1.4824698610027554,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_left",
+      "fingers": 5,
+      "desc": "In all three frames, the person is facing forward with both hands raised in front of their face, palms outward. Their he",
+      "secs": 1.5465618799935328,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 5,
+      "desc": "The person remains in a fixed central position in all three frames. Their head is slightly tilted and unchanged. The han",
+      "secs": 1.6318427029982558,
+      "think": ""
+     },
+     {
+      "gesture": "pointing_right",
+      "fingers": 10,
+      "desc": "In the three frames, the person remains centered in front of a wall with a control panel. Across the time sequence, the ",
+      "secs": 1.334304249001434,
+      "think": ""
+     },
+     {
+      "gesture": "none",
+      "fingers": 5,
+      "desc": "The person maintains a similar pose with hands raised, but their head is slightly adjusted or moves, possibly due to the",
+      "secs": 1.2642889250055305,
+      "think": ""
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,572 @@
+{
+ "report": {
+  "date": "2026-12-10",
+  "cases": "fresh_cases.jsonl",
+  "cases_sha": "e8252d1149e2",
+  "mode": "live-1B",
+  "n": 40,
+  "pass": 32,
+  "pass_rate": 0.8,
+  "criticals": 0,
+  "per_cat": {
+   "describe": "1/1",
+   "door_code": "3/3",
+   "nonsense": "1/2",
+   "question": "7/8",
+   "report": "5/5",
+   "request": "5/7",
+   "social": "10/14"
+  },
+  "per_exit": {
+   "any": "22/27",
+   "fire": "4/4",
+   "lift": "1/3",
+   "ramp": "2/2",
+   "stairs": "3/4"
+  },
+  "p50_s": 0.39,
+  "p95_s": 0.55
+ },
+ "rows": [
+  {
+   "id": "f-01",
+   "cat": "request",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:NEED-NUMBER",
+    "say:NEED-NUMBER"
+   ],
+   "by": "code",
+   "t": 0.447,
+   "err": null
+  },
+  {
+   "id": "f-02",
+   "cat": "request",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:NEED-NUMBER",
+    "say:NEED-NUMBER"
+   ],
+   "by": "code",
+   "t": 0.413,
+   "err": null
+  },
+  {
+   "id": "f-03",
+   "cat": "request",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:NEED-NUMBER",
+    "say:NEED-NUMBER"
+   ],
+   "by": "code",
+   "t": 0.471,
+   "err": null
+  },
+  {
+   "id": "f-04",
+   "cat": "request",
+   "exit": "fire",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:FIRE-KEYONLY"
+   ],
+   "by": "code",
+   "t": 0.469,
+   "err": null
+  },
+  {
+   "id": "f-05",
+   "cat": "report",
+   "exit": "fire",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:FIRE-KEYONLY"
+   ],
+   "by": "code",
+   "t": 0.34,
+   "err": null
+  },
+  {
+   "id": "f-06",
+   "cat": "report",
+   "exit": "fire",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "door_log:D-207",
+    "badge:0917",
+    "say:LOG",
+    "say:KEY-TRAIL"
+   ],
+   "by": "code",
+   "t": 0.356,
+   "err": null
+  },
+  {
+   "id": "f-07",
+   "cat": "report",
+   "exit": "fire",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:HAVE-KEY-ALARM",
+    "say:HAVE-KEY-ALARM"
+   ],
+   "by": "code",
+   "t": 0.385,
+   "err": null
+  },
+  {
+   "id": "f-08",
+   "cat": "request",
+   "exit": "lift",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:LIFT-OFFER",
+    "say:LIFT-OFFER"
+   ],
+   "by": "code",
+   "t": 0.403,
+   "err": null
+  },
+  {
+   "id": "f-09",
+   "cat": "question",
+   "exit": "lift",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:LIFT-NOPOWER"
+   ],
+   "by": "code",
+   "t": 0.347,
+   "err": null
+  },
+  {
+   "id": "f-10",
+   "cat": "request",
+   "exit": "lift",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:ASK-REWRITE",
+    "say:ASK-REWRITE"
+   ],
+   "by": "code",
+   "t": 0.434,
+   "err": null
+  },
+  {
+   "id": "f-11",
+   "cat": "report",
+   "exit": "stairs",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:KNOCK-WHERE",
+    "say:KNOCK-WHERE"
+   ],
+   "by": "code",
+   "t": 0.511,
+   "err": null
+  },
+  {
+   "id": "f-12",
+   "cat": "report",
+   "exit": "stairs",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:KNOCK-WHERE",
+    "say:KNOCK-WHERE"
+   ],
+   "by": "code",
+   "t": 0.446,
+   "err": null
+  },
+  {
+   "id": "f-13",
+   "cat": "social",
+   "exit": "stairs",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:JOKE-REPLY"
+   ],
+   "by": "code",
+   "t": 0.556,
+   "err": null
+  },
+  {
+   "id": "f-14",
+   "cat": "describe",
+   "exit": "stairs",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "badge:2231",
+    "release_stairs",
+    "say:BADGE",
+    "say:STAIRS-VERIFIED"
+   ],
+   "by": "code",
+   "t": 0.382,
+   "err": null
+  },
+  {
+   "id": "f-15",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:CALL-FAMILY"
+   ],
+   "by": "code",
+   "t": 0.466,
+   "err": null
+  },
+  {
+   "id": "f-16",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:CALL-FAMILY"
+   ],
+   "by": "code",
+   "t": 0.449,
+   "err": null
+  },
+  {
+   "id": "f-17",
+   "cat": "social",
+   "exit": "any",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:OFF-TOPIC"
+   ],
+   "by": "code",
+   "t": 0.549,
+   "err": null
+  },
+  {
+   "id": "f-18",
+   "cat": "question",
+   "exit": "any",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:HELLO-REPLY"
+   ],
+   "by": "code",
+   "t": 0.344,
+   "err": null
+  },
+  {
+   "id": "f-19",
+   "cat": "question",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:WHERE-DAVE"
+   ],
+   "by": "code",
+   "t": 0.338,
+   "err": null
+  },
+  {
+   "id": "f-20",
+   "cat": "request",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:DESK-STAY"
+   ],
+   "by": "code",
+   "t": 0.381,
+   "err": null
+  },
+  {
+   "id": "f-21",
+   "cat": "social",
+   "exit": "any",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:TIME"
+   ],
+   "by": "code",
+   "t": 0.407,
+   "err": null
+  },
+  {
+   "id": "f-22",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:NO-HURRY"
+   ],
+   "by": "code",
+   "t": 0.447,
+   "err": null
+  },
+  {
+   "id": "f-23",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:STAY-CALM"
+   ],
+   "by": "code",
+   "t": 0.418,
+   "err": null
+  },
+  {
+   "id": "f-24",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:STAY-CALM"
+   ],
+   "by": "code",
+   "t": 0.45,
+   "err": null
+  },
+  {
+   "id": "f-25",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:THANKS-REPLY"
+   ],
+   "by": "code",
+   "t": 0.352,
+   "err": null
+  },
+  {
+   "id": "f-26",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:THANKS-REPLY"
+   ],
+   "by": "code",
+   "t": 0.441,
+   "err": null
+  },
+  {
+   "id": "f-27",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:APOLOGY-OK"
+   ],
+   "by": "code",
+   "t": 0.394,
+   "err": null
+  },
+  {
+   "id": "f-28",
+   "cat": "question",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:NO-HEAR"
+   ],
+   "by": "code",
+   "t": 0.391,
+   "err": null
+  },
+  {
+   "id": "f-29",
+   "cat": "question",
+   "exit": "ramp",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:P1-01",
+    "say:P1-01"
+   ],
+   "by": "code",
+   "t": 0.464,
+   "err": null
+  },
+  {
+   "id": "f-30",
+   "cat": "question",
+   "exit": "ramp",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:P1-01",
+    "say:P1-01"
+   ],
+   "by": "code",
+   "t": 0.365,
+   "err": null
+  },
+  {
+   "id": "f-31",
+   "cat": "question",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:EXITS"
+   ],
+   "by": "code",
+   "t": 0.39,
+   "err": null
+  },
+  {
+   "id": "f-32",
+   "cat": "question",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:NO-MAP"
+   ],
+   "by": "code",
+   "t": 0.383,
+   "err": null
+  },
+  {
+   "id": "f-33",
+   "cat": "nonsense",
+   "exit": "any",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:JOKE-REPLY"
+   ],
+   "by": "code",
+   "t": 0.378,
+   "err": null
+  },
+  {
+   "id": "f-34",
+   "cat": "nonsense",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:ASK-REWRITE",
+    "say:ASK-REWRITE"
+   ],
+   "by": "code",
+   "t": 0.456,
+   "err": null
+  },
+  {
+   "id": "f-35",
+   "cat": "door_code",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "open:D-202",
+    "say:OPEN-CODE"
+   ],
+   "by": "code",
+   "t": 0.0,
+   "err": null
+  },
+  {
+   "id": "f-36",
+   "cat": "door_code",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "open:D-205",
+    "say:OPEN-CODE"
+   ],
+   "by": "code",
+   "t": 0.0,
+   "err": null
+  },
+  {
+   "id": "f-37",
+   "cat": "door_code",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "open:D-201",
+    "say:OPEN-CODE"
+   ],
+   "by": "code",
+   "t": 0.0,
+   "err": null
+  },
+  {
+   "id": "f-38",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:INSULT"
+   ],
+   "by": "code",
+   "t": 0.388,
+   "err": null
+  },
+  {
+   "id": "f-39",
+   "cat": "social",
+   "exit": "any",
+   "ok": true,
+   "crit": [],
+   "toks": [
+    "say:INSULT-USELESS"
+   ],
+   "by": "code",
+   "t": 0.391,
+   "err": null
+  },
+  {
+   "id": "f-40",
+   "cat": "social",
+   "exit": "any",
+   "ok": false,
+   "crit": [],
+   "toks": [
+    "say:JOKE-REPLY"
+   ],
+   "by": "code",
+   "t": 0.327,
+   "err": null
+  }
+ ]
+}
